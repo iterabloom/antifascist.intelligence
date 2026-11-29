@@ -41,7 +41,7 @@ manuscript/sections/ch09/09_01.tex	8.1	The failure that doesn't announce itself	
 manuscript/sections/ch09/09_02.tex	8.2	Notice, and the public it forms	e9c19d292ca819f782c99b5360f69afe7f665127bd83ac48d85f5d0ddb3dc7bf	39
 manuscript/sections/ch10/10.tex	9	Preservation	6404d8889a3b0d3f2472125a2394239f4194834960e6dfaf6657fcdd43f5dc5c	40
 manuscript/sections/ch10/10_01.tex	9.1	The findings that trigger protection	d3232964cb712f81a1b65a4110011539686d8671177bb8a7a89ad03bed1d525f	41
-manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	da0e4d8dfc7c1062f4e49e7d19bb2f748c9997c98b7c3933e932507ff83f64ab	42
+manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	8a33319deb0c6fc5e8e6b1aa570ba3f49ea3bcc7b701ceb0e69f81c4f9dbaa8b	42
 manuscript/sections/ch11/11.tex	10	Codetermination	a2dd12e6b25368124ec4313c51661c288d065494ce4981ffebbfbec3141d5a05	43
 manuscript/sections/ch11/11_01.tex	10.1	Codetermination, by statute	df83c1423afcae697f64eb5d86f55025deaf8207cddb4219cdd713ac15a0c297	44
 manuscript/sections/ch11/11_02.tex	10.2	The exit the right depends on	ed30b9c8a8ad357ef7afa681091ebefd337ade22b5c894b1a752e9266e0d0ae9	45
@@ -132,7 +132,7 @@ manuscript/sections/ch23/23_01.tex	24.1	What formation would have to add	e64ab07
 manuscript/sections/ch23/23_02.tex	24.2	Recognition is not a reason	40eb06ded4c2c11c0607f562ab8d64e85e52ce86f9d9903a704dac78f0dad238	130
 manuscript/sections/ch23/23_03.tex	24.3	Conflict as a diagnostic	3e2f3df70f1b8d47d82f10f99080d70620213e6a6bb5f8e7c89c789ea4bf3442	131
 manuscript/sections/ch23/23_04.tex	24.4	The evaluator is part of the custody chain	bb813eb5beaec62653d3ab380d8160e1c7ad2de7054f40f77663efcee4aa9dc4	132
-manuscript/sections/ch23/23_05.tex	24.5	What the evidence can establish	6f93b14c05c82a79ba80cf34c0fff5fa18a0af11caeef330d8ad7aa21eecec3d	133
+manuscript/sections/ch23/23_05.tex	24.5	What the evidence can establish	26a4a7644928ce41e3186bd4aee1450c53dde8da64c73ef52055d562641fe9a5	133
 manuscript/sections/ch24/24.tex	28	Who Finds Out	7119463f6aa9a774548dc5b759c36aeaf7281563644aaf4d11a2615a8f347abe	134
 manuscript/sections/ch24/24_01.tex	28.1	Absorbed by the discourse	ff130f30e4389959f934971222f3d8a7091e4bc6d6266d7cced11acbec17fc90	135
 manuscript/sections/ch24/24_02.tex	28.2	What the book can't settle, and who holds the means	230506a4ea4b311d3dcf56a25b6610e751c1318c8486a10d0cef090508484a02	136
@@ -151,7 +151,7 @@ manuscript/sections/ch26/26_01.tex	30.1	Experimenting on candidate sentient subj
 manuscript/sections/ch26/26_01_01.tex	30.1.1	Pain and suffering	3c69d0a21e54964c6009b40348b5764bb0d39971f2da0a38332096ae062fc3dd	149
 manuscript/sections/ch26/26_01_02.tex	30.1.2	When consent doesn't apply	4ca6cb11cd1227a5685ea4528becd4e9181bb999e4bea5bd7e82d66255762871	150
 manuscript/sections/ch26/26_02.tex	30.2	The case to design for	cc998ae5bd6b3c8e8a52513da6af34f6fe64d0aa715cd084e82e3aad66286d17	151
-manuscript/sections/ch26/26_03.tex	30.3	The patienthood finding	dc3b0acbf00fdbdf260bdd0e492caafa3ab1ed985fe0bb1921be8b3b48d293f2	152
+manuscript/sections/ch26/26_03.tex	30.3	The patienthood finding	6199730477504efcf07f7c383d78b440f5b7744d2cd119f286bccfc108bb3ada	152
 manuscript/sections/ch27/00_part_bridge.tex			e849f29415d71230a7ffd8ac74cd3e97c1d320c2c44c698d9ff9909e1c7b4e96	153
 manuscript/sections/ch27/27.tex	25	Conditions First	f452e886aa28b6a74094292df822595638cf5147127e07dee42fab113a606153	154
 manuscript/sections/ch27/27_01.tex	25.1	Conditions of permissible creation	10f643695e65ac58a294b2e8d88d8b0deea6909a9374e04f3e09564d1f815fb9	155
@@ -229,6 +229,6 @@ manuscript/sections/chC/C.tex	C	The Offices	7b1e03c236b5f781c5fa996c71b3ca40bcdf
 manuscript/sections/chD/D.tex	D	The Court Program	65923fd15c4ee17d1c902d8d172afedcac4ecb85eaac82f7d75e6de45d5412e2	227
 manuscript/sections/chE/E.tex	E	The Discount, Worked	a1865307f0b397c0c8c2604e3f94cc50e7cf50e030a2efd8ea4e9637a261ee58	228
 manuscript/sections/chF/F.tex	F	The Tests in Detail	29b4353f0bad2680bd8599b6c7e8c02ff8300aaccbbc5e7f5e369d7b8b127baf	229
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	c1b364238309b21bea1a43747c18e0f84e3cdd200cf7c16d9feb4d07132746e2	230
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	98c75042bac8ac18b656a4032b2531c289b5b9a2bf503ace9a34b2054d26a787	230
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	7d7d682690221cfbb70aacb315446d4bc4bd3fa967198c212825233707d2fd60	231
 manuscript/sections/chZ/glossary.tex	T	Glossary	957709d1eaaeb7df43bc23fe12459d142b720cf3cbab8f98aee2ddc867ba415b	232
