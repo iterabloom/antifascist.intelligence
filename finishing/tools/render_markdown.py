@@ -21,7 +21,7 @@ the typeset bibliography. It carries a table of contents (D-1098): the
 rendered headings, part to subsection, as a list after the front matter.
 `--upthru N` renders the book only through chapter N -- the preface, the
 introduction, the parts and chapters 1 to N -- for a reader that can't take the whole of it at
-once, `--upthru 0` the preface alone, and `--upthru C` through an appendix, everything before it included; the contents still lists the whole book, with a line marking where the
+once, `--upthru 0` the preface alone, `--upthru I` the preface and the introduction (D-1334), and `--upthru C` through an appendix, everything before it included; the contents still lists the whole book, with a line marking where the
 text stops, so the reader knows what the rest covers. Citations are footnotes, as the book sets
 them (D-774): full at a work's first citation in a chapter, short after, with
 the entry's note after its first full citation. Their text is biblatex's, not
@@ -73,6 +73,7 @@ Usage:
     finishing/tools/render_markdown.py --truncate 30   # ... notes cut at 30 words
     finishing/tools/render_markdown.py --keys       # ... citations as [@key]
     finishing/tools/render_markdown.py --upthru 0   # ... the preface alone
+    finishing/tools/render_markdown.py --upthru I   # ... preface and introduction
     finishing/tools/render_markdown.py --upthru 3   # ... preface to chapter 3
     finishing/tools/render_markdown.py --upthru C   # ... preface to Appendix C
     finishing/tools/render_markdown.py --tex        # -> /tmp/<slug>_<date>.tex
@@ -929,9 +930,12 @@ def unit_of(nums):
 
 
 def unit_name(unit):
-    """"chapter 3", "Appendix C", or "the preface" for --upthru 0."""
+    """"chapter 3", "Appendix C", "the preface" for --upthru 0, or "the
+    introduction" for --upthru I."""
     if unit == "0":
         return "the preface"
+    if unit == "I":
+        return "the introduction"
     return ("chapter " if unit.isdigit() else "Appendix ") + unit
 
 
@@ -1370,7 +1374,8 @@ def main():
     ap.add_argument("--upthru", type=str.upper, metavar="N",
                     help="Markdown only: render the book through chapter N "
                          "(the preface, the introduction, the parts and "
-                         "chapters 1 to N), 0 for the preface alone, or "
+                         "chapters 1 to N), 0 for the preface alone, I for "
+                         "the preface and the introduction, or "
                          "through an appendix given by its letter (everything "
                          "before it included); the table of contents still "
                          "lists the whole book")
@@ -1437,12 +1442,15 @@ def main():
             letters = [u for u in units if u and not u.isdigit()]
             if args.upthru.isdigit():
                 args.upthru = str(int(args.upthru))   # "03" is chapter 3
-            # 0 is the preface, the one unit before chapter 1 that a reader
-            # asks for alone; ORDER.tsv numbers it 0 (D-1306).
-            if args.upthru == "0":
-                units = ["0" if r["num"] == "0" else u for r, u in zip(rows, units)]
+            # 0 is the preface and I the introduction, the two units before
+            # chapter 1, whose headings print no number; ORDER.tsv numbers
+            # them 0 and I (D-1306, D-1334). No appendix is lettered I.
+            if args.upthru in ("0", "I"):
+                units = [r["num"] if r["num"] == args.upthru else u
+                         for r, u in zip(rows, units)]
             if args.upthru not in units:
-                ap.error("--upthru takes 0 for the preface, a chapter number "
+                ap.error("--upthru takes 0 for the preface, I for the "
+                         "introduction, a chapter number "
                          "from %s to %s or an appendix letter from %s to %s"
                          % (chapters[0], chapters[-1], letters[0], letters[-1]))
             # Through the last file of that chapter or appendix, in reading
@@ -1501,6 +1509,9 @@ def main():
         elif args.upthru == "0":
             scope = ("This file holds the preface; the rest is listed in the "
                      "contents and not included. ")
+        elif args.upthru == "I":
+            scope = ("This file holds the preface and the introduction; the "
+                     "rest is listed in the contents and not included. ")
         else:
             scope = ("This file holds the book through chapter %s of %s: the "
                      "preface, the introduction, the parts and the "
