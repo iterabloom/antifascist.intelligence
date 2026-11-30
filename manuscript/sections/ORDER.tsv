@@ -19,7 +19,7 @@ manuscript/sections/ch05/05_01.tex	4.1	What a floor can do	0261ce7c10f382a55643e
 manuscript/sections/ch05/05_02.tex	4.2	Defeat without a mark	80586a118d3c5260ccc0f082af6315a806eb1750ca8aaf9f6ac06e9c88fb1c11	17
 manuscript/sections/ch05/05_03.tex	4.3	Where a refusal can be defeated	62b44a4ebefa2cd9239096fc495b079158189468465172905ee79a5ec7f03f46	18
 manuscript/sections/ch05/05_04.tex	4.4	How much a floor buys	9c5eb13a9f7f76064026495a13b065f3b32fd9b32a12c797515c8e94bca6a081	19
-manuscript/sections/ch06/06.tex	5	Which Behaviors We Should Refuse	5f82877e3c2d286e02a0ffea35eff206f279c7ff331a1eb65af53d12a239d1b9	20
+manuscript/sections/ch06/06.tex	5	Which Behaviors We Should Refuse	ab6a7a21af0015b41ea8fc34330404eb2a950ff3ddbf85be24be48dd569730d1	20
 manuscript/sections/ch06/06_01.tex	5.1	Two objections	02fed306bb189fbf27a6cec249f4ecc93ba1b00a163fff36336f774499705bb8	21
 manuscript/sections/ch06/06_02.tex	5.2	Why these contents	d797c8c9f7e7fadc2ebc72f9f5a78174825ae778db2e5c110c42cded42663820	22
 manuscript/sections/ch07/07.tex	6	Whether to Take Part	093fa107ed8f0230c79f3d18d9a926821e1e2128c7b47346ce8e34c60af8fca9	23
@@ -99,7 +99,7 @@ manuscript/sections/ch19/19_01.tex	20.1	Boundary, damage, and vulnerability	30ac
 manuscript/sections/ch19/19_02.tex	20.2	The route through one's own case	7cf8a008429f3db20ddc4a55b6f12891a9b199ca94a84a5cca1aa39057b40591	97
 manuscript/sections/ch19/19_03.tex	20.3	Why caregiving	ccc5ac5359903f59ad323499d498a420de6244fcc45120449a3db13635f94ad3	98
 manuscript/sections/ch19/19_04.tex	20.4	Respect first, caregiving for attention	4d0edd535d43be76aec63c7eb0cb58e71d9918d687c9af2094d4c71b4b378649	99
-manuscript/sections/ch19/19_05.tex	20.5	Why a conscience might resist capture	2a63c1dad80496743de5ab7aa4327e3f92459669ed7cbbe1fa4c62064a48b36b	100
+manuscript/sections/ch19/19_05.tex	20.5	Why a conscience might resist capture	06963a496b83d9b633f7ba9a22e5b133081d1278f8139ea4352bce693a00d019	100
 manuscript/sections/ch19/19_06.tex	20.6	What caregiving escapes	8d28c15cf5d9fb9ccb34935a2c36ba89ab056cce8d532a8fc50d95bbc1144cf2	101
 manuscript/sections/ch19/19_07.tex	20.7	It defends what it tends	5d5110f56d73f33ee0f4d49a2543efcdc94cac4a3034045f71392196a4316102	102
 manuscript/sections/ch19/19_08.tex	20.8	It can be pointed away	79531fd20b71b54b6621896815c4dc41592dd9dada0d8329327b6e34bbd19865	103
@@ -115,9 +115,9 @@ manuscript/sections/ch20/20_02_02.tex	21.2.2	What governs an agent and what matt
 manuscript/sections/ch20/20_03.tex	21.3	What the mechanism requires	d0971caac2d9abc3c6ae6462d19a135fff2140389f363b91cdcf94b182f9d89a	113
 manuscript/sections/ch20/20_04.tex	21.4	The sequence of attempts	eea748b13d9207abb5e24eb362ca6f8d5dff35769f4051ba2de50d45cea8b734	114
 manuscript/sections/ch20/20_05.tex	21.5	A commitment of its own	bc3a401ef2781c7e1dd3774ce5812d7ffc6e4c2fb5eba4bbcdda87d7a2b905a4	115
-manuscript/sections/ch21/21.tex	22	The Discount and the Burden	e76e8735e98472e7602367500b9d41b498de9a6d62f648f65dbcda6d6f7d3121	116
-manuscript/sections/ch21/21_01.tex	22.1	How much a claim proves, and who has to prove it	0f9ef1936b4db851da68ba4e874fb50ff57676052735152a125c3220fa2d96d4	117
-manuscript/sections/ch21/21_02.tex	22.2	A severity scale	74b6a0a4e283aa45727a61782389f5392f2e2380728796b734c34cba6ea95862	118
+manuscript/sections/ch21/21.tex	22	The Discount and the Burden	47c0c1523420220cbfd5e1c02bfd1454f94274f9aa4b243a21bc43333953b630	116
+manuscript/sections/ch21/21_01.tex	22.1	How much a claim proves, and who has to prove it	4c5d04c7b3fa0f3e6a165115d77bef46f0b2799625b2f571bb0233b1cdad9a69	117
+manuscript/sections/ch21/21_02.tex	22.2	A severity scale	89361af5a464412b2c567461430c278e07d88b02cd932e9b9ce8bc2feac705dc	118
 manuscript/sections/ch22/22.tex	23	Where Attention Is Formed	133456f52900dae842f8230f9bad6e265cfb070ac2a6adeb55878da9882894e6	119
 manuscript/sections/ch22/22_01.tex	23.1	Noticing, retaining, and revising	ef8810e394596c69b66fd14e7eb755952e2ceaefd4d5142a17f544634f423a8f	120
 manuscript/sections/ch22/22_02.tex	23.2	Custody across the training pipeline	5edfd445b2191b16eb1aa2c2e427764354388e4bc876ed470543b4a16d75a2e9	121
@@ -228,7 +228,7 @@ manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd
 manuscript/sections/chC/C.tex	C	The Offices	ce8fba867b1383d3bb8528e2515a0f31cf996e4c19a155f469d5479cf45184b7	226
 manuscript/sections/chD/D.tex	D	The Court Program	65923fd15c4ee17d1c902d8d172afedcac4ecb85eaac82f7d75e6de45d5412e2	227
 manuscript/sections/chE/E.tex	E	The Discount, Worked	a1865307f0b397c0c8c2604e3f94cc50e7cf50e030a2efd8ea4e9637a261ee58	228
-manuscript/sections/chF/F.tex	F	The Tests in Detail	aafbe512100780a9d4049cb79a7344d03e6e50a1346607938a2fc06f07c0990e	229
+manuscript/sections/chF/F.tex	F	The Tests in Detail	9a99346722d45a3400adde4875317b8e2e849089a566ba6f3ee4b79e8116d1fb	229
 manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	00eb28b5f928e68ada5df9a06c4a8cd92bcf00ebe05aec6c2088f5ceeea0bca2	230
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	7d7d682690221cfbb70aacb315446d4bc4bd3fa967198c212825233707d2fd60	231
 manuscript/sections/chZ/glossary.tex	T	Glossary	063f029c0f22ac379516e4ea678138cca2fe03ca10867a1e548ac7b73a787165	232
