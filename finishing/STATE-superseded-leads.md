@@ -8,6 +8,8 @@ There are two kinds. Those that begin `**Superseded lead, kept for the record.**
 
 <!-- leads begin -->
 
+**Superseded lead, kept for the record.** **Updated 2026-11-30, after the proofs of D-1372.** **Committed to main and in the proofs**: D-1372 as `0ad8f5ab`; the pair and D-1373 in the next commit. The 2026-11-30 pair is rebuilt from `0ad8f5ab`: 555 pages; footer 15/825; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,200 HTML links, none broken. Pages looked at: 273, 282, 284. **D-1372**: eight edits in chapters 6, 19, 21, Appendix F. **Open list**: unchanged. Not built: translated editions.
+
 **Superseded lead, kept for the record.** **Updated 2026-11-30, after the proofs of D-1370.** **Committed to main and in the proofs**: D-1370 as `59f56996`; the pair and D-1371 in the next commit. The 2026-11-30 pair is rebuilt from `59f56996`: 555 pages; footer 15/825; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,194 HTML links, none broken. Pages looked at: 257, 259. **D-1370**: two bibliography notes, Jonas 1965 and Metzinger 2021. **Open list**: unchanged. Not built: translated editions.
 
 **Superseded lead, kept for the record.** **Updated 2026-11-30, after the proofs of D-1368.** **Committed to main and in the proofs**: D-1367, D-1368 as `89570e5e`; the pair, distillation and D-1369 in the next commit. The 2026-11-30 pair is rebuilt from `89570e5e`: 555 pages; footer 15/825; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,194 HTML links, none broken. Pages looked at: 267, 507. **D-1367, D-1368**: §20.4, Appendix F's test 4. **Open list**: two items reworded. Not built: translated editions.
