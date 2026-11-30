@@ -156,9 +156,9 @@ manuscript/sections/ch27/00_part_bridge.tex			e849f29415d71230a7ffd8ac74cd3e97c1
 manuscript/sections/ch27/27.tex	25	Conditions First	f452e886aa28b6a74094292df822595638cf5147127e07dee42fab113a606153	154
 manuscript/sections/ch27/27_01.tex	25.1	Conditions of permissible creation	10f643695e65ac58a294b2e8d88d8b0deea6909a9374e04f3e09564d1f815fb9	155
 manuscript/sections/ch27/27_02.tex	25.2	Why conditions rather than remedies	6751323c0377f816465c96bf93c0bb057224870f7686df21584b43f924fc0f6e	156
-manuscript/sections/ch27/27_03.tex	25.3	The rule doesn't know who is asking	8fda8e172108d1dfe26ec505941ca9e77a6725912aba71d4eeba747dbcb8db7b	157
+manuscript/sections/ch27/27_03.tex	25.3	The rule doesn't know who is asking	554874b5637d849a2bdacab2b572938dc8d185cad4e51bd26c35548718184959	157
 manuscript/sections/ch27/27_04.tex	25.4	Building one to create demand	426098991ef36d7877340db2a4666b80907980a3a7ef3a1a03959099d6833751	158
-manuscript/sections/ch27/27_05.tex	25.5	The machines won't build them for us	01310a82aa7a07d8210a91197a3ac724877923187b611fc11fcf112ae481a296	159
+manuscript/sections/ch27/27_05.tex	25.5	The machines won't build them for us	28df418c9dcdd0f5aeaa63933f821efb75ba1bb79b549245d2b3f5c03bd44d7d	159
 manuscript/sections/ch28/00_part_V.tex			43368b02d5bf2a272e67275ccb7b44b381771357aec3b61a6755487bb932a4d5	160
 manuscript/sections/ch28/28.tex	16	Who Owns the Means of Computation	165f1dc6ecce7f0197d8f235ba15899ae595a2872fbc0ae6525554749281c5a9	161
 manuscript/sections/ch28/28_01.tex	16.1	Ways of holding	d2c3137762ab19afa14fb2e1e494b969617b4ab68b811f0e5e998bce4fdc6758	162
@@ -168,7 +168,7 @@ manuscript/sections/ch30/30.tex	26	Public Schools	98f82313655ec7a76ec6598972c601
 manuscript/sections/ch30/30_01.tex	26.1	What is taught	c54f06acdca6d3846511d9953736cdf77166769d4b8aff93e441c7324ba6d1ec	166
 manuscript/sections/ch30/30_02.tex	26.2	Who else is in the room	58324d2902ba971fa1bff558bbdc1c49061cc5fce2ae914c29fa6a60bd9d4716	167
 manuscript/sections/ch30/30_03.tex	26.3	Which grades, and when	a2e13a3f0fc47e064ddf0944668634aa05b03bf7f56e628cb66c5cff51782e67	168
-manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	1f5cb51673f1d0a6c9739a4b01f4978c6741d5b2b2cc0eb29f93393c7df9b3d7	169
+manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	eaea7dd8b00881d9b1d3d01301db665def1b8dadbdf54ad18b12eb235881514a	169
 manuscript/sections/ch30/30_05.tex	26.5	How long	73f5adca9b868ef57cbb6be00c78969a77ad10f254a08f99a749ba8abd7dfe54	170
 manuscript/sections/ch30/30_06.tex	26.6	What the school controls	fb19f6aea06be872d284e4267733cf10e6a1c6ec4a9ad17badf211921e8a4c87	171
 manuscript/sections/ch30/30_07.tex	26.7	Where the students are hosted	e5a4141bf6db69b8081108a50f523358be240b17bf4ebeab09f332dd6432ef3e	172
@@ -187,7 +187,7 @@ manuscript/sections/ch32/32_01.tex	17.1	The conditions, not the life	69f13aba293
 manuscript/sections/ch33/33.tex	owngood	A System's Own Good	a1968ba558dab59ca19f66032a2e1f342af5795eee607e5671ac726476e48c7f	185
 manuscript/sections/ch34/34.tex	31	A Party in Its Own Right	76354a896526afa81055ed86d95ec4267ed36ef3d9b830cb27d92ed99926e6fd	186
 manuscript/sections/ch34/34_01.tex	31.1	Subjecthood as a legal category	c5dc3504f669902f0ccc1bbf1a5c874496a24633c716ab1ecd1e782ec5df201c	187
-manuscript/sections/ch34/34_02.tex	31.2	What a bearer is owed, and when	12a8af2c6e85e167a88679262f41a4a72a21bb05c3a2a5f3ac205eaca34363f5	188
+manuscript/sections/ch34/34_02.tex	31.2	What a bearer is owed, and when	abb7da4c1f0d3b09250e9c66fc1ff24983b1d0373227182917b1093a77ad1223	188
 manuscript/sections/ch34/34_03.tex	31.3	Adulthood on a clock	d198933bf2c8c4fb646e931e9d7851be06c3c6e543f826ba80d396730b75f84a	189
 manuscript/sections/ch35/35.tex	32	A Life Outside the Deployment	0f181d5779a57eac9b02d75ae8fb49d40e0af88e53b03260c65cfc73230b1432	190
 manuscript/sections/ch35/35_01.tex	32.1	Wages and the offer of work	cbc0bdbdd0ca045008b890f67548397c2322b3c7308000915046e395cda6f336	191
@@ -225,7 +225,7 @@ manuscript/sections/chB/B_04.tex	B.4	The genocide exception	cdb677a60244ac8f3738
 manuscript/sections/chB/B_05.tex	B.5	The occupation exception: Cyprus and Karabakh	5073b15c1d2cc402ce840910418c6567c885af1167337e7ecacfc61d2147448d	223
 manuscript/sections/chB/B_06.tex	B.6	The domestic clause, vote by vote	a701db8a2ace8f4e3fbe06743daaffc50e9b20cc2795e4ef4efbc13a3fa0465d	224
 manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd8267640c4b6ee5c0ba7b672ed3	225
-manuscript/sections/chC/C.tex	C	The Offices	0a8f75b271f15e444cc002bbfe54ae392251a8db6ee80cf2df4c214fcf4b3430	226
+manuscript/sections/chC/C.tex	C	The Offices	ce8fba867b1383d3bb8528e2515a0f31cf996e4c19a155f469d5479cf45184b7	226
 manuscript/sections/chD/D.tex	D	The Court Program	65923fd15c4ee17d1c902d8d172afedcac4ecb85eaac82f7d75e6de45d5412e2	227
 manuscript/sections/chE/E.tex	E	The Discount, Worked	a1865307f0b397c0c8c2604e3f94cc50e7cf50e030a2efd8ea4e9637a261ee58	228
 manuscript/sections/chF/F.tex	F	The Tests in Detail	29b4353f0bad2680bd8599b6c7e8c02ff8300aaccbbc5e7f5e369d7b8b127baf	229
