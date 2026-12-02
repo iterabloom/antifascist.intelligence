@@ -19,6 +19,7 @@ New files here omit the date suffix, as the file convention allows.
 | `DECISIONS.md` | Append-only decision log, `D-NNN`. A reversal is a new dated line, never an edit |
 | `QUESTIONS.md` | The open batch for the author. Each item has a recommended default and the event at which the default applies |
 | `reviews/` | The source text of the outside editorial reviews, read-only. Only two survive; the second through fifth were never preserved and exist only as quotation inside `p8`–`p10-scope.md`. See `reviews/README.md` |
+| `sources/` | Raw source material a citation points at and a reader could not otherwise get, each file labelled at its head and otherwise as supplied (D-1396). One file so far, the machine translation of Jabotinsky's 1923 article that the Preface cites. See `sources/README.md` |
 | `renumber-map_<date>.tsv` | Old-to-new section numbers for each renumbering (D-031, D-043). Notes written before a renumber keep the old numbers; these files are the translation |
 | `sha-map_2026-10-03.tsv` | Old-to-new commit IDs for the history rewrite before publication (D-628). Every commit ID written in the record before that rewrite is translated here |
 | `outline.tsv` | The live outline: number, title, level, parent. Seeded once from column A of the v3b assignment spreadsheet, hand-maintained after that |

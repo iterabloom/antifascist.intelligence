@@ -460,6 +460,12 @@ check against the tree finds it already closed, and the row that records the
 check names it. Nothing leaves because it is old, and nothing leaves by being
 left out of a rewrite.
 
+**Agent-drafted text the author has not read is not an open item** (the
+author's instruction, 2026-12-02, D-1392). The list does not track which
+passages he has or hasn't read in place, on a page or in proof, and a run adds
+no item for it. Whose wording a passage is stays in the DECISIONS row that
+applied it.
+
 **The whole list is rechecked against the tree** when `--check` prints its
 notice, which it does thirty days after the date on the `**Open items.**` line
 or when the list passes 150 items, and whenever the author asks. The recheck
