@@ -8,6 +8,8 @@ There are two kinds. Those that begin `**Superseded lead, kept for the record.**
 
 <!-- leads begin -->
 
+**Superseded lead, kept for the record.** **Updated 2026-12-01, after the proofs of D-1383.** **Committed to main and in the proofs**: D-1383 as `8a3ef37f`; the pair and D-1384 in the next commit. The 2026-12-01 pair replaces 2026-11-30's, built from `8a3ef37f`: 555 pages; footer 17/828; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,215 HTML links, none broken. Page seen: 11. **D-1383**: the Preface reaches Iran. **Open list**: unchanged. Not built: translated editions.
+
 **Superseded lead, kept for the record.** **Updated 2026-11-30, after the proofs of D-1379 to D-1381.** **Committed to main and in the proofs**: D-1379 to D-1381 as `d96ba088`; the pair and D-1382 in the next commit. The 2026-11-30 pair is rebuilt from `d96ba088`: 555 pages; footer 17/828; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,214 HTML links, none broken. Page seen: 11. **D-1379 to D-1381**: the Preface's vat passage. **Open list**: unchanged. Not built: translated editions.
 
 **Superseded lead, kept for the record.** **Updated 2026-11-30, after the proofs of D-1374 to D-1377.** **Committed to main and in the proofs**: D-1374 to D-1377 as `14162985`; the pair and D-1378 in the next commit. The 2026-11-30 pair is rebuilt from `14162985`: 555 pages; footer 17/828; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,214 HTML links, none broken. Pages seen: 12, 14, 250. **D-1374 to D-1377**: §19.8's citation; Preface notes. **Open list**: unchanged. Not built: translated editions.
