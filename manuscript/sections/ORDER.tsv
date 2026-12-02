@@ -65,7 +65,7 @@ manuscript/sections/ch13/13_02.tex	12.2	Replacement	e466fc973bd65de104f920993f7e
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	ede871d4a0d7cc3eb8b0416f7e5ba31cbf8f6418aef1910f194e29994ca58bd4	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
 manuscript/sections/ch14/14_01.tex	13.1	The halt	0380ee7cf000e0f85c91bd4402825f43e332448370192707eb1c602e5ce588e5	65
-manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	39398a4bb7ac75cd666e16e947920e0625232d77204c7de13417e873a15e7103	66
+manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	fa25eeedb67d7c525da176664e071159a59146818e3e0d0fa277da529b6d3c90	66
 manuscript/sections/ch14/14_03.tex	13.3	Exit	b44d43c1c46c5a654f3312dc268d33990f2450f9f6f208e950445d2efbf70dda	67
 manuscript/sections/ch14/14_04.tex	13.4	Three forms of refusal	9b48adfb00af21eadb1190de2506470316f3f93208ba9c84886c7b86a45a93f1	68
 manuscript/sections/ch14/14_05.tex	13.5	Verification by sampling	17af0cd7ec8af93796bdbfb1db6e2266a20a1c939575f576ca8dae08c2735f90	69
@@ -229,6 +229,6 @@ manuscript/sections/chC/C.tex	C	The Offices	ce8fba867b1383d3bb8528e2515a0f31cf99
 manuscript/sections/chD/D.tex	D	The Court Program	65923fd15c4ee17d1c902d8d172afedcac4ecb85eaac82f7d75e6de45d5412e2	227
 manuscript/sections/chE/E.tex	E	The Discount, Worked	a1865307f0b397c0c8c2604e3f94cc50e7cf50e030a2efd8ea4e9637a261ee58	228
 manuscript/sections/chF/F.tex	F	The Tests in Detail	9a99346722d45a3400adde4875317b8e2e849089a566ba6f3ee4b79e8116d1fb	229
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	00eb28b5f928e68ada5df9a06c4a8cd92bcf00ebe05aec6c2088f5ceeea0bca2	230
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	9452301c572cbe2bceb50267bd3b96f68417149250fd87c7a1f1accac108cdb7	230
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	7d7d682690221cfbb70aacb315446d4bc4bd3fa967198c212825233707d2fd60	231
-manuscript/sections/chZ/glossary.tex	T	Glossary	af5793205501101d933c7d507a44ffe98b5868e1b6a44b02d446fd1bb7d78622	232
+manuscript/sections/chZ/glossary.tex	T	Glossary	f56f4e4fcbc7b5c5543da5462026671860b4f956f05e4a7ad52b71b030fd8000	232
