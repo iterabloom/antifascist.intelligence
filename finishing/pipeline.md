@@ -327,6 +327,17 @@ that names a fixed sequence, not just a build. It means all of this, in order:
    and "The distillation" below says what is done for each. It comes after the
    first commit because an entry is recorded against the commit that holds the
    text it was checked against. Its changes go into the second commit.
+   **And re-read the dated legal statements** (D-111, Q-042; written in here at
+   D-1437). Three passages state the law or a treaty's status as of a date, and
+   each can be overtaken between one proof and the next: the removal cases in
+   `ch18/18_01.tex` and `chC/C.tex` (*Slaughter*, *Cook*, and the bibliography
+   note on *Cook*, which says where that dispute stands); the CFPB's funding in
+   `chC/C.tex`; and the Council of Europe Framework Convention's ratifications
+   in `ch16/16_07.tex`. An agent with the network reads each against the
+   court's, the depositary's or the agency's own page and reports what has
+   changed since the date the text gives; a change to the text is a decision
+   row like any other. Last done on 2026-12-03 (D-1437). A run that skips the
+   re-read says so in its row.
 2. **Run `finishing/tools/build_proof.sh`.** Both formats, one date. The
    English alone, unless the author names editions (below).
 3. **Remove the previous dated pair** if the date has rolled over. The script
