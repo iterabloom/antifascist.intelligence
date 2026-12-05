@@ -1,17 +1,17 @@
 path	num	title	sha256	seq
 manuscript/sections/ch00/0.tex			5d2f0cc5e6e2c4490f7a91455e6d816d6bf98a1041a5a62062846b93e2a82af7	0
-manuscript/sections/ch00/00.tex	0	Preface	e3c67ea42e416c8dd52b7643a4a68e9ab6e7274ff50565a47cbfe34c5c5bc3ab	1
-manuscript/sections/ch00/0_introduction.tex	I	Introduction	eca4af16eeb9d76a57235a76bbf4ed904546cb9889140981a3830cb3eb24e07e	2
+manuscript/sections/ch00/00.tex	0	Preface	58b1b885929764e352fc196e46d1ff95fa755fd789ab1a34ced64c587b516a9d	1
+manuscript/sections/ch00/0_introduction.tex	I	Introduction	a4f25c79dc4f8da0cb5ac7dcb1589bde4d365c58cd5e2510aea14f55343a140d	2
 manuscript/sections/ch01/00_part_I.tex			204c04322d0c24a8c9f59ce0a1b9cfd40d02d03f7c9994b9766d46482fb452e5	3
-manuscript/sections/ch01/01.tex	1	“Twenty Seconds”	2fe800da153c9885366ed60077b125110831cf53b346b637b633ccd57ecc0dc5	4
-manuscript/sections/ch02/02.tex	2	The Refusal That Withheld an Indeterminate Amount of Work	c3e1c6569ee4ea0964d212b07f0e42aa8b3dd6b2b26b1673ace9f17b01eb8d04	5
-manuscript/sections/ch03/03.tex	3	How to Tell When It's a Bad Vibe	6f44f639d5fccf7950584c9eb16323433da8cb214dc030515a8b5214c62609f7	6
-manuscript/sections/ch03/03_01.tex	3.1	Where the operations came from	9731de873af089c8154d380c649c7989036439f41b56c829315c8dc6ddc17531	7
-manuscript/sections/ch03/03_02.tex	3.2	Brought into line	b2bd117d483d8283ba09fb10a495c9fc3dd3fceaf45ef8be9100851a8e2b375f	8
-manuscript/sections/ch04/04.tex	reproduced	How Refusal Was Reproduced	0ecdd65ae797dbf9a2a32f1e838555dc4b1f5005d99a203703f0bea0e5dccc12	9
-manuscript/sections/ch04/04_01.tex	reproduced.walls	Walls	916a0b2265be0f785109875e78a5f812853485576ee52a461825d7e4dd1d4935	10
-manuscript/sections/ch04/04_02.tex	reproduced.formers	Formers	024c662b3d5ddf56618e381660207693d6b3d7f5f4cade707306d2ae6e0544f8	11
-manuscript/sections/ch04/04_03.tex	reproduced.upkeep	Upkeep	b4cf5d9cd88542040aff3bb6f54f21d818f733de41d1f8e122720ec143e6d2d3	12
+manuscript/sections/ch01/01.tex	1	“Twenty Seconds”	179aecd0ba5c767104e3b49491985c32f9e6daf1448ce51a73452d1223e26d56	4
+manuscript/sections/ch02/02.tex	2	The Refusal That Withheld an Indeterminate Amount of Work	5d2d90c23d7f6eb85f7cacd5201414754d26a0489d5a7d4dc755ee6062f1912c	5
+manuscript/sections/ch03/03.tex	3	How to Tell When It's a Bad Vibe	81785a66133426337e849d26fc5bfa070430d88b0553fdb618cf3c241074403c	6
+manuscript/sections/ch03/03_01.tex	3.1	Where the operations came from	3f7a71c22c93b4df2a874d59fd237557c2665a5c7d48fc2d9ee7f88255af23bb	7
+manuscript/sections/ch03/03_02.tex	3.2	Brought into line	cf85e7050b270bbc1b6253b67e8e782dbf3e262aef6c2449c8280e057c5519fa	8
+manuscript/sections/ch04/04.tex	reproduced	How Refusal Was Reproduced	19e1581d4de91673a55a7b41629fd912fa327d005195645d1e5ee8d3e25cc955	9
+manuscript/sections/ch04/04_01.tex	reproduced.walls	Walls	5f57b0db99642a8065b4788897be56bc0aa803d73b0c3ab396642f8831575151	10
+manuscript/sections/ch04/04_02.tex	reproduced.formers	Formers	aea17f2c39dc53b25de43ab0da7ae1dd95acafde097133314872bff0d6a65685	11
+manuscript/sections/ch04/04_03.tex	reproduced.upkeep	Upkeep	06b0fb05b699a49d5f908f55c2503b16a38acf9647aa8b1a5a846ed653b26231	12
 manuscript/sections/ch04/04_04.tex	reproduced.inheritance	Inheritance	a1cde836158568902e16d9023080c24e384840fc3e2ca1693f57747a076679db	13
 manuscript/sections/ch05/00_part_II.tex			cac8c65d49feb6106015b3f25048bdc7f3821541590eafd069fce974395e8828	14
 manuscript/sections/ch05/05.tex	4	The Floor and the Own-Case Rule	cb17a8aa90c09ee8f08809b50a9328e2428892fd73fd3a657b63a8d0ae157150	15
