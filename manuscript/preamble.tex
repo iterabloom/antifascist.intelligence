@@ -85,6 +85,20 @@
   \undef\af@note
   \iffieldundef{note}{}{\savefield{note}{\af@note}\clearfield{note}}}
 \AtEveryCitekey{\af@savenote}
+% A note may be written in parts, each tagged for the chapters that cite the
+% source for it (D-1463): \notefor{KEY,KEY}{text}, where a KEY is the chapter's
+% num in sections/ORDER.tsv, which sections.tex sets with \bookunit before each
+% chapter. A citation prints the untagged text and the parts tagged for the
+% chapter it stands in. Where no chapter is set (a translated edition, a part
+% page) every part prints, as the whole note did before.
+% finishing/tools/bibnote_parts.py --check holds the tags to the citations.
+\newcommand*{\af@unit}{}
+\newcommand*{\bookunit}[1]{\gdef\af@unit{#1}}
+\newif\ifaf@hit
+\newcommand*{\af@testunit}[1]{\ifdefstring{\af@unit}{#1}{\af@hittrue}{}}
+\newrobustcmd{\notefor}[2]{%
+  \ifdefempty{\af@unit}{\af@hittrue}{\af@hitfalse\forcsvlist{\af@testunit}{#1}}%
+  \ifaf@hit#2\space\fi\ignorespaces}
 \AtEveryBibitem{\undef\af@note\clearfield{note}\clearfield{addendum}}
 \renewbibmacro*{addendum+pubstate}{%
   \ifdef\af@note{\printtext{\af@note}\newunit\newblock}{}%

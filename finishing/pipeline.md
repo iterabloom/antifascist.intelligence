@@ -328,12 +328,14 @@ that names a fixed sequence, not just a build. It means all of this, in order:
    first commit because an entry is recorded against the commit that holds the
    text it was checked against. Its changes go into the second commit.
    **And re-read the dated legal statements** (D-111, Q-042; written in here at
-   D-1437). Three passages state the law or a treaty's status as of a date, and
+   D-1437). Four passages state the law or a treaty's status as of a date, and
    each can be overtaken between one proof and the next: the removal cases in
    `ch18/18_01.tex` and `chC/C.tex` (*Slaughter*, *Cook*, and the bibliography
    note on *Cook*, which says where that dispute stands); the CFPB's funding in
-   `chC/C.tex`; and the Council of Europe Framework Convention's ratifications
-   in `ch16/16_07.tex`. An agent with the network reads each against the
+   `chC/C.tex`; the Council of Europe Framework Convention's ratifications
+   in `ch16/16_07.tex`; and, since D-1461, the record of the Iran campaign's
+   authorization "as of 24 September 2026" in the box of `ch07/07_05.tex` and
+   in `chB/B_06.tex`, which later votes or hostilities overtake. An agent with the network reads each against the
    court's, the depositary's or the agency's own page and reports what has
    changed since the date the text gives; a change to the text is a decision
    row like any other. Last done on 2026-12-03 (D-1437). A run that skips the
@@ -713,6 +715,26 @@ Four things about a figure that a green build doesn't show:
 
 The Markdown export prints the caption with the figure's number and skips the
 picture.
+
+**Bibliography notes in parts (D-1463).** A source cited in several chapters
+is cited for something different in each, and its note used to print whole at
+the first citation in every one of them. A note may be written in parts:
+`\notefor{KEY,KEY}{text}` inside the `note` field, where a KEY is the chapter
+file's `num` in `ORDER.tsv`, the key the distillation uses for the same unit.
+Text outside any `\notefor` prints at every citation; a part prints where the
+citation stands in a chapter its keys name. `gen_book.py` writes
+`\bookunit{KEY}` into `sections.tex` before each chapter, and the preamble's
+`\notefor` reads it. Where no chapter is set (a translated edition, a part
+page, the `--tex` render) every part prints, as the whole note did. A note
+with no parts prints whole. `finishing/tools/bibnote_parts.py --check` runs in
+`check_all.sh`: it fails on a malformed part, a key that is no chapter's, and
+a chapter that cites an entry and would print nothing of its note; it lists a
+part tagged for a chapter that no longer cites the entry. `--show KEY` prints
+what each citing chapter gets, `--repeats` lists the entries cited in more
+than one chapter, and `--apply FILE` splices split notes in, refusing a block
+whose words differ from the note it replaces. When a chapter starts citing a
+source for something new, add a part or widen a part's keys; a renumbering
+changes no key.
 
 **Page-bottom notes (D-906).** `\note{…}` is `\footnote` with a name, for the
 four fifths of the main text that is not the spine (`style.md` §4d). It may

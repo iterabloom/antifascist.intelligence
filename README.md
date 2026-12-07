@@ -28,7 +28,7 @@ I then ask whether a machine could hold a refusal against its operator, and what
 
 Who should hold all of this? Publicly where a market would fail, in common where a state would. That includes forming the machines: every model above the threshold attends a public school, beside human students, before any employer gets it. A final part, conditional on findings nobody can yet make, says what would be owed to one that could be wronged.
 
-I wrote the book with heavy use of language models, including the model inside the pipeline Chapter 1 describes. A note at the end says how I weighed that. The book is still a draft, and most of its revision history is in this repository.
+I wrote the book with heavy use of language models, including the model inside the pipeline Chapter 1 describes. A Note on Method, chapter 39, says how I weighed that. The book is still a draft, and most of its revision history is in this repository.
 
 ## Repository map
 

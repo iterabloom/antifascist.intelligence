@@ -465,6 +465,8 @@ def inline(text, labels):
     text = re.sub(r"\\(?:emph|textit)\{([^}]*)\}", r"*\1*", text)
     text = re.sub(r"\\textbf\{([^}]*)\}", r"**\1**", text)
     text = re.sub(r"\\textsuperscript\{([^}]*)\}", r"^\1^", text)
+    # not Pandoc's ~2~: a tilde is a tie in LaTeX and becomes a space below
+    text = re.sub(r"\\textsubscript\{([^}]*)\}", r"<sub>\1</sub>", text)
     # \standing{...} is a note under a heading saying which of the foreword's
     # claims the text beneath it rests on. A blockquote, not italics: the book
     # sets it italic, but one of the eight notes contains an \emph and Markdown
@@ -537,7 +539,7 @@ def table(lines, labels):
 # paragraphs, and render_lines() reads it as a block (D-906).
 JOIN_ARGS = ("emph", "textit", "textbf", "ref", "autocite", "cite",
              "standing", "runin", "boxtitle", "url", "text",
-             "textsuperscript", "part")
+             "textsuperscript", "textsubscript", "part")
 
 
 def join_split_args(text):

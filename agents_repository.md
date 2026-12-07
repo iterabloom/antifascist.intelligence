@@ -99,8 +99,9 @@ decides tone and editorial judgment in conversation.
   nothing reads it back, and an edit made there is lost the next time anyone
   runs the script. To change the book, change `manuscript/sections/`.
 
-  **What the Markdown does not carry:** page breaks, the table of contents, the
-  title page, and the typeset bibliography. Citations are the book's footnotes,
+  **What the Markdown does not carry:** page breaks, the title page, and the
+  typeset bibliography. It carries a table of contents, and `--upthru N`
+  renders the book only through chapter N. Citations are the book's footnotes,
   taken from an HTML build the script runs first (about a minute) and matched
   to the sources by key (D-776). `--truncate N` cuts each citation's footnote
   after N words and ends it with an ellipsis; the author's own footnotes stay
@@ -119,12 +120,13 @@ decides tone and editorial judgment in conversation.
   every section — and `finishing/refs.bib` inside a `filecontents` block, with
   each file between `%% ===== START <path> =====` and `%% ===== END <path>
   =====` so a passage can be traced back to the file that holds it.
-  **`--no-notes` strips the `note` field from every bibliography entry**, 161 of
-  the 229, taking 670 KB to 608 KB; it is refused without `--tex`. The file
-  compiles as it stands, to the same 164 pages and the same text, but that is a
-  side effect and not the point: five paragraphs break their last line
-  differently, because concatenating the sections drops a space token `\input`
-  contributes at each file boundary. **Page-proof the book from
+  **`--no-notes` strips the `note` and `addendum` fields from every bibliography
+  entry that has one**, 656 fields in 892 entries on 2026-12-06, taking 1,997 KB
+  to 1,745 KB; it is refused without `--tex`. The file is written to compile as
+  it stands, but that is a side effect and not the point, and it does not set
+  the book's pages: concatenating the sections drops a space token `\input`
+  contributes at each file boundary, and no chapter is set for a bibliography
+  note written in parts, so every part prints (D-1463). **Page-proof the book from
   `finishing/tools/build_tex.sh`, never from this file.**
 
 - **The chapter distillation.** `finishing/distillation.md` summarizes the

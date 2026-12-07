@@ -33,4 +33,4 @@ MSG
   exit 1
 fi
 
-echo "pre-commit: invariants pass (frozen, structure, inputs, TOC, cross-refs, named-persons)"
+echo "pre-commit: invariants pass (every check in finishing/tools/check_all.sh)"
