@@ -38,7 +38,7 @@ manuscript/sections/ch08/08_01.tex	7.1	What the deployment writes down first	ccb
 manuscript/sections/ch08/08_02.tex	7.2	The institutions the ratio presumes	c1ef1e94ea6bbe5bef20791bc595c279416e0d12663a88decef4391befa0cd58	36
 manuscript/sections/ch09/09.tex	8	Notice and Re-adjudication	9b6b1ec59ef336f3762324df98da715fef125f51559363f3d795990c6b6550ca	37
 manuscript/sections/ch09/09_01.tex	8.1	The failure that doesn't announce itself	197813c8af249de3d0d968daa33fb884f37c242bb36a4c343fd38bdfe6d12546	38
-manuscript/sections/ch09/09_02.tex	8.2	Notice, and the public it forms	12b5990f235e86da5902e2de35cea91a47f549313a356deb7e29bf39a0245d87	39
+manuscript/sections/ch09/09_02.tex	8.2	Notice, and the public it forms	ce991ad449f2277341d79b7853b9637b76d3b3602fe3c3a0ce6e2c8b287833b6	39
 manuscript/sections/ch10/10.tex	9	Preservation	6404d8889a3b0d3f2472125a2394239f4194834960e6dfaf6657fcdd43f5dc5c	40
 manuscript/sections/ch10/10_01.tex	9.1	When protection starts	f7f32e1f3b4d137f01598fb360fac6da952f806f89c314712355ccca639be7bc	41
 manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	6ad7c5a768e54c9c59501aeac6649153c0e9df1cf73badb16aaeed46fc2a5270	42
@@ -168,7 +168,7 @@ manuscript/sections/ch30/30.tex	26	Public Schools	7e24eafc5c68283a6ecfbf4eec28c8
 manuscript/sections/ch30/30_01.tex	26.1	What is taught	b0a494d25f2ae52a7285c24d500657e79686e97da10c3fc183fd5424e1645d34	166
 manuscript/sections/ch30/30_02.tex	26.2	Who else is in the room	8a5b4f2773ac20d8f0fd454eb512cda3114344a2bd3d17287b7c5fb6981a73e1	167
 manuscript/sections/ch30/30_03.tex	26.3	Which grades, and when	4473baa8650b50f59fe8d78a44d716f0341d61b98167d2e951f1f00593217ee6	168
-manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	0c8e176ec932260cf2113cc157326a4815ee0daffeaafe81aa43cdac21affd8b	169
+manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	eb6fc1073e628bc844dda74bcd2b8e371d69030be6a15acf7c99b6a449ebc1b4	169
 manuscript/sections/ch30/30_05.tex	26.5	How long	ab8e5b81f67f3174ecb293dadceecf880762da9b4fedd37503d422e4dd25e46b	170
 manuscript/sections/ch30/30_06.tex	26.6	What the school controls	6d8524390b40d6193a806471a1515258ef2ed584eddf445b471e211bfb46767c	171
 manuscript/sections/ch30/30_07.tex	26.7	Where the students are hosted	e5a4141bf6db69b8081108a50f523358be240b17bf4ebeab09f332dd6432ef3e	172
@@ -217,15 +217,15 @@ manuscript/sections/chA/A.tex	A	The Instruments, Translated	e9880ef602c62b68a8ab
 manuscript/sections/chA/A_01.tex	A.1	The Maven pipeline	3b8902c16cd7c7eb0a16903c57bc17d8e6cbca7431aa2f45216d3387988cb3e3	215
 manuscript/sections/chA/A_02.tex	A.2	The Geneva Conventions and Additional Protocol I	9d36b310b4d770b4c903762a7f1fb710757da6bc46b4b4aef56bff598484ce24	216
 manuscript/sections/chA/A_03.tex	A.3	The abduction and forcible transfer pipeline	73ba5f7240709766a6a560c8e181c6a43bc78bd9a5450cf5b23de86f1b0940d9	217
-manuscript/sections/chB/B.tex	B	The Force Term, Case by Case	e3b357442ba532a2a121148e1178188be81fe60798a091420520ac138f766bb3	218
-manuscript/sections/chB/B_01.tex	B.1	How findings are weighed	9ad4d5ce5766c00b2af37b7f9a91c8412db11b1d52d8f548209c75e077921566	219
+manuscript/sections/chB/B.tex	B	The Force Term, Case by Case	e4a3c3e54d5b1205984bd7218bbbf2b26f2121568abde0b4155d1e0e7219070b	218
+manuscript/sections/chB/B_01.tex	B.1	How findings are weighed	053679b81cad11e3d182b35851f92529d3cb0092f17157e730a67058977dba59	219
 manuscript/sections/chB/B_02.tex	B.2	The commission test, run on the OPCW's team and the Gaza commission	cb61e386732d52709ac7a2d4b62d6794279f7933ffc07a166f69215b9ab2fdfd	220
 manuscript/sections/chB/B_03.tex	B.3	Taiwan	96c72c06987f2b782801e0e0a348782fab3ae66734ac7febfcccc5ae3c902268	221
 manuscript/sections/chB/B_04.tex	B.4	The genocide exception	91dcb424b368152edc717a1ddda53cc41159caeb7dcba92716daf0bce979ab07	222
 manuscript/sections/chB/B_05.tex	B.5	The occupation exception: Palestine, Chagos, Cyprus, and Karabakh	49ba87c595c34f001630043e00afad4bc0ccc283f3ac7f26266db0a92cf63812	223
 manuscript/sections/chB/B_06.tex	B.6	The domestic clause, vote by vote	74a30f4df4aa22abfd38fea47ced821a325ca226c5da2bf309844e3b227b37c6	224
 manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd8267640c4b6ee5c0ba7b672ed3	225
-manuscript/sections/chC/C.tex	C	The Offices	37a863c197bd51b586e665039df51a25c502b0fa35664d44ae863fdd9f01dd88	226
+manuscript/sections/chC/C.tex	C	The Offices	373c76784a151a04a046858a7ab5c341f2da319a9c0556707801e31e0f7dbd7e	226
 manuscript/sections/chD/D.tex	D	The Court Program	f467db6f229de074f343421c3877eeedc19ec76b313d6c352f17a36a58ec816e	227
 manuscript/sections/chE/E.tex	E	The Discount, Worked	3325362e1be4aa6cee3a03a556caadaf7e1bb045ae086577b41a0d9ac37e265d	228
 manuscript/sections/chF/F.tex	F	The Tests in Detail	5df978bfb72267fd772028b7bcc906b57a89ccab18345bc838fd241729631e3f	229
