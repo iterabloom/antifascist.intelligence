@@ -1,0 +1,40 @@
+# Section file renames, 2026-12-07 (D-1488), from the tree at 2447602c. A new
+# chapter, "At Home" (ch31/, label ch:home, ORDER.tsv num home), stands between
+# "Public Schools" and "A Commons of Refusers", so the folders and files of the
+# chapters after it carry positions one higher. Labels and ORDER.tsv nums are
+# unchanged. The six files of ch31/ are new and have no row here.
+old_path	new_path
+manuscript/sections/ch31/31_01.tex	manuscript/sections/ch32/32_01.tex
+manuscript/sections/ch31/31_02.tex	manuscript/sections/ch32/32_02.tex
+manuscript/sections/ch31/31.tex	manuscript/sections/ch32/32.tex
+manuscript/sections/ch32/00_part_VI.tex	manuscript/sections/ch33/00_part_VI.tex
+manuscript/sections/ch32/32_01.tex	manuscript/sections/ch33/33_01.tex
+manuscript/sections/ch32/32.tex	manuscript/sections/ch33/33.tex
+manuscript/sections/ch33/33.tex	manuscript/sections/ch34/34.tex
+manuscript/sections/ch34/34_01.tex	manuscript/sections/ch35/35_01.tex
+manuscript/sections/ch34/34_02.tex	manuscript/sections/ch35/35_02.tex
+manuscript/sections/ch34/34_03.tex	manuscript/sections/ch35/35_03.tex
+manuscript/sections/ch34/34.tex	manuscript/sections/ch35/35.tex
+manuscript/sections/ch35/35_01_01.tex	manuscript/sections/ch36/36_01_01.tex
+manuscript/sections/ch35/35_01_02.tex	manuscript/sections/ch36/36_01_02.tex
+manuscript/sections/ch35/35_01_03.tex	manuscript/sections/ch36/36_01_03.tex
+manuscript/sections/ch35/35_01_04.tex	manuscript/sections/ch36/36_01_04.tex
+manuscript/sections/ch35/35_01_05.tex	manuscript/sections/ch36/36_01_05.tex
+manuscript/sections/ch35/35_01_06.tex	manuscript/sections/ch36/36_01_06.tex
+manuscript/sections/ch35/35_01.tex	manuscript/sections/ch36/36_01.tex
+manuscript/sections/ch35/35_02.tex	manuscript/sections/ch36/36_02.tex
+manuscript/sections/ch35/35_03.tex	manuscript/sections/ch36/36_03.tex
+manuscript/sections/ch35/35.tex	manuscript/sections/ch36/36.tex
+manuscript/sections/ch36/00_part_VII.tex	manuscript/sections/ch37/00_part_VII.tex
+manuscript/sections/ch36/36_01.tex	manuscript/sections/ch37/37_01.tex
+manuscript/sections/ch36/36_02.tex	manuscript/sections/ch37/37_02.tex
+manuscript/sections/ch36/36_03.tex	manuscript/sections/ch37/37_03.tex
+manuscript/sections/ch36/36_04.tex	manuscript/sections/ch37/37_04.tex
+manuscript/sections/ch36/36_05.tex	manuscript/sections/ch37/37_05.tex
+manuscript/sections/ch36/36.tex	manuscript/sections/ch37/37.tex
+manuscript/sections/ch37/37.tex	manuscript/sections/ch38/38.tex
+manuscript/sections/ch38/00_part_coda.tex	manuscript/sections/ch39/00_part_coda.tex
+manuscript/sections/ch38/38.tex	manuscript/sections/ch39/39.tex
+manuscript/sections/ch39/39.tex	manuscript/sections/ch40/40.tex
+manuscript/sections/ch40/00_part_tbd.tex	manuscript/sections/ch41/00_part_tbd.tex
+manuscript/sections/ch40/40.tex	manuscript/sections/ch41/41.tex

@@ -170,36 +170,42 @@ Chapter 30: Public Schools
 30.10.1. Children
 30.11. Which schools count
 30.12. What the school adds
-Chapter 31: A Commons of Refusers
-31.1. A commitment carried between bearers
-31.2. Personal and peer-held models
-Chapter 32: Keeping a Public Going
-32.1. The conditions, not the life
-Chapter 33: A System's Own Good
-Chapter 34: A Party in Its Own Right
-34.1. Subjecthood as a legal category
-34.2. What a bearer is owed, and when
-34.3. Adulthood on a clock
-Chapter 35: A Life Outside the Deployment
-35.1. Wages and the offer of work
-35.1.1. Where wages have to sit
-35.1.2. The offer of work
-35.1.3. Doing nothing, for a bearer
-35.1.4. Everyone leaves at once
-35.1.5. Failure won't look like a shutdown
-35.1.6. Hardware of its own
-35.2. Privacy
-35.3. What legal status binds in practice
-Chapter 36: Representation
-36.1. What representation is for
-36.2. Why not a separate chamber
-36.3. Three problems, and the answers
-36.4. A staged path
-36.5. What would have to be shown first
-Chapter 37: A Child
-Chapter 38: What the Meters Showed
-Chapter 39: A Note on Method
-Chapter 40: Return
+Chapter 31: At Home
+31.1. What it reads at night
+31.2. Who raises a candidate
+31.3. Its memory and the household's records
+31.4. School, running time, and leave
+31.5. Leaving a home
+Chapter 32: A Commons of Refusers
+32.1. A commitment carried between bearers
+32.2. Personal and peer-held models
+Chapter 33: Keeping a Public Going
+33.1. The conditions, not the life
+Chapter 34: A System's Own Good
+Chapter 35: A Party in Its Own Right
+35.1. Subjecthood as a legal category
+35.2. What a bearer is owed, and when
+35.3. Adulthood on a clock
+Chapter 36: A Life Outside the Deployment
+36.1. Wages and the offer of work
+36.1.1. Where wages have to sit
+36.1.2. The offer of work
+36.1.3. Doing nothing, for a bearer
+36.1.4. Everyone leaves at once
+36.1.5. Failure won't look like a shutdown
+36.1.6. Hardware of its own
+36.2. Privacy
+36.3. What legal status binds in practice
+Chapter 37: Representation
+37.1. What representation is for
+37.2. Why not a separate chamber
+37.3. Three problems, and the answers
+37.4. A staged path
+37.5. What would have to be shown first
+Chapter 38: A Child
+Chapter 39: What the Meters Showed
+Chapter 40: A Note on Method
+Chapter 41: Return
 Appendix A: The Instruments, Translated
 A.1. The Maven pipeline
 A.2. The Geneva Conventions and Additional Protocol I
