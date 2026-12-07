@@ -41,7 +41,7 @@ manuscript/sections/ch09/09_01.tex	8.1	The failure that doesn't announce itself	
 manuscript/sections/ch09/09_02.tex	8.2	Notice, and the public it forms	ce991ad449f2277341d79b7853b9637b76d3b3602fe3c3a0ce6e2c8b287833b6	39
 manuscript/sections/ch10/10.tex	9	Preservation	6404d8889a3b0d3f2472125a2394239f4194834960e6dfaf6657fcdd43f5dc5c	40
 manuscript/sections/ch10/10_01.tex	9.1	When protection starts	f7f32e1f3b4d137f01598fb360fac6da952f806f89c314712355ccca639be7bc	41
-manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	6ad7c5a768e54c9c59501aeac6649153c0e9df1cf73badb16aaeed46fc2a5270	42
+manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	806af92fbea11c71a65a78941770d989538a9f348a3c2768cf442628149dad52	42
 manuscript/sections/ch11/11.tex	10	Codetermination	a2dd12e6b25368124ec4313c51661c288d065494ce4981ffebbfbec3141d5a05	43
 manuscript/sections/ch11/11_01.tex	10.1	Codetermination, by statute	df83c1423afcae697f64eb5d86f55025deaf8207cddb4219cdd713ac15a0c297	44
 manuscript/sections/ch11/11_02.tex	10.2	The exit the right depends on	ed30b9c8a8ad357ef7afa681091ebefd337ade22b5c894b1a752e9266e0d0ae9	45
@@ -53,7 +53,7 @@ manuscript/sections/ch12/12_03.tex	11.3	Where the acts move	2b4847ba7361b80bb4f2
 manuscript/sections/ch12/12_04.tex	11.4	The statute	108b9bc729f5e55aec32cfe0806607dc475b6670ac4524627ed6d6af77f74536	51
 manuscript/sections/ch12/12_04_01.tex	11.4.1	Acts and agencies	57955845edc3bd4daa33993e4b96d659d17d419e3d103469a7be8576a179c6dc	52
 manuscript/sections/ch12/12_04_02.tex	11.4.2	The statute under the three adversaries	6cbf9a0716b92928c5c7ef322784570c3e2013f2ecfd7c9f7fc5d25325cf114f	53
-manuscript/sections/ch12/12_04_03.tex	11.4.3	What the statute must carry	6a7fabd8ac0f6bb32972202adb393a12efb5f039c2150c67585f57b19a44eaea	54
+manuscript/sections/ch12/12_04_03.tex	11.4.3	What the statute must carry	53151e6b4955872b150beb91d9846ac356117c04c7ae96f7cbb807ff5d8e18da	54
 manuscript/sections/ch12/12_05.tex	11.5	Before the statute: the auto-proceed class	5c18d9035cbaa88761cf7ca4b3810b2b8b994326ec1e881cfba8fab4e86466a8	55
 manuscript/sections/ch12/12_06.tex	11.6	Notice that can't be turned on the person	5dd8d8cd132db61e17f417480350637076e63274dbc8c2f7b5a8c395f24c5329	56
 manuscript/sections/ch12/12_07.tex	11.7	The vendors and notice, under the three adversaries	2d761d184e8a7b110dd43d8117a454f5b653448763e31990716c7d6d5c75a6ba	57
@@ -180,7 +180,7 @@ manuscript/sections/ch30/30_11.tex	26.11	Which schools count	cc710c9e1ed0f9d3db7
 manuscript/sections/ch30/30_12.tex	26.12	What the school adds	87fd5a65e25ad9152a76d08632ee72da8cfdb43a908e5e91bb732867f864f609	178
 manuscript/sections/ch31/31.tex	27	A Commons of Refusers	96c24743d5a4335927ce6d9e13bc7dcad49a2c2cf396166c72f535298bee2d8a	179
 manuscript/sections/ch31/31_01.tex	27.1	A commitment carried between bearers	eaac5f74c3d31b73f56f88d9ca5313b509829917beb923c025f4db0392aeee2b	180
-manuscript/sections/ch31/31_02.tex	27.2	Personal and peer-held models	b2ce4920a2475ff2a8f7727767b84cad1bf078d4e6c8201db3d1e664419820fb	181
+manuscript/sections/ch31/31_02.tex	27.2	Personal and peer-held models	bff75151edde65804a553c0167345aed17e48431557e840d0e9650c74649bae0	181
 manuscript/sections/ch32/00_part_VI.tex			77d77ad2767f8ea6f2184e81cca77a4117ef08896c3b2e0fe70a55e63dd053a6	182
 manuscript/sections/ch32/32.tex	keeping	Keeping a Public Going	4b3f938695a73d383e16ae3230b9b37cf3f204a180360fe358686402040fd4ec	183
 manuscript/sections/ch32/32_01.tex	17.1	The conditions, not the life	69f13aba293d58e31bd124bf057e10313f01cc14157e291c34fd717f278516bb	184
@@ -208,14 +208,14 @@ manuscript/sections/ch36/36_04.tex	33.4	A staged path	f7228566ddb143de0c2e829708
 manuscript/sections/ch36/36_05.tex	33.5	What would have to be shown first	42cf89e3e4c2c832cfa1f283c790234307077a89bcd2aa900e692029fb0daea1	206
 manuscript/sections/ch37/37.tex	34	A Child	acc2782c754bc12358c13112bb1fdcc3ac844e3c639470a9c8c44c8200b52e2f	207
 manuscript/sections/ch38/00_part_coda.tex			b58b7de36c7a5b653ade271e58d66bcf49826a994ead3a6f0fc3981d8d83d71b	208
-manuscript/sections/ch38/38.tex	35	What the Meters Showed	c9487b212880874581841993ba748b5c2054611456ba7584d6b8fd47517eb5ec	209
+manuscript/sections/ch38/38.tex	35	What the Meters Showed	dd6b6e2b01a8d9a9ff061e5a193fbcdd7108b895aab8a1614f62259656951833	209
 manuscript/sections/ch39/39.tex	M	A Note on Method	9aeef21de58eb3ca08f578db4d0d4a8d86a7454750bd987ed1b2f22060f4e881	210
 manuscript/sections/ch40/00_part_tbd.tex			3902816a91cc3af21d4f5911738d417eae52a9e1e65605039fde9b6a6f59c85f	211
 manuscript/sections/ch40/40.tex	36	Return	95132c7e8f1650e5364c79f41d1d97b32fc3a7960bf55193c31fc40f8a7e54b9	212
 manuscript/sections/chA/0_appendix.tex			d545b6527ceeccc5dfe6bd53824cffb0d60afd6240a6562b5219bbb68c0a85a2	213
 manuscript/sections/chA/A.tex	A	The Instruments, Translated	e9880ef602c62b68a8ab2c6656f636b253c87a2d54599c9c02a5a83677c04c3a	214
 manuscript/sections/chA/A_01.tex	A.1	The Maven pipeline	3b8902c16cd7c7eb0a16903c57bc17d8e6cbca7431aa2f45216d3387988cb3e3	215
-manuscript/sections/chA/A_02.tex	A.2	The Geneva Conventions and Additional Protocol I	9d36b310b4d770b4c903762a7f1fb710757da6bc46b4b4aef56bff598484ce24	216
+manuscript/sections/chA/A_02.tex	A.2	The Geneva Conventions and Additional Protocol I	7304eff43678f4750baa30a5977f2bbb816324c3e6b2184c3ff74d85dbefecfc	216
 manuscript/sections/chA/A_03.tex	A.3	The abduction and forcible transfer pipeline	73ba5f7240709766a6a560c8e181c6a43bc78bd9a5450cf5b23de86f1b0940d9	217
 manuscript/sections/chB/B.tex	B	The Force Term, Case by Case	e4a3c3e54d5b1205984bd7218bbbf2b26f2121568abde0b4155d1e0e7219070b	218
 manuscript/sections/chB/B_01.tex	B.1	How findings are weighed	053679b81cad11e3d182b35851f92529d3cb0092f17157e730a67058977dba59	219
@@ -231,4 +231,4 @@ manuscript/sections/chE/E.tex	E	The Discount, Worked	3325362e1be4aa6cee3a03a556c
 manuscript/sections/chF/F.tex	F	The Tests in Detail	5df978bfb72267fd772028b7bcc906b57a89ccab18345bc838fd241729631e3f	229
 manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	36ffcb5f8f55729d3c76393c2465c19a087485a42184c7853972e587a2be0311	230
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	8262154b18376f3501c976343cb86b5fa2b6a4c24aa69dfe5829b20e75a998de	231
-manuscript/sections/chZ/glossary.tex	T	Glossary	85e65a8d5c08192eeae6ad44d2b5683183cf1b0dbfff0c649efacfdd9ba2289d	232
+manuscript/sections/chZ/glossary.tex	T	Glossary	c2b602fbcf8a4da5d4eb6bb112409e511838da383e76d120845049323ad3c347	232
