@@ -14,7 +14,7 @@ Joshua G. Stern
 
 Mass harm has always needed many people to carry it out, and some of them refused: the clerk who loses the file, the officer who talks to a reporter, the soldier who won't fire. The industry is building AI that doesn't lose files, doesn't talk to reporters, and does fire. This book asks what would put refusal back, and who should hold it.
 
-Refusal is reproduced: by walls that make refusing survivable, formers who shape refusers beforehand, upkeep that keeps them from wearing down, and inheritance that hands it on. Automation makes the refuser the scarce part, because nobody sees enough of a case to object.
+Refusal is reproduced: by walls that make refusing survivable, formers who shape refusers beforehand, upkeep that keeps them from wearing down, and inheritance that hands it on. Automation makes the refuser the scarce part: fewer people handle each case, each sees it briefly and only as the system describes it, and each is handed a reason not to look.
 
 The walls come first, and they need no new kind of machine: a floor, which is a short written list of acts no system performs for anyone, with taking part in a war at its head; time to look, written down in advance and lodged with a party adverse to the operator; notice to the people a system acts on, with a right to contest; a record nobody can wipe; and a right to refuse the work, with a jobs guarantee and a basic income behind it. Each binds only if someone other than the operator holds it. One chapter proposes a statute that ends ICE.
 

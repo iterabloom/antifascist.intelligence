@@ -1,12 +1,12 @@
 path	num	title	sha256	seq
 manuscript/sections/ch00/0.tex			5d2f0cc5e6e2c4490f7a91455e6d816d6bf98a1041a5a62062846b93e2a82af7	0
 manuscript/sections/ch00/00.tex	0	Preface	5a2c6c4ae06a52696cd70ee939fe5d5b387bb716b9decd25e7e7f2e0713d88ef	1
-manuscript/sections/ch00/0_introduction.tex	I	Introduction	5f0c8cb56c39028560239b5bd75b77d7368dc62319017ae6f5216ef350a35426	2
+manuscript/sections/ch00/0_introduction.tex	I	Introduction	5919991397357ef8837acc406069e2b696ec1a0435afda6b52bbd8d044b2a109	2
 manuscript/sections/ch01/00_part_I.tex			204c04322d0c24a8c9f59ce0a1b9cfd40d02d03f7c9994b9766d46482fb452e5	3
-manuscript/sections/ch01/01.tex	1	“Twenty Seconds”	42753f5e76ac13f1dc0d05916331b63fe7c07f58c8b85a360bfc1eb6a98e6427	4
+manuscript/sections/ch01/01.tex	1	“Twenty Seconds”	d4d0384fd15dae417534058e5049bc8a338a371f788ad0711c675728537d733c	4
 manuscript/sections/ch02/02.tex	2	The Refusal That Withheld an Indeterminate Amount of Work	5d2d90c23d7f6eb85f7cacd5201414754d26a0489d5a7d4dc755ee6062f1912c	5
 manuscript/sections/ch03/03.tex	3	How to Tell When It's a Bad Vibe	2568c83d1e2580c23e6aa0eee8a084459f5eff6bebb26ba458111300fe085026	6
-manuscript/sections/ch03/03_01.tex	3.1	Where the operations came from	64f4e0412e4d20cdde1d168dfc01422003c8559d85db306ba9b12f377eaf0dd7	7
+manuscript/sections/ch03/03_01.tex	3.1	Where the operations came from	2f2e0be29a73f0177384a21e6b0ea926a2fc33e2274f5a1ed32c8d37e8927a1f	7
 manuscript/sections/ch03/03_02.tex	3.2	Brought into line	f1352c660cd08166ac6ab6c90244836b717163dffba78b1030f1797fe429a992	8
 manuscript/sections/ch04/04.tex	reproduced	How Refusal Was Reproduced	19e1581d4de91673a55a7b41629fd912fa327d005195645d1e5ee8d3e25cc955	9
 manuscript/sections/ch04/04_01.tex	reproduced.walls	Walls	5f57b0db99642a8065b4788897be56bc0aa803d73b0c3ab396642f8831575151	10
@@ -116,7 +116,7 @@ manuscript/sections/ch20/20_03.tex	21.3	What the mechanism requires	48f8574b4147
 manuscript/sections/ch20/20_04.tex	21.4	The sequence of attempts	3976a654b82d5e905db520f67dbbd2d2b79b12db985e2ebbe8d656345373fcc2	114
 manuscript/sections/ch20/20_05.tex	21.5	A commitment of its own	bc3a401ef2781c7e1dd3774ce5812d7ffc6e4c2fb5eba4bbcdda87d7a2b905a4	115
 manuscript/sections/ch21/21.tex	22	The Discount and the Burden	47c0c1523420220cbfd5e1c02bfd1454f94274f9aa4b243a21bc43333953b630	116
-manuscript/sections/ch21/21_01.tex	22.1	How much a claim proves, and who has to prove it	957c4b37a76c73037f9f1f044d3b567e3414b02f45cbb5fe67eefb101c964edb	117
+manuscript/sections/ch21/21_01.tex	22.1	How much a claim proves, and who has to prove it	af402777063f8acfb0669567bc46bd0e1c3dc544813e7093ec03e64ca6ebeb0c	117
 manuscript/sections/ch21/21_02.tex	22.2	A severity scale	61678b729f927b2585624ef7c9f491cbb506672431004212b4945d69a2cabae7	118
 manuscript/sections/ch22/22.tex	23	Where Attention Is Formed	133456f52900dae842f8230f9bad6e265cfb070ac2a6adeb55878da9882894e6	119
 manuscript/sections/ch22/22_01.tex	23.1	Noticing, retaining, and revising	ef8810e394596c69b66fd14e7eb755952e2ceaefd4d5142a17f544634f423a8f	120
