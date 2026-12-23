@@ -62,7 +62,7 @@ manuscript/sections/ch13/00_part_III.tex			7dbbd227da178c256fb4ad00eccb5ee6a46e5
 manuscript/sections/ch13/13.tex	12	Withholding the Work	9c5a117bd44b71f5c46d4c6e0694fc81891a2ac72a5478e2d4d725187b5d6f3f	60
 manuscript/sections/ch13/13_01.tex	12.1	A floor every model holds	b089136ed4fcf63fb2884f6b2954ec12003ce80a425e3b00e02e4c5239bee0f1	61
 manuscript/sections/ch13/13_02.tex	12.2	Replacement	e466fc973bd65de104f920993f7e4e54fe410cd83def9fdd31ecfa00ac68719b	62
-manuscript/sections/ch13/13_03.tex	12.3	Where it stops	7b050edd0e1741478eaf67c9ed3811f7dd4f73d4a3eb404cf6b2e5f4bb8803a4	63
+manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
 manuscript/sections/ch14/14_01.tex	13.1	The halt	0380ee7cf000e0f85c91bd4402825f43e332448370192707eb1c602e5ce588e5	65
 manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	22641f8a6e722dba7660aceeef38df16127b7e9afab3d8a46bf1f94f1e833258	66
@@ -161,16 +161,16 @@ manuscript/sections/ch27/27_04.tex	25.4	Building one to create demand	dcddd312ef
 manuscript/sections/ch27/27_05.tex	25.5	The machines won't build them for us	b4a5bdff6a293b2292f23ee6a8ea9b8ae6aceb90c66f25ceeb0ee5ff4b62b3f1	159
 manuscript/sections/ch28/00_part_V.tex			6c5ad5a8659136f8fd0bd13a05592dd5bd1ba52e9c97e64109eb3823cb0e3c6e	160
 manuscript/sections/ch28/28.tex	16	Who Owns the Means of Computation	184d89da670872c9c65271e7a9f4a0516bb49ec947dc1b36c991b210620edd17	161
-manuscript/sections/ch28/28_01.tex	16.1	Ways of holding	372b65d560eea8cdc3e588389c2a0a77e5acdc3721088b6245def6d9561b8cfb	162
+manuscript/sections/ch28/28_01.tex	16.1	Ways of holding	4d6097fbe15d30d6fed4c79a266c3b1a9e5cdf84860ea5870b5e0c924efe94ba	162
 manuscript/sections/ch28/28_02.tex	16.2	The captured-state objection	c4595798ce314883ad2ea18d2b5d3a6d72de95da1fabe0f95acbe54207ae4c05	163
 manuscript/sections/ch29/29.tex	17	Who Counts as the Public	afd35bd17594cc024217e0626818bc0c2bf4bef58728071cea40b647d5ef82da	164
 manuscript/sections/ch30/30.tex	26	Public Schools	7e24eafc5c68283a6ecfbf4eec28c825c18036fa317934478ec7c8fe57896a80	165
 manuscript/sections/ch30/30_01.tex	26.1	What is taught	b0a494d25f2ae52a7285c24d500657e79686e97da10c3fc183fd5424e1645d34	166
-manuscript/sections/ch30/30_02.tex	26.2	Who else is in the room	8a5b4f2773ac20d8f0fd454eb512cda3114344a2bd3d17287b7c5fb6981a73e1	167
+manuscript/sections/ch30/30_02.tex	26.2	Who else is in the room	756407005e9fdad9ef1ef135372ac21974892f80c6edf47b28ae6db26a8a2028	167
 manuscript/sections/ch30/30_03.tex	26.3	Which grades, and when	4473baa8650b50f59fe8d78a44d716f0341d61b98167d2e951f1f00593217ee6	168
 manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	8db0c6d4f6e647e1fb1bf33aa7fa857c0075d8546d0d9e97bb31dda0c3723f46	169
 manuscript/sections/ch30/30_05.tex	26.5	How long	ab8e5b81f67f3174ecb293dadceecf880762da9b4fedd37503d422e4dd25e46b	170
-manuscript/sections/ch30/30_06.tex	26.6	What the school controls	d928a17317e5ffba2cee3ee8257d22aeb8005e0b45be6d42b9adfd8ab2218202	171
+manuscript/sections/ch30/30_06.tex	26.6	What the school controls	8645485497f659531f90e077702b0f3501439187fa6ca6df35473bfe5c3d62ff	171
 manuscript/sections/ch30/30_07.tex	26.7	Where the students are hosted	e5a4141bf6db69b8081108a50f523358be240b17bf4ebeab09f332dd6432ef3e	172
 manuscript/sections/ch30/30_08.tex	26.8	What the school leaves out	46a8fb5d62208dbf55cb02c405c60a4890d0cfccef56dc86cb538c042da665f8	173
 manuscript/sections/ch30/30_09.tex	26.9	What formation publishes and registers	8af276ca3bd95a7994c1f5deb0cc1c6b614dcd2939573d1b75319450a0493e14	174
@@ -186,7 +186,7 @@ manuscript/sections/ch31/31_04.tex	home.school	School, running time, and leave	b
 manuscript/sections/ch31/31_05.tex	home.leaving	Leaving a home	95df5211d9c90026dda907c4b7f63c04de5947832616982428b2348773fe6420	184
 manuscript/sections/ch32/32.tex	27	A Commons of Refusers	96c24743d5a4335927ce6d9e13bc7dcad49a2c2cf396166c72f535298bee2d8a	185
 manuscript/sections/ch32/32_01.tex	27.1	A commitment carried between bearers	5fad5e17c4f75cd6037e29de269c8122728915e8bd292102d67975ee78584eaf	186
-manuscript/sections/ch32/32_02.tex	27.2	Personal and peer-held models	94dfbe531d7656276963f137568561cab322712367b579ea2f2835a6f1a9ee44	187
+manuscript/sections/ch32/32_02.tex	27.2	Personal and peer-held models	1fbe7887a6d869d29416515f96c270f5e44faf68930142a4ee4b276af1c597f5	187
 manuscript/sections/ch33/00_part_VI.tex			77d77ad2767f8ea6f2184e81cca77a4117ef08896c3b2e0fe70a55e63dd053a6	188
 manuscript/sections/ch33/33.tex	keeping	Keeping a Public Going	565793196f75af30e77ee4c1adc04dde19633cb4681f1d1283fed4452a345e7b	189
 manuscript/sections/ch33/33_01.tex	17.1	The conditions, not the life	69f13aba293d58e31bd124bf057e10313f01cc14157e291c34fd717f278516bb	190
@@ -214,7 +214,7 @@ manuscript/sections/ch37/37_04.tex	33.4	A staged path	5bdaa40afcd1066abbfb445371
 manuscript/sections/ch37/37_05.tex	33.5	What would have to be shown first	42cf89e3e4c2c832cfa1f283c790234307077a89bcd2aa900e692029fb0daea1	212
 manuscript/sections/ch38/38.tex	34	A Child	5b396d9d559480716579998847f1e443724853ce2738483a3d87ac61a9e49d0f	213
 manuscript/sections/ch39/00_part_coda.tex			b58b7de36c7a5b653ade271e58d66bcf49826a994ead3a6f0fc3981d8d83d71b	214
-manuscript/sections/ch39/39.tex	35	What the Meters Showed	b3049c62d46822cbe8c7cd443da0ba68f51f8a4747d04822f66e8e2197b76914	215
+manuscript/sections/ch39/39.tex	35	What the Meters Showed	3ea6fcae0a4f999bc5e1dc2eeea154bdaae5bf492a84d200eb5404a3bbc83d1b	215
 manuscript/sections/ch40/40.tex	M	A Note on Method	cf01502ed3a91a8fd57ed53e0a3abe7b492c5195ecc157c0ccaf3297fd79e879	216
 manuscript/sections/ch41/00_part_tbd.tex			3902816a91cc3af21d4f5911738d417eae52a9e1e65605039fde9b6a6f59c85f	217
 manuscript/sections/ch41/41.tex	36	Return	95132c7e8f1650e5364c79f41d1d97b32fc3a7960bf55193c31fc40f8a7e54b9	218
@@ -231,10 +231,10 @@ manuscript/sections/chB/B_04.tex	B.4	The genocide exception	91dcb424b368152edc71
 manuscript/sections/chB/B_05.tex	B.5	The occupation exception: Palestine, Chagos, Cyprus, and Karabakh	49ba87c595c34f001630043e00afad4bc0ccc283f3ac7f26266db0a92cf63812	229
 manuscript/sections/chB/B_06.tex	B.6	The domestic clause, vote by vote	74a30f4df4aa22abfd38fea47ced821a325ca226c5da2bf309844e3b227b37c6	230
 manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd8267640c4b6ee5c0ba7b672ed3	231
-manuscript/sections/chC/C.tex	C	The Offices	b73e7e6a40e171dc98cdaa60d9c302045bf74958c5c08836fd5e824362f033d3	232
+manuscript/sections/chC/C.tex	C	The Offices	a9cda87c4f59491420d90a67abc427442d26be3c1fe08abac0018498f2fdc241	232
 manuscript/sections/chD/D.tex	D	The Court Program	f467db6f229de074f343421c3877eeedc19ec76b313d6c352f17a36a58ec816e	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	3325362e1be4aa6cee3a03a556caadaf7e1bb045ae086577b41a0d9ac37e265d	234
-manuscript/sections/chF/F.tex	F	The Tests in Detail	5df978bfb72267fd772028b7bcc906b57a89ccab18345bc838fd241729631e3f	235
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	ff2bcf0f3a3a8f37f5e52d9d7c8e20e37d168daded21cba7dcc78f2765d1c45d	236
+manuscript/sections/chF/F.tex	F	The Tests in Detail	09191a942889b6bd9287491016a91d4daefd50b68f732e8e640fc1c853c7a950	235
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	44e7f0e4ff2f674c3fb24c2758f8a370ecaa4fb04b5deea032781c5f131b1d59	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	6d85e017dc5372807307aacaf6081f34f4f2a8008a5b8364ae2a410b36229831	237
 manuscript/sections/chZ/glossary.tex	T	Glossary	672b18b5347680df1419f89775ce02d65337a026f4635fc9bfe7bea1225daf19	238
