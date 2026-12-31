@@ -16,6 +16,42 @@ December). This file says what is taken from it and in what order. The argument
 is repaired first, the facts second, the prose third, and the main text does
 not grow.
 
+## Where it stands
+
+As of the proofs of D-1633 (commit `ab0a411d`), the end of 31 December's
+session. This section is the only part of the file kept current; the passes
+below are as first written.
+
+- **Pass 1, done:** steps 1, 2 and 4 (D-1618 to D-1622); step 3, chapters 19,
+  20 and 23 and Appendix F (D-1620, D-1621, D-1628, D-1629); and from step 5
+  the rule of order, the seat on the review body, chapter 29's additions and
+  the grounds of majority, with the case of a flaw an adult has not acted on
+  (D-1622, D-1623, D-1630 to D-1632). The order departed from the list: step 5's
+  decided items went in before chapter 20 and Appendix F, which waited on the
+  double-check of D-1625.
+- **Pass 1, next:** what is left of chapter 35 (the clock's length and who sets
+  it, the literacy-test analogy, and three smaller items); then step 6,
+  Appendices B, D and H; then step 7, the Introduction and the Preface. Not
+  started: any of step 6 or step 7. Appendix B was read only in fragments.
+- **Waiting on the author:** the curriculum passage of §20.5, which he pinned
+  (D-1630); what “a rebuttable clock” is in the first Decision (D-1631); whether
+  Appendix B's licenses lapse; moving §19.5 forward, which renumbers; and the
+  points D-1618, D-1619 and D-1628 list as his to rule on.
+- **Budget.** The rule under “Ground rules” that a chapter does not grow was
+  not kept: the manuscript went from 219,347 words to 223,759 with almost
+  nothing cut. On 31 December the author said he is not cutting now, so no cut
+  pass is planned and the additions stand. The rule is suspended until he
+  says otherwise.
+- **Facts.** The flagged-facts report of 31 December settled twenty of thirty
+  rows and left ten open; its findings are written into the revision plan's
+  fact items and none is applied to the manuscript. The ten open rows wait on
+  a researcher the author runs himself, from
+  `~/book-scratch/research-prompt_plan-flagged-facts_2026-12-31.md`, outside
+  the repository. The double-check and recheck of D-1625 are beside it.
+- **Passes 2 to 5** are not started.
+- **Whose wording.** Everything Pass 1 put into the manuscript is the session's
+  wording except the rulings the decision rows quote; each row says which.
+
 ## Ground rules
 
 - **Reader.** The body is written for a politically serious reader who is not a
