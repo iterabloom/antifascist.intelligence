@@ -35,8 +35,13 @@ below are as first written.
   started: any of step 6 or step 7. Appendix B was read only in fragments.
 - **Waiting on the author:** the curriculum passage of §20.5, which he pinned
   (D-1630); what “a rebuttable clock” is in the first Decision (D-1631); whether
-  Appendix B's licenses lapse; moving §19.5 forward, which renumbers; and the
-  points D-1618, D-1619 and D-1628 list as his to rule on.
+  Appendix B's licenses lapse; moving §19.5 forward, which renumbers; whether
+  the Genocide, Racial Discrimination and Child conventions join chapter 6's
+  list of instruments; and where the two licenses of §7.8 meet inside Gaza.
+  Four passages the session told him were the most consequential of its
+  wording: §6.1's sentence that makes the tilt toward refusing contingent,
+  §6.2's sentences on proportionality under Departure 4, §7.8's on 7 October,
+  and chapter 30's opening under the new definition of a former.
 - **Budget.** The rule under “Ground rules” that a chapter does not grow was
   not kept: the manuscript went from 219,347 words to 223,759 with almost
   nothing cut. On 31 December the author said he is not cutting now, so no cut
