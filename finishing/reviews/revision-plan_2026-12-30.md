@@ -126,13 +126,8 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 - Ask the central question once and shorten the Arendt section.
 - Use the fuller portrait of the officer.
   - The officer in chapter 1 is called “the reluctant one.” The source also has him preferring the statistical system to a grieving soldier and finding its coldness a help. His retrospective objection is largely that the policy puts Israelis at risk too. Including this would strengthen the point that output hides attitude.
-- Investigate how the reported accounts of Minab fit together before rebuilding the chapter’s account. The warnings that were overridden or had nowhere to go are the lead to follow.
-  - The tension: these notes carry three accounts of the machine’s part, one per bullet below. Nothing here establishes whether they describe the same system, whether the system that raised the alerts was Maven, or whether all three can be true. Investigate at the original sources before the chapter leans on any one of them. Until that is done, attribute each account wherever it appears, in chapters 1 and 18 and Appendix F, and state none as settled.
-    - Maven returned the school as a recommended target, as chapter 1 says. Sources place the building on a U.S. target list, and some reporting supports its being a first-day target. But an Asser Institute legal analysis, relying on *New York Times* reporting, leaves open whether Maven’s Claude-based tools were used in this strike. The supporting reporting doesn’t resolve the tension.
-    - CNN’s sources describe a targeting system that had flagged the old intelligence, and senior officers who approved sites over the alerts, reportedly to avoid slowing the opening of the war. If this reporting holds, Minab may be stronger evidence than the book realizes. It nearly answers chapter 1’s question: a machine objected, and the room overrode it. It would also support the claim that matters most: a warning needs a recipient the operator doesn’t control.
-    - Staff counted on Maven to flag outdated intelligence, which implies it stayed silent: later reporting says some Central Command personnel counted on Maven’s AI to do so. Bloomberg reports that officials faulted old intelligence, compressed review and some personnel leaning too hard on Maven. A Pentagon review faulting over-reliance is also reported, but its findings remain unpublished. Palantir rejects the blame and disputes that over-reliance contributed. The dispute belongs beside the claim that Maven recommended the school, which needs careful sourcing, especially since chapter 18 uses Minab as its test case.
+- Left from the Minab accounts, which chapter 1 now sets out from Bloomberg and CNN as the session read them (D-1615):
   - Stale Defense Intelligence Agency data was the reported cause, with Central Command officers setting the coordinates. Investigate how this fits with Maven “returning” the school as a target.
-  - The best new example: an analyst reportedly logged changes at the site by 2019, in a system with no link to the main targeting database. Someone noticed, and the warning had nowhere to go. Minab may therefore not show a failure of noticing.
 
 ### Chapter 2
 
@@ -656,26 +651,18 @@ Each still needs checking at its source.
     - Airwars estimates 157 to 168 and has names for 157. A count built from names would be a second origin, independent of the prosecutor’s, which bears on Table 40.1’s “one origin.” Whether the UN mission’s 157 and Airwars’s 157 are the same information is not known from these notes.
     - The 168: these notes have the prosecutor’s figure revised down from 168, and have earlier official statements and *Military Times* saying at least 168. The book credits 168 to the mayor alone. Check who gave it, and whether “at least” belongs with it.
   - What a second look could change: the two ends of the range in chapter 1’s note (155 to nearly 200, if both hold up), the attribution of 168, and Table 40.1’s count of origins. The figure in the text, 156 as the prosecutor’s final toll, isn’t in question.
-- Maven “returned” the school: the accounts of what Maven did conflict. They are set out under chapter 1 in the plan, with their sourcing and the rule for attributing them in chapters 1 and 18 and Appendix F.
-- When Claude left Maven: disputed, so double-check the timing and report the conflict.
-  - The department’s account: in a September 2026 statement a senior Pentagon official, Emil Michael, said the Maven and Palantir work had moved “months ago”. He has a stake, but the claim needs addressing. By 5 October the department was saying its use had ended.
-  - The BBC’s account: former officials and contractors said Claude was still running in Maven, including for operations against Iran, until shortly before confirmation that use had ended reached the BBC on 5 October. The notes date this three ways (“around the start of October”, “roughly a week before 5 October”, “only days earlier”). It was found in secondary coverage, so cite the original and take the date from it.
-  - The footnote on Claude’s removal stops at the September deadline, before the 5 October confirmation.
-  - Chapter 11: the chapter uses a September figure of 90 percent, from the same statement, to show when work left the targeting platform. Report the conflict there.
-  - Chapter 13: check that the 12–18-month recertification estimate in the text doesn’t contradict the footnote that has Maven’s transition finishing well before mid-September, and if it does, lead with what happened. If the department is right, the chapter’s claim that the model wasn’t replaceable weakens; if the BBC’s sources are right, it strengthens.
+- When Claude left Maven: the conflict is reported in chapters 2, 11 and 13 (D-1615); one thing is left.
+  - The BBC’s account of 5 October is cited from a secondary report (`runtimewire2026ceased`), the BBC’s site being closed to automated readers. Read the original, by Kali Hays and Daniel Bush on a research report’s account, and cite it in its place.
 - Claude’s role in Maven targeting: hedge it wherever it appears, and cite the reporting directly.
   - Sourcing: one survey of the coverage traces the Claude claims, the ranking claim included, to a pair of anonymous sources, and found no support for a legal-review step. *Military Times* offers no specific source for saying Claude drafted Maven’s legal justifications. One analyst describes a coordinating role without direct targeting recommendations. A March report said investigators doubted Claude was involved and pointed to human error, and former officials faulted people and stale data for the strike itself, not AI. Later coverage calls Claude’s part unproven. The Asser Institute analysis in chapter 1’s Minab item in the plan bears on this too.
   - Preface: treat the reports as disputed, as chapter 1 does.
   - Chapter 2: it lacks chapter 1’s hedge. Add it.
   - Chapter 13: it states as fact the target-ranking and legal-justification account that chapter 1 attributes to one disputed report.
-  - Chapter 18: repeat chapter 1’s caution that Claude’s role at the school is unknown.
 - Pretraining block: separate the announcement from the effective date; add the fallback and the stated reason.
   - Chapter 24 should separate the two dates: the policy was announced on 18 December and, by Anthropic’s notice, takes effect with its next Opus model, not with all of Claude. Call it “announced,” and check the tense at press time: users of the next Opus model are the first affected.
   - The company’s stated reason, safety, should appear even if discounted.
   - The exemption for internal models is described correctly.
   - Add that the apps fall back to an older model, so blocked work can continue on an earlier Claude.
-- Claude’s constitution: recheck every quotation against the archived January text.
-  - Which text: a new version appeared on 21 December 2026, and the cited URL now serves it, worded differently from the January 2026 PDF. Chapter 17’s quotations match the [archived first version](https://www.anthropic.com/constitution/v1), not the revised text; the January PDF has most of the quoted phrases. Recheck every quotation against it.
 - Literacy test: “every white applicant passed” needs a source, and *Guinn* is weak support.
   - *Guinn* struck Oklahoma’s literacy test down along with the grandfather clause in 1915, so it wasn’t in force when Lane was refused in 1934. The claim in chapters 3 and 35 that “every white applicant passed” has no source, and the clause exempted many white voters from the test. It is an absolute that needs a source or a qualifier.
   - In chapter 35, the note citing *Guinn* (footnote 1242) describes an *exemption* from the literacy test, while the sentence it supports says every white applicant *passed*, so it doesn’t show white applicants passing a discretionary test.
@@ -697,9 +684,6 @@ Each still needs checking at its source.
   - Add the April 2026 panel order to shut it down and the full D.C. Circuit’s June 2026 decision setting that ruling aside and agreeing to rehear the matter. Its own decision was still pending in mid-November; no en banc decision or anything newer was found.
 - OpenAI’s System Oversight section (chapters 3 and 16): the withheld, redacted section is OpenAI’s; name OpenAI in the text, since in chapter 16, where the body outruns its notes and never says so, it reads as Anthropic’s after the Amodei quotation.
 - Presidential immunity (chapters 15 and 16, Appendix D): Trump v. United States concerns criminal prosecution, so say “immune from criminal prosecution”; immunity is absolute for core powers and presumptive for other official acts (chapter 15’s footnote says so but its text doesn’t; chapter 16’s body never says the case concerns criminal prosecution; Appendix D’s summary mentions only the presumptive kind), and military command may fall within the core.
-- Sticker case (chapter 18, Appendix E): the defendant was the owner personally, not the business.
-  - Chapter 18: the defendant was the owner personally, not the business. The text says a business was acquitted; the footnote says the defendant was.
-  - Appendix E: the text says a business was acquitted; the footnote says the defendant was.
 
 ### By chapter
 

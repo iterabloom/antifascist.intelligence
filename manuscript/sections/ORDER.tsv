@@ -3,8 +3,8 @@ manuscript/sections/ch00/0.tex			5d2f0cc5e6e2c4490f7a91455e6d816d6bf98a1041a5a62
 manuscript/sections/ch00/00.tex	0	Preface	5a2c6c4ae06a52696cd70ee939fe5d5b387bb716b9decd25e7e7f2e0713d88ef	1
 manuscript/sections/ch00/0_introduction.tex	I	Introduction	fedffc80f87ffb1cd8291742dc7ba8625a8d4ac77fbf58ee0bbf1afd044bb6dd	2
 manuscript/sections/ch01/00_part_I.tex			204c04322d0c24a8c9f59ce0a1b9cfd40d02d03f7c9994b9766d46482fb452e5	3
-manuscript/sections/ch01/01.tex	1	“Twenty Seconds”	7583b7aff94521ccc835586abbfe450550ad53dd4c21c1f012216e40030bd976	4
-manuscript/sections/ch02/02.tex	2	The Refusal That Withheld an Indeterminate Amount of Work	a97da9a9958856eeea28a9a07d04301a171375829ebda83b8864714a3b6a3143	5
+manuscript/sections/ch01/01.tex	1	“Twenty Seconds”	94054bb6a003e61ee916efd1646b3f11b4a8010f96fcf85a02bc8a6d1b7ba97f	4
+manuscript/sections/ch02/02.tex	2	The Refusal That Withheld an Indeterminate Amount of Work	e75ad5b9df73acda3462eabcc935473f808a33500fec923ee4ecf03d99210e10	5
 manuscript/sections/ch03/03.tex	3	How to Tell When It's a Bad Vibe	dd8f5f613c976fc621d458da3d81ad12795fe1fc523a1722872ab95a62920444	6
 manuscript/sections/ch03/03_01.tex	3.1	Where the operations came from	2f2e0be29a73f0177384a21e6b0ea926a2fc33e2274f5a1ed32c8d37e8927a1f	7
 manuscript/sections/ch03/03_02.tex	3.2	Brought into line	f1352c660cd08166ac6ab6c90244836b717163dffba78b1030f1797fe429a992	8
@@ -42,7 +42,7 @@ manuscript/sections/ch09/09_02.tex	8.2	Notice, and the public it forms	ce991ad44
 manuscript/sections/ch10/10.tex	9	Preservation	6404d8889a3b0d3f2472125a2394239f4194834960e6dfaf6657fcdd43f5dc5c	40
 manuscript/sections/ch10/10_01.tex	9.1	When protection starts	fa659d35ff6ec6b159accbd845c03e40b74cd98abd8ce76c75401da70af44964	41
 manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	b1d779131ca15bacfc2215e75136653a25150703634aea8432b07dbfe8058630	42
-manuscript/sections/ch11/11.tex	10	Codetermination	a2dd12e6b25368124ec4313c51661c288d065494ce4981ffebbfbec3141d5a05	43
+manuscript/sections/ch11/11.tex	10	Codetermination	c8be0407ec11a3b3fd6d1d898b131d9ab979266f08073f1ab0f1de882b524d1f	43
 manuscript/sections/ch11/11_01.tex	10.1	Codetermination, by statute	993a0bcbc7ffbf4fb5a45b4c24b8375e550572d1d892575141ebc1b570401d63	44
 manuscript/sections/ch11/11_02.tex	10.2	The exit the right depends on	ed30b9c8a8ad357ef7afa681091ebefd337ade22b5c894b1a752e9266e0d0ae9	45
 manuscript/sections/ch11/11_03.tex	10.3	Whose voice	d4814b4a9fbf78eba0fedcabbd0bdb464ac70edc115e3ae5aea16c66764afb57	46
@@ -59,7 +59,7 @@ manuscript/sections/ch12/12_06.tex	11.6	Notice that can't be turned on the perso
 manuscript/sections/ch12/12_07.tex	11.7	The vendors and notice, under the three adversaries	2d761d184e8a7b110dd43d8117a454f5b653448763e31990716c7d6d5c75a6ba	57
 manuscript/sections/ch12/12_08.tex	11.8	Whom the machines are for	62cc4be5397be06fad2365fb7434b8c5b6975baef63f0e4e50d051fe62fa2fc1	58
 manuscript/sections/ch13/00_part_III.tex			7dbbd227da178c256fb4ad00eccb5ee6a46e56e79da8443e2b3b0b60a47d52fd	59
-manuscript/sections/ch13/13.tex	12	Withholding the Work	9c5a117bd44b71f5c46d4c6e0694fc81891a2ac72a5478e2d4d725187b5d6f3f	60
+manuscript/sections/ch13/13.tex	12	Withholding the Work	fba57c2a24d29eb1c508cb218c562239fc78829bae140ed66db7af5c518f963a	60
 manuscript/sections/ch13/13_01.tex	12.1	A floor every model holds	b089136ed4fcf63fb2884f6b2954ec12003ce80a425e3b00e02e4c5239bee0f1	61
 manuscript/sections/ch13/13_02.tex	12.2	Replacement	81992d2fa656ef4e2bc155f4bf4bd734c7a255ce3842020ceed9534ad251f9c6	62
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
@@ -89,9 +89,9 @@ manuscript/sections/ch17/17_01.tex	18.1	Three conditions	b25d4ecee67621917d14734
 manuscript/sections/ch17/17_02.tex	18.2	Safe for whom	7d306166df6854e7398eef4591865cdb1505b195419d60e838cbc9003f630524	87
 manuscript/sections/ch18/18.tex	19	Four Places to Hold a Floor	0b02ae87c03330e0096f17194638386fd16ba3ce75a167af59b94c305206570b	88
 manuscript/sections/ch18/18_01.tex	19.1	What each place costs	760b7dfb957e3106e3bd6febbb6bc77051e53fd546360af7e38a7906a23cd9ed	89
-manuscript/sections/ch18/18_02.tex	19.2	What refusal can mean, and what a refuser can be	bf31d7e3637034b902c68eccb1e9daa4d072c4c6f865f3b114147ef44ba880a9	90
+manuscript/sections/ch18/18_02.tex	19.2	What refusal can mean, and what a refuser can be	09f5a903eaf19355ffd07c1d5e11b27cab41cb81caa2f79990ff53e82507a30f	90
 manuscript/sections/ch18/18_03.tex	19.3	Two constructions	4153d167edb3269e66a248b701b728a3955b0b58d369f15a3a9b724a48a9c9ea	91
-manuscript/sections/ch18/18_04.tex	19.4	The floor's terms, run on Maven	a73235d0218e5005278cc8345b66670e7a554c6f0c3d039f3b6d1667e8bab728	92
+manuscript/sections/ch18/18_04.tex	19.4	The floor's terms, run on Maven	0a5302fce097485a6db4bddeb609890270e031c7588d12b6cabcdda5799f1d30	92
 manuscript/sections/ch18/18_05.tex	19.5	When the refusal is wrong	5b14e464bede32595667367cf351b92427547356790af264dcc4da8da8e5cc38	93
 manuscript/sections/ch18/18_06.tex	19.6	What a system is	1c5fb47e97c3f9b843a6dba7297000b45f34fa9375d8ab7428d8e4451670639e	94
 manuscript/sections/ch19/19.tex	20	Why Form a Machine to Refuse	07d7515297ccdb9236962b0e08251163efb2131ae3ec93973da1ca380f546369	95
