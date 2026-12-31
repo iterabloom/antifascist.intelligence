@@ -13,27 +13,19 @@ scripts, and are not kept current.
 
 The revision plan of 30 December need not be followed literally (the author, 31
 December). This file says what is taken from it and in what order. The argument
-is repaired first, the facts second, the prose third, and the main text does
-not grow.
+is repaired first, the facts second, the prose third.
 
 ## Where it stands
 
-As of the proofs of D-1633 (commit `ab0a411d`), the end of 31 December's
-session. This section is the only part of the file kept current; the passes
-below are as first written.
+As of D-1644, after the proofs of D-1641. This section is kept current; the
+passes below are as first written, less what is done.
 
-- **Pass 1, done:** steps 1, 2 and 4 (D-1618 to D-1622); step 3, chapters 19,
-  20 and 23 and Appendix F (D-1620, D-1621, D-1628, D-1629); and from step 5
-  the rule of order, the seat on the review body, chapter 29's additions and
-  the grounds of majority, with the case of a flaw an adult has not acted on
-  (D-1622, D-1623, D-1630 to D-1632). The order departed from the list: step 5's
-  decided items went in before chapter 20 and Appendix F, which waited on the
-  double-check of D-1625.
-- **Pass 1, after D-1636 to D-1639:** chapters 3, 8 and 35 and Appendices D and
-  H are done but for their fact items; the Preface is left as it is, on the author's word, so step 7 is
-  the Introduction alone. Appendix B waits on whether its licenses lapse. Of the
-  chapters no step names, the items that were contradictions are done and the
-  rest are not (D-1639 lists both).
+- **Pass 1:** steps 1 to 5 are done, and of step 6 chapters 3 and 8 and
+  Appendices D and H, but for their fact items (D-1618 to D-1623, D-1628 to
+  D-1632, D-1636 to D-1639). Left: Appendix B, which waits on whether its
+  licenses lapse, and the Introduction. The Preface is left as it is, on the
+  author's word. Of the chapters no step names, the items that were
+  contradictions are done and the rest are not (D-1639 lists both).
 - **The test for an item**, the session's, drawn from the author's rulings of 31
   December: it goes in only if the book contradicts itself, says something untrue, or fails to do
   what it says it does. Anything else is his to ask for.
@@ -46,15 +38,14 @@ below are as first written.
   wording: §6.1's sentence that makes the tilt toward refusing contingent,
   §6.2's sentences on proportionality under Departure 4, §7.8's on 7 October,
   and chapter 30's opening under the new definition of a former.
-- **Budget.** The rule under “Ground rules” that a chapter does not grow was
-  not kept: the manuscript went from 219,347 words to 223,759 with almost
-  nothing cut. On 31 December the author said he is not cutting now, so no cut
-  pass is planned and the additions stand. The rule is suspended until he
+- **Budget.** No cut pass is planned: on 31 December the author said he is not
+  cutting now. The rule that a chapter does not grow is suspended until he
   says otherwise.
 - **Facts.** The flagged-facts report of 31 December settled twenty of thirty
   rows and left ten open; its findings are written into the revision plan's
-  fact items and none is applied to the manuscript. The ten open rows wait on
-  a researcher the author runs himself, from
+  fact items. Apart from a few that D-1637 to D-1640 applied, *D.V.D.* among
+  them, they are not in the manuscript. The ten open rows wait on a researcher
+  the author runs himself, from
   `~/book-scratch/research-prompt_plan-flagged-facts_2026-12-31.md`, outside
   the repository. The double-check and recheck of D-1625 are beside it.
 - **Passes 2 to 5** are not started.
@@ -66,10 +57,6 @@ below are as first written.
 - **Reader.** The body is written for a politically serious reader who is not a
   lawyer or a machine-learning researcher. Doctrine and mechanism go to the
   appendices, with a pointer left in the chapter.
-- **Budget.** The chapters hold about 164,000 words outside the notes, the
-  notes about 27,600, and the appendices and glossary about 55,000. A chapter
-  does not grow: an addition is paid for in the same chapter, by a cut or by a
-  move to an appendix.
 - **Checking.**
   - Every item is checked against the manuscript before it is applied. Of
     fourteen of the plan's claims about the manuscript's wording sampled on 31
@@ -90,32 +77,17 @@ below are as first written.
 
 ## Pass 1: the argument, in dependency order
 
-1. **Chapter 6, then chapter 7.** The missing child as the person the act
-   falls on; the claim that a refusal “decides nothing”; the tilt toward
-   refusing grounded in who is asking. Then the rule that no license protects
-   an aggressor's forces, the territorial limit, and what the 2009 license
-   allowed on 7 October. The changes carry into §17.1 and §23.3.
-2. **Chapter 4.** The thesis restated to what the evidence shows; people who
-   were formed and complied; a former redefined; forming separated from
-   finding; the ending.
-3. **Chapters 19, 20 and 23, then Appendix F.** The witness leads and the three
-   bets are stated separately; durability protects a malformed commitment as
-   well as a sound one; the misformed-systems trial; thresholds for the tests.
-4. **Chapters 5 and 2.** Fishback told in full; the sort by capture in §5.4;
-   chapter 2 built on its sentence about the rubber stamp.
-5. **Chapters 29, 35 and 37.** The rule of order; the seat on the review body;
-   majority as a term limit on guardians.
-6. **Appendices B, D and H.** The book's own tests run on its own proposals;
-   the four operations run in the five cases Appendix H has.
-7. **The Introduction and the Preface, last**, since they promise what the
-   chapters deliver: the concession that formation is morally neutral, the
-   sort by capture, collective refusal, and where the book ends.
+Steps 1 to 5 are done and taken out (D-1644).
+
+6. **Appendix B.** The book's own tests run on its own proposals.
+7. **The Introduction, last**, since it promises what the chapters deliver: the
+   concession that formation is morally neutral, the sort by capture,
+   collective refusal, and where the book ends.
 
 ## Pass 2: the facts
 
-- **Items the plan flags.** Seventeen, checked at their sources by an Opus
-  subagent started 31 December, which writes a report and a brief for a second
-  researcher the author starts himself, both outside the repository.
+- **Items the plan flags.** Checked at their sources; “Where it stands” has
+  what is open.
 - **The rest.** Applied chapter by chapter beside Pass 1, errors visible on
   their face first.
 

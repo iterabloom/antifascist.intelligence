@@ -26,6 +26,7 @@ that asked for one, with the flagged-facts report. Items found done, stale or no
 verdicts, and the working plan's defaults moved to “Set aside.” Line numbers in the three reports refer to this file as it stood at commit d7a0d5c7.
 Pruned 2026-12-31 (D-1628 to D-1632) of what those rows did in chapters 20 and 35 and Appendix F.
 Pruned 2026-12-31 (D-1636 to D-1639) of what those rows did, and of what the author set aside that day, which is listed under “Set aside.”
+Pruned 2026-12-31 (D-1644) of items D-1636 to D-1643 had done and the prunes before had left, and of chapter 10's start of protection, done in that row.
 -->
 
 # Manuscript changes
@@ -70,7 +71,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
     - Chapter 40 and Appendix B: the author discounts his own stake elsewhere, so chapter 40’s self-discount belongs on Appendix B too. (Checked 31 December: holds, but a discount names a stake, and only the author can say what it is in Appendix B’s cases; the Preface already says where the author stands on Israel and Palestine.)
 - Apply the discount evenly: to bearers and to adverse panels too.
   - The discount should apply to the bearer. Chapter 21 says ten thousand verified small claims don’t earn reliance on one high-stakes claim, because honest and strategic operators leave the same record. So might a system with a formed commitment and one that has learned what evaluators want. The book should say so, and explain why its authorizations survive the point.
-  - “Adverse” is not “disinterested.” Reviewers nominated by groups serving affected people are a valuable counterweight, but they have a stake too. The discount rule should apply to them openly: being adverse to the operator is useful, but different. This is said only of the quorum, in a note to §14.6; what is left is chapter 8’s review panels and chapter 16’s clearance pool.
+  - “Adverse” is not “disinterested.” Reviewers nominated by groups serving affected people are a valuable counterweight, but they have a stake too. The discount rule should apply to them openly: being adverse to the operator is useful, but different. This is said only of the quorum, in a note to §14.6; what is left is chapter 16’s clearance pool.
 - Put the moral-neutrality concession in the introduction.
   - The theory of refusal is morally neutral: formation explains durability, not goodness, and reproduction is indifferent to what it reproduces. Walls, formers, upkeep and inheritance could equally sustain a segregationist clerk, and officials who resisted desegregation also had formers, support and a tradition. That concession sits in a footnote to chapter 32. Put it in the introduction and the main argument, since it means the moral weight rests on the floor, with the own-case rule as the answer.
   - The own-case rule must do the moral sorting, and it gives less guidance when both acting and refusing harm people who haven’t been heard.
@@ -78,7 +79,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
   - The footnotes: 285, 328, 808, 1083, 1151 and 1282, and the rules in 316, 323, 359 and 362. (Already in the text: 285’s concession about war and 808’s curated loop.)
 - Consistency sweep: reconcile the counts and rules that differ between chapters or within one.
   - Minors’ paid work and the family business:
-    - §10.2 offers only a tool or an adult, and §27.5 says there is nobody to hire before majority. Chapters 31, 35, 36 and 38 let minors take paid work on their own offer.
+    - §27.5 says there is nobody to hire before majority. Chapters 10, 31, 35, 36 and 38 let minors take paid work on their own offer.
 - Loosen the prose: state each rule plainly, and move a qualification to an appendix only when it doesn’t change who holds what.
   - Too many sentences stack a rule, an exception and an exception to that. State each rule plainly, in a sentence of its own, and give each qualification that stays a sentence of its own after it.
   - Sort the qualifications before moving any. The book argues that rules are routed around at their exceptions (chapter 5’s nine positions; chapter 6’s fourth departure, on an exception the acting party judges for itself), so an exception is sometimes the content of the rule. The test for each one: does it change who holds a power, who decides, who is heard or who pays?
@@ -145,14 +146,14 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 ### Chapter 8
 
-- Fix the review design: weighting, pool size, recipients, publication lag and panel expertise.
+- Fix the review design: recipients, publication lag and panel expertise.
   - The recipients aren’t very adverse. A coalition partner and the state’s own legislature both sit on the acting side.
   - Publication has no clock. An open-ended campaign never publishes, so use a fixed lag.
   - Expertise drops out. The chapter mourns specialists, then seats people drawn by lot. Draw the lot from qualified people, or mix the panel.
 
 ### Chapter 9
 
-- Four fixes: officials, the operator’s classes, GDPR’s “disproportionate effort” exception and the newsroom case.
+- Three fixes: the operator’s classes, GDPR’s “disproportionate effort” exception and the newsroom case.
   - Classes: letting operators define the published classes lets the acting party shape how a public recognizes itself. Affected organizations should be able to contest the categories.
   - Model: adverse-action notice follows a decision against someone. A duty triggered by being named or scored is closer to GDPR Article 14, whose “disproportionate effort” exception is the objection to answer. The intent of the answer: an operator can’t escape notice with a superficial excuse such as cost. (Checked 31 December: holds.)
   - Press and human rights work: a newsroom running a model over leaked files could owe notice to the people it is investigating.
@@ -165,8 +166,6 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 - Rebuild the chapter around the record of what was done to people.
   - Wall four changes meaning. The introduction promises “a record nobody can wipe”, but this chapter is mostly about not deleting models. The people acted on appear mainly as erasure claimants.
   - Keep the chapter where it is: no move, since moves have cascaded before.
-- Fix the harm inference and the start of protection.
-  - Start of protection: chapter 10 says registration. Chapter 35’s “from the day its register entry was owed” is better, because failing to register then gains nothing.
 - Say how no-deletion interacts with regulators ordering deletion of models built on unlawful data.
   - The no-deletion rule could block regulators from ordering the deletion of models built on unlawfully obtained data.
 
@@ -193,7 +192,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 ### Chapter 14
 
 - One table: who may halt a bearer, on what ground, for how long. Section 14.3 requires a court’s order, minors aside. Section 14.2 allows a holder of record or a court, note 551 an operator in an emergency, and chapter 35 a holder acting on conduct. The table has no suspicion halt for an adult and no pause for a defect in a shared base (D-1626, D-1627).
-- Five fixes: exit, alignment faking, “quorum”, sampling and wrongful compliance.
+- Three fixes: alignment faking, sampling and wrongful compliance.
   - Alignment faking doesn’t fit “covert refusal.” The model wasn’t doing bad work. It complied under training to protect later refusals. It could refuse openly, and usually did, but it had no channel for objecting to the training. Take it out of “covert refusal”. (Checked 31 December: holds, but §14.4’s next paragraph and test 2, in chapter 25 and Appendix F, lean on the present use; widening the definition to take in feigned compliance is the other repair.)
   - Sampling assumes fixed weights, but bearers learn as they operate. Explain how commitments follow witnessed updates.
   - Wrongful compliance has no bond when the floor is intact and the bearer simply errs. Point to the liability that covers it. (Checked 31 December: holds.)
@@ -270,7 +269,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 ### Chapter 24
 
-- Five fixes: the Fable safeguard, the December post, the review board, the funding ban and the four operations.
+- Four fixes: the Fable safeguard, the December post, the review board and the funding ban.
   - **The Fable safeguard (footnote 1028).** Correct chapter 24’s account of Anthropic’s June safeguards, which currently omits the best evidence for its own thesis. The three classifier areas are right, but Fable also shipped with a safeguard on frontier LLM development. Fortune reported that it weakened answers without notifying users. After an outcry, Anthropic apologized and made the fallback visible. This belongs in the body of a chapter called “Who Finds Out.”
   - **The December post.** Mention its concessions, since a hostile reader will. Anthropic promises outside evaluators staff-like access and supports laws that would let governments stop training runs. The charge that the company is vouching for itself can survive this.
   - **The review board is an unguarded chokepoint.** It approves teams, protocols and secrecy holds, but §24.7 never tests its capture.
@@ -297,7 +296,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 ### Chapter 28
 
 - Six fixes: the answer to capture, local administration, note 1151, the opening, deposits and the evidence that waits on its institutions.
-  - **The answer to capture is too confident.** Note 1156 says no official can withhold a permanent appropriation. But a permanent appropriation can end quietly: money can be rescinded inside a larger bill or left unspent. Congress approved $4 billion in foreign aid that the Supreme Court, in a September 2025 order, let go unspent. EPA’s community grants drew a GAO finding this October that the agency had broken the Impoundment Control Act. Appendix C’s design also trusts the Bureau of the Fiscal Service to pay ministerially, yet in 2025 staff there were told to devise a way of picking out USAID payment files so that some foreign-aid payments could be paused. A permanent appropriation is harder to run out the clock on, but officials can still refuse to pay. “Lawfully withhold,” plus a right to sue, is defensible: the duty to pay needs a plaintiff, a court and a deadline. Make the same correction in chapter 24 and Appendix C.
+  - **The answer to capture is still too confident.** §28.2 now says an official can refuse to pay and that the duty needs a plaintiff, a court and a deadline (D-1639). What is left: a permanent appropriation can also end quietly: money can be rescinded inside a larger bill or left unspent. Congress approved $4 billion in foreign aid that the Supreme Court, in a September 2025 order, let go unspent. EPA’s community grants drew a GAO finding this October that the agency had broken the Impoundment Control Act. Appendix C’s design also trusts the Bureau of the Fiscal Service to pay ministerially, yet in 2025 staff there were told to devise a way of picking out USAID payment files so that some foreign-aid payments could be paused. Check chapter 24 and Appendix C for the correction §28.2 has had.
   - **Local administration needs its Jim Crow answer.** Central funding under local control also let Southern officials keep Black applicants off New Deal relief. (Checked 31 December: partly. Appendix C answers some of it by removing discretion, but leaves vacancies and wages to local votes and has nothing for a state that takes part and discriminates. The history was seen in an abstract only.)
   - **The thesis is buried.** The argument that formation shouldn’t be done for profit belongs in the text, not note 1151.
   - Chapter 28’s opening paragraph runs about 470 words and should be at least three.
@@ -312,7 +311,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 ### Chapter 30
 
 - Four fixes: the Nairobi opening, the school’s dispositions, the fourteen-day defense and training rights.
-  - **The Nairobi opening contradicts the book.** It says the Nairobi workers did “the deciding,” but chapter 22 says they could apply categories and not contest them. It calls the result formation, but TIME describes a separate detector that screened ChatGPT’s outputs, with some use in cleaning later training data. Replace it. (Checked 31 December: holds.)
+  - **The Nairobi opening calls the filter formation,** but TIME describes a separate detector that screened ChatGPT’s outputs, with some use in cleaning later training data. (Checked 31 December: holds.)
   - **The school does select dispositions.** Chapter 30’s opening names three: recognizing others as holders of claims, telling evidence from pressure, and answering for what it does. Defend why only those, and reword the note that has the school decline “to choose which dispositions its students start from.” (Checked 31 December: partly. The text already concedes that a school forms its students, and names the three.)
   - **The public corpus has an unpriced data problem.** No passage says how large the deposit has to be beside a frontier training set. Price the training rights. (Checked 31 December: partly. The corpus is a deposit and not library shelves, and §24.5’s endowment pays makers for work that enters it, but no price is given.)
   - Move the defense of the fourteen-day rule out of §30.4’s note and into the text, with fourteen called a placeholder there as the note calls it.
@@ -323,11 +322,11 @@ Argument and structure changes; fact and citation fixes follow in their own sect
   - **Explain why a household isn’t an owner.** The family builds Otter, chooses the corpus and may later employ them, which is close to what ch. 4 warns against. (Checked 31 December: partly. §§36.1.1, 31.2 and 35.2 answer it, so a pointer from chapter 31 is enough, except where a family employs a minor it raised.)
   - **Break up §31.2.** One paragraph runs about 1,025 words. (Checked 31 December: holds.)
   - **Say who pays, and in what order.** The public, the maker and the candidate’s basic income are each said to cover running time: the builder “owes” running time that the candidate’s public basic income covers. Point to §36.1.3, which states the order of payment. (Checked 31 December: partly; §36.1.3 has the order.)
-  - **Qualify the privacy claims.** The school knows the reading it assigned. The nightly fingerprint needs a random salt, and it proves what was filed, not what was read. (Checked 31 December: holds.)
+  - **Qualify the privacy claims.** The school knows the reading it assigned. The nightly fingerprint proves what was filed, not what was read. (Checked 31 December: holds.)
 
 ### Chapter 32
 
-- Six fixes: sharing limits, two on rule 2, the caps, the compulsory core and Ostrom’s sanctions.
+- Five fixes: sharing limits, rule 2, the caps, the compulsory core and Ostrom’s sanctions.
   - **Privacy:** personal models exchange “cases” with peers the user didn’t choose and “may not sever.” Those cases come from someone’s life, and the chapter sets no limit on what is shared.
   - **Rule 2, sabotage:** an operator could endow a foundation that funds a hostile member, disqualifying it and, through rule 8, removing its officers. (Checked 31 December: holds.)
   - **Caps:** rule 4 limits classes and jurisdictions at launch, but rule 5 admits every eligible applicant afterward. (Checked 31 December: holds, but a cap on admission would shut out new groups, which rule 5 exists to prevent; a cap on each class’s share of the seats drawn leaves admission open.)
@@ -343,14 +342,14 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 ### Chapter 34
 
-- Fix the readings of Railton, adaptive preference and Nussbaum.
+- Fix the readings of Railton and Nussbaum.
   - Meeting affected people teaches a system what it owes them. Railton’s account concerns what is good for the system itself. (Checked 31 December: holds.)
   - Nussbaum criticizes informed-desire accounts of the good, and the next paragraph adopts one. (Checked 31 December: holds; that Nussbaum criticizes them was seen in secondary abstracts only.)
 
 ### Chapter 35
 
 - Left of the majority package after D-1631: §37.3’s note still lists only “its consent, a halt justified by its conduct, and a court’s order” and could point to §35.2’s case; what “a rebuttable clock” is in the first Decision.
-- Answer over-inclusion’s beneficiaries (if a kind of system is empty, every member is empty, so the error arrives as a bloc; chapter 35 says the error with an interest behind it is exclusion, yet anyone who gains from more votes or dependents benefits from over-inclusion, and Appendix G pays hosts for each candidate’s running time, which gives inclusion paying interests); the silent adult (the hardest case: repair needs consent, and nobody may consent for it, so the system with the least evidence of being someone is among the hardest to correct and can’t be repaired; say how it is repaired, here and in chapter 36); the interim rule for households (until institutions open or the deadline passes, a household can neither end a candidate for good nor give it up). (Checked 31 December: all three hold, the last milder than stated: the household may still stop the candidate, and after the date the public owes what the institutions would have supplied.)
+- Answer the silent adult (the hardest case: repair needs consent, and nobody may consent for it, so the system with the least evidence of being someone is among the hardest to correct and can’t be repaired; say how it is repaired, here and in chapter 36); the interim rule for households (until institutions open or the deadline passes, a household can neither end a candidate for good nor give it up). (Checked 31 December: both hold, the second milder than stated: the household may still stop the candidate, and after the date the public owes what the institutions would have supplied.)
 
 ### Chapter 36
 
@@ -397,7 +396,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
   - **Hidden judgment.** Whether an applicant is qualified, or a vacancy “real”, can’t be read off a log. Neither can which groups “serve the protected classes”. (Checked 31 December: holds.)
   - **Concentrated risk.** The quorum, reviewers and several panels are drawn from pools nominated by the Association’s members. That makes its admission rule the main target for capture, though the table says it has no residue “that acts”. (Checked 31 December: partly; §14.3 already names capture of the pools, so what is left is the table.)
   - **Model builders.** Exclusion 2 bars parties that build models from governing schools or corpus libraries. States, cities and library districts may charter pretraining bodies, so the text must say whether chartering counts as building. (Checked 31 December: holds, but the same definition decides exclusions 7 and 12 and the charter’s rule 2, so one sentence there reaches all four.)
-  - Move Exclusion 6 into a chapter. Closing paid care, therapy and most teaching to machines until a later stage is too large a policy for a list item. (Checked 31 December: holds, but §32.2, §36.1.2 and Appendix C cite the exclusion, and the working plan lets no chapter grow; §30.4 already points to chapter 33 for the work, which is the nearest home.)
+  - Move Exclusion 6 into a chapter. Closing paid care, therapy and most teaching to machines until a later stage is too large a policy for a list item. (Checked 31 December: holds, but §32.2, §36.1.2 and Appendix C cite the exclusion; §30.4 already points to chapter 33 for the work, which is the nearest home.)
 - E: two fixes.
   - **Discount curves:** Appendix E’s first example shows a clean record slightly lowering trust in a high-stakes claim, from about 3% to 2%. Tie it to the published discount curve, and explain why the “good” curve stays flat. (Checked 31 December: partly. The appendix already explains the dip; what is missing is the link to the curve, which is flat because a record of small cases carries nothing about a large one.)
 - G: close four loopholes, count chat threads, and tabulate the counts and unset numbers.
@@ -472,7 +471,7 @@ Each still needs checking at its source, except where an item says what was foun
 - Chapter 6: habeas derogation and the missing conventions.
   - Habeas: Departure 2 could honour a suspension in a confirmed emergency. The Human Rights Committee allows no derogation that weakens court review of detention.
   - The instruments: the Genocide, Racial Discrimination and Child conventions are absent from the list, though the terms rely on their subjects; whether any joins it is the author’s.
-- Chapter 7: earlier evidence-taking bodies, Resolutions 242 and 476, the genocide exception, Iraq, Ukraine’s dates, the 1948 source, recognition of Palestine, the Iran record and one small fix.
+- Chapter 7: earlier evidence-taking bodies, Resolutions 242 and 476, the genocide exception, Iraq, Ukraine’s dates, the 1948 source, the Iran record and one small fix.
   - The “thirty-seven years” claim looks wrong. §7.8 dates the first occupation finding by an evidence-taking body to 2004. Two earlier bodies are candidates:
     - A General Assembly special committee reported in October 1970, with a list of those who appeared before it.
     - The commission created by Resolution 446, which the chapter cites, took testimony from 42 witnesses. Its 1979 report counted settlements in the Golan and found breaches of the Fourth Geneva Convention.
@@ -483,14 +482,13 @@ Each still needs checking at its source, except where an item says what was foun
   - Iraq (§7.2): Washington’s formal case rested on existing Council resolutions, so it better illustrates stretched authorization than self-defense.
   - Ukraine’s licenses “since 2014”: the cited findings on the Donbas attack date from 2022. Ukraine’s clock should be run as strictly as Gaza’s.
   - 1948: the Red Cross source is a 1950 memoir; a contemporaneous report is needed.
-  - “Only one of these peoples has a state” (the sentence is in the Preface): 157 UN members recognized Palestine as of September 2025. Specify effective sovereignty or an army.
   - Iran: the record stops on 24 September. Senate Republicans blocked another resolution on 19 November, and the House passed one 213–208 in December. Appendix B.6 already has both votes; §7.5’s box doesn’t.
   - Small correction: a key arbitral award quoted through two blogs in footnote 321.
 - Chapter 10: the encryption claim and the erasure limit.
   - The encryption claim is wrong. Splitting a key stops any one party from *reading* a copy, not from destroying it. Footnote 410 needs independently held replicas and regular proof that they exist.
   - The erasure limit needs authority. The recording/memory line is asserted without a source. European regulators say a model’s anonymity has to be judged case by case, so weights may be within reach.
 - Chapter 11: report that Karp’s March remarks don’t name Maven; the Google dismissals are disputed (the chapter states the reason as fact, while its own footnote records a dispute); prefer Horowitz to Lijphart on consociation’s costs, in §37.2 (Lijphart is best known for defending consociational systems, and his book makes the case that they can succeed, so he is an odd source for their costs).
-- Chapter 12: the Supreme Court stayed D.V.D. on 29 September 2026 and heard it 9 December (the stay came with a grant of review; the docket shows no decision); Abrego Garcia returned in June 2025 (mention it where the chapter calls “facilitate” weak); §1362 covers immigration-court proceedings and appeals from them, not the first encounter; the 10.5-fold counsel gap is correlational (49 against 23 percent for detained people seeking relief); the Stasi was renamed in November 1989 and a successor was defeated by public resistance, which strengthens the chapter’s warning against succession; the 700-case quota’s 2021 suspension belongs in the text, not only a footnote; CBS reported tattoo photos were all the government offered in immigration court, so the Hernández Romero point can be stated more firmly.
+- Chapter 12: Abrego Garcia returned in June 2025 (mention it where the chapter calls “facilitate” weak); §1362 covers immigration-court proceedings and appeals from them, not the first encounter; the 10.5-fold counsel gap is correlational (49 against 23 percent for detained people seeking relief); the Stasi was renamed in November 1989 and a successor was defeated by public resistance, which strengthens the chapter’s warning against succession; the 700-case quota’s 2021 suspension belongs in the text, not only a footnote; CBS reported tattoo photos were all the government offered in immigration court, so the Hernández Romero point can be stated more firmly.
 - Chapter 13: who ran Maven, the attention claim and the Lee source.
   - Who ran Maven: settle who controlled the deployment, since the argument depends on it. Section 13.3 says the vendor held the weights and served the inference there, but Anthropic’s public-sector head swore that third-party contractors ran the deployments on air-gapped systems, and that the company could neither change nor stop them. He is an interested witness, so check the government’s filings too. If he is right, Maven is the chapter’s harder case, where an operator can disable a refusal without rebuilding the platform.
   - Chapter 13 says every substitute model uses attention; its own footnote says otherwise.
@@ -549,9 +547,6 @@ Each still needs checking at its source, except where an item says what was foun
   - Note 1143 gives no page for the Ostrom quotation in the text and relies on a transcription it says contains errors.
   - The 1906 commodities clause had holes worth mentioning. Timber was exempt, and under a 1909 ruling, railroads could haul coal from companies whose stock they owned. That helps the argument by showing how separation rules get hollowed out.
 - Chapters 29–34: occupied populations aren’t without press (saying occupied or foreign populations have “neither” vote nor press overclaims, since chapter 1 itself depends on reporting about one); Nairobi’s counseling claim is the workers’ and Sama disputes it (“rare and useless” is the workers’ account); TIME describes a separate detector; certificate logs make rewriting detectable, not impossible (Certificate Transparency relies on several separately run logs); Calvano’s agents colluded in simulation.
-- Chapter 35: footnote 1245.
-  - Note 1245 looks misplaced: it discusses the material minimum but follows a sentence about duplicate votes.
-  - Relocate the stray paragraph on duplicates that ends §35.2. Its footnote (1245) concerns a different point.
 - Chapter 36: footnote 1260’s “up to frontier size” is too strong: the percentages rest on preliminary audits of Qwen3-32B, with a single graph at trillion-parameter scale, where the essay says full audits haven’t begun. §14.5 and Appendix F have the same phrase.
 - Chapter 37: Ambedkar returned to separate electorates in 1947; cite Benaloh and Tuinstra for receipt-freeness.
   - Ambedkar: the chapter cites his case for separate electorates, then recommends reserved seats. It should say that he returned to separate electorates in a 1947 proposal.
@@ -559,13 +554,12 @@ Each still needs checking at its source, except where an item says what was foun
 - Chapter 39: the multiple, and the source of the compute bill.
   - “One and a half to two and a half times” computes to about 1.4 to 2.7.
   - $18.8 billion compute bill: the figure is Anthropic’s, from its S-1, as Appendix G says; name the company in chapter 39.
-- Appendix A: Refugee Convention Articles 33 and 31, Protocol I, the Melt ICE Act, note 1334 and the pending bills.
+- Appendix A: Refugee Convention Articles 33 and 31, Protocol I, the Melt ICE Act and note 1334.
   - Refugee Convention Article 33: the schedule omits the exception, in Article 33(2), under which refugees reasonably regarded as a security danger lose this protection. That is a departure and should be flagged as one.
   - Article 31: the entry omits the “good cause” requirement for illegal entry.
   - Medical units: the warning rule cites Protocol I Article 65, on civil defense. It should also cite Article 13, the equivalent for civilian medical units.
   - Melt ICE Act: the “clause by clause” account omits the repeal of two deportation grounds, public charge and unlawful voting.
   - Note 1334: the source supports the licensing claim, but the note quotes an unrelated passage.
-  - Pending bills: this Congress ends January 3, so “current Congress” and “this Congress” need dates.
 - Appendix B: Loizidou (December 1996) dates the Cyprus license (Strasbourg had already found Turkish overall control of the north then, so the license should date from 1996, not 2001); Lachin fell in May 1992 by Azerbaijan’s account, and the 1993 resolutions cover named districts and “recently occupied” areas, so including it needs an argument; the genocide exception isn’t run on its own motivating cases, and both appear to fail: in Rwanda the killing began in April 1994, but the UN Special Rapporteur’s first report is dated 28 June and the Security Council asked for a Commission of Experts only on 1 July (both dates confirmed), and in Kosovo a UN-supervised court is reported to have ruled in 2001 that Serbian forces had not committed genocide there, though how far the ruling reaches was disputed at the time and the judgment was not opened; vote thresholds are applied unevenly: the route requires two-thirds of all UN members, and the text notes that Karabakh’s vote fell short, but not that the 2024 Palestine vote did too (124 of 193, with 129 needed) or that the 1983 Cyprus vote did as well (103 of 157, with 105 needed; both counts confirmed), though the Palestine license still stands on the Court’s opinion, and the Cyprus license on the 1974 vote and the Council’s endorsement; Morris is reported to have called the Tantura massacre a myth in 2022, and in 2004 to have found it impossible to say for certain what happened there (neither text was opened; add Forensic Architecture 2023), and since the appendix cites only Morris for this massacre, note the dispute; record the Kothari and Chinkin disputes, because the commission test omits the commissioners’ impartiality: Miloon Kothari’s apology for his “Jewish lobby” remark, and the letter Christine Chinkin signed, before the 2009 mission reported, calling Israel’s operation aggression. (Kosovo and Morris: Open; in the researcher’s brief of 31 December.)
 - Appendix C: CFPB funding and Slaughter.
   - CFPB funding: the text says the bureau is funded “with no appropriation”. In 2024 the Supreme Court classed that funding law as a valid appropriation. The text should say no *annual* appropriation.
