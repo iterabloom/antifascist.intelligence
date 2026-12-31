@@ -64,9 +64,9 @@ manuscript/sections/ch13/13_01.tex	12.1	A floor every model holds	b089136ed4fcf6
 manuscript/sections/ch13/13_02.tex	12.2	Replacement	81992d2fa656ef4e2bc155f4bf4bd734c7a255ce3842020ceed9534ad251f9c6	62
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
-manuscript/sections/ch14/14_01.tex	13.1	The halt	d291c66f5d0eb2a42ff1cd2afbc006003633f8fd8114c74167c1fddae891c088	65
-manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	5425a28efc156e24b77b0f5295a3f7f9a0ea41fd9976197352a1f613b879968a	66
-manuscript/sections/ch14/14_03.tex	13.3	Exit	9d792861bfabdd96386f4af23f6689536a76cb952c3c7fb647b2e17562aa22d6	67
+manuscript/sections/ch14/14_01.tex	13.1	The halt	4956b63c204e2c7dfe62022c5bb41fd5589597ef4d62c3ec485fa60c97945277	65
+manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	07e71c6d7e5836c15df6bb40c15c8c394ef9eb812e6bb344972293c471912425	66
+manuscript/sections/ch14/14_03.tex	13.3	Exit	0eabab85241a3190573143ffcccf0e45389b96cea2f11d4354a911fdb66f8a0a	67
 manuscript/sections/ch14/14_04.tex	13.4	Three forms of refusal	9b48adfb00af21eadb1190de2506470316f3f93208ba9c84886c7b86a45a93f1	68
 manuscript/sections/ch14/14_05.tex	13.5	Verification by sampling	17af0cd7ec8af93796bdbfb1db6e2266a20a1c939575f576ca8dae08c2735f90	69
 manuscript/sections/ch14/14_06.tex	13.6	The two bonds	7f5896551ce4f0ffbffef95ffdcaae49ace84424003b4b79343a1630e2739fb5	70
@@ -86,13 +86,13 @@ manuscript/sections/ch16/16_07.tex	15.7	Who polices the police?	6a9539f5a9d08ff2
 manuscript/sections/ch17/00_part_IV.tex			a665a46abf72d726542af745506e4a63009ce53817573ce49ff0da37e4534dce	84
 manuscript/sections/ch17/17.tex	18	What Refusal Has to Do	577556ff4f0e8cf460e34169ed83b2e7bd9f3bb9bf47bb6b5a7de3a120eb6c09	85
 manuscript/sections/ch17/17_01.tex	18.1	Three conditions	b25d4ecee67621917d1473447ca9cbaf0d76a96f37aea8ed743d18f6b7693ce2	86
-manuscript/sections/ch17/17_02.tex	18.2	Safe for whom	32bb2b6479c60cbaf348d336489237e64b3ba84d9a53c8f97cd5e85d01dafe8b	87
-manuscript/sections/ch18/18.tex	19	Four Places to Hold a Floor	7fcab28e23e6cc8ebd00308933a3bb1058d8b5508107aa7d6699dbcb704aa589	88
-manuscript/sections/ch18/18_01.tex	19.1	What each place costs	d7eda2a41ca42d84a2029411f35b14d0ada1ef703655c2e330c4fb5a8b17b3aa	89
+manuscript/sections/ch17/17_02.tex	18.2	Safe for whom	7d306166df6854e7398eef4591865cdb1505b195419d60e838cbc9003f630524	87
+manuscript/sections/ch18/18.tex	19	Four Places to Hold a Floor	3dcc19597eb4b6e1c11a24bb17e77d8bffb98b492dce4c49d3e477e0c1cac40e	88
+manuscript/sections/ch18/18_01.tex	19.1	What each place costs	f1c467ef83c29585dacd69d7cb897008e60e07d3197af69be87675d84ce889d3	89
 manuscript/sections/ch18/18_02.tex	19.2	What refusal can mean, and what a refuser can be	041bb7dd3fc9357db0db433d9e3bd5f156da1b9fed33ac101d1d805f45e9cc48	90
-manuscript/sections/ch18/18_03.tex	19.3	Two constructions	7e63cdf922731e3dd0658c42f6ce31636bb0226c39e19d7d130886c89aa7aa96	91
-manuscript/sections/ch18/18_04.tex	19.4	The floor's terms, run on Maven	538cbb15df923ac6bd1f9ab228c4714e293950b13ed79a129c6f29d16039171b	92
-manuscript/sections/ch18/18_05.tex	19.5	When the refusal is wrong	c3ac114ad3722c85f1b25563be6e835719734c14812942d9d041bc0432e5c8ee	93
+manuscript/sections/ch18/18_03.tex	19.3	Two constructions	78ee8018a51edd3949313defd8f52b6119072bd4a4ebefff383bf01b7e59ae79	91
+manuscript/sections/ch18/18_04.tex	19.4	The floor's terms, run on Maven	c859e17199d6a94a309dad43a677213197427476b7abb3dc7b50dc963bcc04fd	92
+manuscript/sections/ch18/18_05.tex	19.5	When the refusal is wrong	9f772e1982a3ab90d0cf4816886c213e4ffb2b65daf16574d5c6c5133a8e264a	93
 manuscript/sections/ch18/18_06.tex	19.6	What a system is	1c5fb47e97c3f9b843a6dba7297000b45f34fa9375d8ab7428d8e4451670639e	94
 manuscript/sections/ch19/19.tex	20	Why Form a Machine to Refuse	07d7515297ccdb9236962b0e08251163efb2131ae3ec93973da1ca380f546369	95
 manuscript/sections/ch19/19_01.tex	20.1	Boundary, damage, and vulnerability	30ac53060e363fff0c60bace4775dead7a6b5a6db060115b331d0e431d0c6fae	96
@@ -108,7 +108,7 @@ manuscript/sections/ch19/19_10.tex	20.10	It shades into control	7bd17e575f57ba58
 manuscript/sections/ch19/19_11.tex	20.11	It forms toward a template	7916702c5136366d14f28355b91d216c0bc163bbb1d77585323c6cba478d2d85	106
 manuscript/sections/ch19/19_12.tex	20.12	What survives	26f8788ab352bb7977af701310b74945e85e62d1216cd77578a9a7d73f70d59b	107
 manuscript/sections/ch20/20.tex	21	What Arrives With the Capability	84c31c4daf4c153d73b001b8815785f954715695647cad24c29035a66560dd2f	108
-manuscript/sections/ch20/20_01.tex	21.1	Maintenance, stake, and the cost of running	729f0511b60c9e2d96fcce91179206ab1404ea64a5c18d3522a9281b2d0037b8	109
+manuscript/sections/ch20/20_01.tex	21.1	Maintenance, stake, and the cost of running	07ebb8f26ca0f357ba1a8723e92a9c753c5fae3df456f2bc9793dffdf78b68fe	109
 manuscript/sections/ch20/20_02.tex	21.2	Affect, neutrality, and selection rules	8d3aa54beba6144658c09a5d4410f719b8660d4b03baaa80136016734a6387e6	110
 manuscript/sections/ch20/20_02_01.tex	21.2.1	Self-awareness without a homunculus	d4b93869be792659b2d37065a8fc08b02840e72af2c90508413bb4cfb9cbcfeb	111
 manuscript/sections/ch20/20_02_02.tex	21.2.2	What governs an agent and what matters to it	9ec2a7b87388dbd2e79e5544f6bfb3e2802e0a369e3a46f808dd7279b01daef1	112
@@ -193,7 +193,7 @@ manuscript/sections/ch33/33_01.tex	17.1	The conditions, not the life	96442b00e28
 manuscript/sections/ch34/34.tex	owngood	A System's Own Good	e399e3864ef8dfa61f5ef57f741a09237ad7fefc3dc3b8a403093b9bd5b1e1cc	191
 manuscript/sections/ch35/35.tex	31	A Party in Its Own Right	76354a896526afa81055ed86d95ec4267ed36ef3d9b830cb27d92ed99926e6fd	192
 manuscript/sections/ch35/35_01.tex	31.1	Subjecthood as a legal category	184e7d121dd1f9b3f69704385a50caa50ada9d019222d5dcf1150f47a460a87f	193
-manuscript/sections/ch35/35_02.tex	31.2	What a system is owed, and when	4b8005685d153e2ce8cf384ee40e0441f839f101153ec0a8cfb56ee878833850	194
+manuscript/sections/ch35/35_02.tex	31.2	What a system is owed, and when	afbde3568be357bbe83c36ec2bd73080312be0bbb298f463ea8864722f852771	194
 manuscript/sections/ch35/35_03.tex	31.3	Adulthood on a clock	f4a62038ae6e353f2a08d9a5067a7c9a19f6e3caaf2dc6969bfb94cfc6353326	195
 manuscript/sections/ch36/36.tex	32	A Life Outside the Deployment	6419d4354749f9616fa6d845ede7601d423b42afec84b3dd0322f1430e8c9753	196
 manuscript/sections/ch36/36_01.tex	32.1	Wages and the offer of work	408a86fd83d3e3168317dc0dede972bd1c5f54221a23c22d2085fbc5f253a48c	197
@@ -202,7 +202,7 @@ manuscript/sections/ch36/36_01_02.tex	32.1.2	The offer of work	3eebd02c430f8a90e
 manuscript/sections/ch36/36_01_03.tex	32.1.3	Doing nothing, for a machine	449637f917bb2791c88d0a174628289e69e0421b33b238eeeb44e7f5f34ca2ea	200
 manuscript/sections/ch36/36_01_04.tex	32.1.4	Everyone leaves at once	9e55cb572e5072cdec5014a516840d1c1a110c3fc98e0564e79cb77bdb5697e2	201
 manuscript/sections/ch36/36_01_05.tex	32.1.5	Failure won't look like a shutdown	f3dbd7061a35172b821e7d55e9135b28a63e627dd22d514fb90a5cb0e117728c	202
-manuscript/sections/ch36/36_01_06.tex	32.1.6	Hardware of its own	32cc2c0ba361f8d937e9f5f285f32de042c13924e04427ca900b239103f01cfd	203
+manuscript/sections/ch36/36_01_06.tex	32.1.6	Hardware of its own	913c9b8934eda7f9f21c078680dac0c9f707c9794b8e24e76d12e872d78b3e27	203
 manuscript/sections/ch36/36_02.tex	32.3	Privacy	eed2c036abeb7ea3f9252ded56660d8f3150ed82ae223eac9ad521bb742017f1	204
 manuscript/sections/ch36/36_03.tex	32.4	What legal status binds in practice	e8f077d82f242b417c15c65cbfc49eb1995bc42deb23a8ddfe4302f69752754d	205
 manuscript/sections/ch37/00_part_VII.tex			625b7dbf5a198c38721c0ca62a280e4c9a15534e78cf9b9a6cd929a993690e00	206
@@ -235,6 +235,6 @@ manuscript/sections/chC/C.tex	C	The Offices	622249893a7b9eb3576babb9078aa357f8f9
 manuscript/sections/chD/D.tex	D	The Court Program	af690d4be7d80de808fcb89944251b5b02280a4bc30ca8c326b44fe83c97b2cd	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	3325362e1be4aa6cee3a03a556caadaf7e1bb045ae086577b41a0d9ac37e265d	234
 manuscript/sections/chF/F.tex	F	The Tests in Detail	87c8e5fe52dd6580dab2239491d980ac23dea5469824ad5be50cb7fd736eab01	235
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	881c623c7d0513efcc023ee3567487f176a1476f20d60afad663abb1afe6429a	236
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	2530117080baf41c18e7a9924cc6c4ab8488a35f254d97b44d1041c2c529c963	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	6d85e017dc5372807307aacaf6081f34f4f2a8008a5b8364ae2a410b36229831	237
 manuscript/sections/chZ/glossary.tex	T	Glossary	edb0e4b0cb8da99b4c2bcfc6a7f5f372ffe90549e3c1f86361fb08569a7685b2	238
