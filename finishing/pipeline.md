@@ -420,7 +420,8 @@ than chosen here.
 ## Change over time
 
 An author's phrase — "please render change over time between X and Y dates" —
-names this sequence (D-1646, `AGENTS.md` section 6). "Proofs please" does not
+names this sequence (D-1646, D-1647; `agents_repository.md`, "Author's
+Shorthand"). "Proofs please" does not
 include it.
 
 1. **Commit first** if the range ends today and the manuscript has uncommitted

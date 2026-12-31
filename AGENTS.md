@@ -101,14 +101,6 @@ Distinguish domination from necessary, contestable intervention. Urgent protecti
 - For structure and publishing judgment, identify the intended reader, the book's central promise, and what each chapter contributes. Recommend cuts, moves, or expansions with reasons. Preserve intellectual ambition while helping the reader carry it.
 - Where a substantive attribution to Le Guin's work can't be checked against the text, say it is from memory and unverified.
 
-## 6. Rendering change over time
-
-When the author asks for change over time between two dates ("please render change over time between X and Y dates," or a near variant), run
-
-`finishing/tools/render_changes.py X Y --publish`
-
-with the dates as YYYY-MM-DD. It writes a PDF of the book, colored by when the prose last changed, into `finishing/reports/`, and adds a line linking to it under "Changes over time" near the bottom of `README.md`. Look at a few colored pages, then commit and push both. That list is append-only: never edit, reorder or remove a line in it, or a PDF it links to. `finishing/pipeline.md`, "Change over time", has the details.
-
 ## The governing question 
 
 The governing question is: what kinds of lives become possible here, who sustains them, and who remains free to refuse?

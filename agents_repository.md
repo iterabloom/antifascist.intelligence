@@ -209,6 +209,15 @@ decides tone and editorial judgment in conversation.
   for one edition or all, means translate that chapter as a draft and record
   it; **"approve the glossary"**, whole or by term, sets those terms approved.
   `finishing/pipeline.md` has the steps.
+- **"Please render change over time between X and Y dates."** This phrase, or a
+  near variant, means: run `finishing/tools/render_changes.py X Y --publish`,
+  with the dates as YYYY-MM-DD. It writes a PDF of the book, colored by when
+  the prose last changed, into `finishing/reports/`, and adds a line linking to
+  it under "Changes over time" near the bottom of `README.md`. Look at a few
+  colored pages, then commit and push both. That list is append-only: never
+  edit, reorder or remove a line in it, or a PDF it links to. "Make the proofs"
+  does not include it. `finishing/pipeline.md`, "Change over time", has the
+  steps in full.
 - **Checking a reference.** Every in-text citation of a bibliography entry no
   human has checked prints on an orange highlight (D-641). When the author says
   an entry is checked, or unchecked, record it with
