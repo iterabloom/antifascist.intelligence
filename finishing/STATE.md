@@ -3,7 +3,7 @@ Read this first. **Updated 2026-12-31, after the proofs of D-1616.** **Committed
 **Open items.** This list was checked against the tree on 2026-12-06 by D-1470. Each item ends with the decision or date it comes from, and items marked *not rechecked* could not be tested from the repository.
 
 *For the author: rulings and questions*
-- What remains of the revision plan of 30 December (`finishing/reviews/revision-plan_2026-12-30.md`) is not done; chapter 19 is next. (D-1590, D-1610)
+- What remains of the revision plan of 30 December (`finishing/reviews/revision-plan_2026-12-30.md`) is not done; `finishing/reviews/working-plan_2026-12-31.md` orders it. (D-1590, D-1618)
 - Left by D-1592 to D-1609, listed in D-1610: eleven questions for the author and twelve things not verified. (D-1610, D-1615)
 - Left by D-1549 to D-1588, listed in D-1589: five session choices the author has not confirmed, and five of the six questions his rulings opened, D-1594 having closed the one on test 4's pace. (D-1589, D-1594)
 - Left by D-1516 to D-1541, stated in D-1534, D-1542: two notes awaiting citations (`ch13/13_01.tex`, `ch28/28.tex`); who funds a state's pretraining body, and four smaller points (D-1542); the forfeiting run's size and share, the energy budget and audits (D-1530, D-1536); `chF/F.tex` rows for three terms; operators' ownership records (D-1532); four points unruled (D-1522, D-1529); fourteen sources unread (D-1533). (D-1534, D-1542)
