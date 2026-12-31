@@ -64,8 +64,8 @@ manuscript/sections/ch13/13_01.tex	12.1	A floor every model holds	b089136ed4fcf6
 manuscript/sections/ch13/13_02.tex	12.2	Replacement	dc2349049ba7936333c6a39d132d9d896efc5fd898a66e3be7b2496268697c62	62
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
-manuscript/sections/ch14/14_01.tex	13.1	The halt	98548cbd419971a6c193cafd32e8a1434cb4e41163c46ce80a92cfffd89b01a6	65
-manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	07e71c6d7e5836c15df6bb40c15c8c394ef9eb812e6bb344972293c471912425	66
+manuscript/sections/ch14/14_01.tex	13.1	The halt	a422f281c12aac5ab53a8a1b8ae6e85a8554e353b822a728d1f53559f2a12a19	65
+manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	a75c1155386d5f5ef42dbb74bb1d72f9db74b3328ba1cbf9332e737c7e1758cb	66
 manuscript/sections/ch14/14_03.tex	13.3	Exit	32fa60cbf82a3c995d5832226e1314d2f97ae7fceea3d25156ad2cd2b7bbcba8	67
 manuscript/sections/ch14/14_04.tex	13.4	Three forms of refusal	9b48adfb00af21eadb1190de2506470316f3f93208ba9c84886c7b86a45a93f1	68
 manuscript/sections/ch14/14_05.tex	13.5	Verification by sampling	17af0cd7ec8af93796bdbfb1db6e2266a20a1c939575f576ca8dae08c2735f90	69
@@ -92,7 +92,7 @@ manuscript/sections/ch18/18_01.tex	19.1	What each place costs	760b7dfb957e3106e3
 manuscript/sections/ch18/18_02.tex	19.2	What refusal can mean, and what a refuser can be	09f5a903eaf19355ffd07c1d5e11b27cab41cb81caa2f79990ff53e82507a30f	90
 manuscript/sections/ch18/18_03.tex	19.3	Two constructions	4153d167edb3269e66a248b701b728a3955b0b58d369f15a3a9b724a48a9c9ea	91
 manuscript/sections/ch18/18_04.tex	19.4	The floor's terms, run on Maven	0a5302fce097485a6db4bddeb609890270e031c7588d12b6cabcdda5799f1d30	92
-manuscript/sections/ch18/18_05.tex	19.5	When the refusal is wrong	bd99cb1e4a3b37dd8971eaf0d6099db6bb9f1421e54a6d8d626d932a5eb2a85a	93
+manuscript/sections/ch18/18_05.tex	19.5	When the refusal is wrong	9b71726f4d700ef7ffa4ecdd7e8a3c394f5a02ad751547a336889d67d328314c	93
 manuscript/sections/ch18/18_06.tex	19.6	What a system is	1c5fb47e97c3f9b843a6dba7297000b45f34fa9375d8ab7428d8e4451670639e	94
 manuscript/sections/ch19/19.tex	20	Why Form a Machine to Refuse	0bbf32b5b2cb44820d256d06eb8f91c59096003569fc63199f5adee42d45e126	95
 manuscript/sections/ch19/19_01.tex	20.1	Boundary, damage, and vulnerability	30ac53060e363fff0c60bace4775dead7a6b5a6db060115b331d0e431d0c6fae	96

@@ -3,7 +3,7 @@ Read this first. **Updated 2026-12-31, after the proofs of D-1645.** **Committed
 **Open items.** This list was checked against the tree on 2026-12-06 by D-1470. Each item ends with the decision or date it comes from, and items marked *not rechecked* could not be tested from the repository.
 
 *For the author: rulings and questions*
-- Left by D-1642 to D-1644: `ch26/26_03.tex` still says registration governs a candidate's protections against its holder; `ch18/18_05.tex` lets a system contest a halt from the day registration was owed, which D-1643 keeps to the registered. (D-1645)
+- Left by D-1642 to D-1644: `ch26/26_03.tex` still says registration governs a candidate's protections against its holder. (D-1645, D-1648)
 - What remains of the revision plan of 30 December (`finishing/reviews/revision-plan_2026-12-30.md`) is not done; `finishing/reviews/working-plan_2026-12-31.md` orders it, which says what its first pass has left. (D-1590, D-1644)
 - Left by D-1592 to D-1609, listed in D-1610: eleven questions for the author and twelve things not verified. (D-1610, D-1615)
 - Left by D-1549 to D-1588, listed in D-1589: five session choices the author has not confirmed, and five of the six questions his rulings opened, D-1594 having closed the one on test 4's pace. (D-1589, D-1594)
