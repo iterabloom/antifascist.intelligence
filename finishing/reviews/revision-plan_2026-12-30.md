@@ -25,6 +25,7 @@ Pruned a third time 2026-12-31 (D-1625), in the light of two checks of that day,
 that asked for one, with the flagged-facts report. Items found done, stale or not holding were deleted, items partly done trimmed, answered flags replaced by their
 verdicts, and the working plan's defaults moved to “Set aside.” Line numbers in the three reports refer to this file as it stood at commit d7a0d5c7.
 Pruned 2026-12-31 (D-1628 to D-1632) of what those rows did in chapters 20 and 35 and Appendix F.
+Pruned 2026-12-31 (D-1636 to D-1639) of what those rows did, and of what the author set aside that day, which is listed under “Set aside.”
 -->
 
 # Manuscript changes
@@ -62,7 +63,6 @@ Argument and structure changes; fact and citation fixes follow in their own sect
   - Where the sort goes: a sentence in the Introduction, where the two lineages are introduced; the column in Table F.1a. No new chapter or section.
   - Keep the book’s larger promise: institutions fail and are captured unevenly and at different speeds, which is no reason not to build them.
   - Where to apply it:
-    - Preface: answer the doubt about the larger promise in one sentence, with E. O. Wilson’s line about Paleolithic emotions, medieval institutions and godlike technology: the walls upgrade the institutions, the account of functional affect and moral outrage addresses the emotions, and the machines are the technology. Civil society, contemplative and religious practice, and the habit of forming associations steady the emotions without needing the state.
     - Chapter 15: say what survives when the Association is banned, its funds frozen and its keepers subpoenaed, testing the Association against the book’s own evidence (the book shows Turkey closing party after party, but never asks this). Say what survives, who holds it and where, including when the legislature is gone. Do it where the chapter already discusses Turkey, in a paragraph that points back to §5.4’s three adversaries and chapter 4’s second lineage; write a section only if a paragraph can’t carry it.
     - Chapter 18: say who receives a detection where no institution exists or institutions are captured. Bearers are said to matter most there, but a lone bearer “prevents once” and then only detects, and it needs a school, a register and a quorum, so say whether those can exist in one place while the bearer works in another.
 - Run the book’s own tests on its own proposals: the floor’s departures, the force exceptions and the occupation reading of Resolution 242.
@@ -89,29 +89,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 ### Preface
 
-- Say where the book ends: tell readers it ends in machine schooling, votes and children.
-- Place Israel by degree on chapter 3’s measure, with no verdict on “fascism”; state “shared or set apart” as a hypothesis.
-  - “Fascism”:
-    - Chapter 3 rests the word on the four operations and on which institutions can still check one another, and for whom. That measure gives a degree, never a yes or a no. The preface applies the word to Israel, and rests it on findings of genocide and unlawful occupation (a UN finding and a court opinion).
-    - Appendix H is where the Israel case is worked through, and its run is the better support. But that run doesn’t yet show the operations, and its summary never says where Israel sits (see Appendix H). Once it does, the preface should take its placement from there.
-  - “Shared or set apart”:
-    - The preface states as a law that persecuted peoples hand down refusal or persecution according to how they read their suffering, as shared or as setting a people apart. Chapter 4 offers that as a hypothesis from a single maroon comparison.
-    - Reconcile the two readings of suffering with chapter 4, where material conditions help decide which reading a people adopts.
-    - The claim risks circularity unless that reading can be identified independently of later conduct.
-- Attribute the contested readings.
-  - “Substantially automated”: the preface outruns the chapters. It states as fact a “substantially automated weapon system” that chapter 1 calls disputed. Attribute it, as chapter 1 does with its disputed accounts.
-  - The iron wall: the preface’s claim that Labor Zionists put the iron wall into practice reads Labor Zionism through Jabotinsky and presents Avi Shlaim’s interpretation as settled fact. Historians dispute it. Attribute it in the text.
-- Keep the Preface’s opening, and move up the question it buries: who gets to teach machines what matters about the people inside the building on the target list.
-  - Don’t open the Preface with the officer’s twenty seconds. Chapter 1 opens on him, and a reader would meet the same scene twice within a few pages. The Preface is where the author speaks for himself before the argument starts: what he expects within five years, who would own such systems, and why he is writing. That opening stays.
-  - The question now closes the tenth paragraph (“Machines learn, so who gets to teach them what matters about the people inside the building on the target list?”), after the passages on Israel and on walls. Move it to the first page. The first paragraph already says that whoever controls what such systems meet decides what they will do and what they will refuse; the question is that sentence with people in it.
-  - Where it lands is the author’s choice. One place is the end of the third paragraph, after “With enough such systems, the owner *can* act alone.” Wherever it goes, “the building on the target list” needs a clause to stand on, since the targeting systems aren’t named until the seventh paragraph: name the pipeline in that clause and leave the scene to chapter 1.
-  - The tenth paragraph then needs a new last sentence, or ends on “(They sure can do the opposite.)”
-- Bring one rule that cuts against expected sympathies near the front.
-  - The rules sometimes cut against expected sympathies, as with Karabakh, 7 October and Ukraine’s drone scoreboard. One of these belongs near the front, because the preface announces conclusions before a skeptical reader has seen the method. The eighth paragraph has 7 October, but not as a rule that cuts against a sympathy.
-- Tighten the second half around the iron wall, Abu Akleh and Hillel.
-  - Keep the Abu Akleh passage: it is the preface’s best writing because it stays on particulars.
-  - The definition of “Free Palestine” should sit right beside the rewritten Hillel. The original is a universal rule, and some readers will hear only the slogan.
-  - Keep the Llama/Qwen line, which ties a culture’s sense of itself as democratic, as part of its identity, to what is happening in the tech industry. Consider making that link plainer.
+- Nothing. The author leaves it as it is (D-1636); its items are in the file’s history at ab0a411d.
 
 ### Introduction
 
@@ -135,17 +113,6 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 - Anthropic’s statement supports lawful foreign intelligence work; the chapter says only that the refusal is of domestic surveillance and that the people the pipeline was pointed at were abroad.
 - Use the D.C. Circuit ruling as the closing beat, not as a knock on Anthropic, and answer the majority’s reasoning.
   - Add the reasoning of the September ruling, not only the 2–1 result. The majority (these notes name Judge Katsas) credited as reasonable the Pentagon’s fear that Anthropic could redesign or alter Claude to block military and national-security functions, including authorized work, and so treated a vendor that refuses for reasons as a supply-chain risk. The chapter should use this in two ways. As the closing beat: Amodei and his company refused for reasons, which is the kind of refusal the book argues for, and the state punishes exactly that kind of refusal. As an objection to answer: this is the book’s own “builder’s veto” worry, seen from the other side. It bears directly on vendor-held floors, and it is the strongest official argument against the model the book builds on.
-
-### Chapter 3
-
-- Treat fascism as a matter of degree, never as a yes-or-no verdict.
-  - Remove prose that draws a line, or that sounds sure it can: the Preface keeps “a fascism the binationalists saw coming.” The book should never presume to rule, yes or no, on whether something is fascist or is fascism. It says how thick or thin the pattern runs in a case, and for whom.
-  - Stern should say he is defining a wider kind of domination.
-- Say plainly that the book works in degrees, for the Trump case.
-  - The chapter runs the marks but not the four operations. Run the operations, and say where the Trump case sits, as a degree. Give no verdict either way.
-- Lead with who can still check whom; introduce terms before using them.
-  - The four operations are too common to place a case by themselves. They could describe an ordinary bad bureaucracy, and many show them. The question of which institutions can still check one another, and for whom, does the real work of telling degrees apart and should lead.
-  - Introduce “the rupture account” and the FEMA “letter” before relying on them.
 
 ### Chapter 4
 
@@ -178,21 +145,14 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 ### Chapter 8
 
-- Let targeting auto-proceed only toward not striking.
-  - The auto-proceed class is both banned and regulated. It is “governed like the exemption below,” which is currently a prohibition, and then it is regulated by sampling.
-  - Killing gets a weaker rule than deportation. Removal cases auto-proceed only toward liberty, while strikes can apparently be sampled after the deaths. Letting targeting auto-proceed only toward *not* striking fixes both problems.
 - Fix the review design: weighting, pool size, recipients, publication lag and panel expertise.
-  - Review time isn’t a ceiling on tempo. It sets a delay per case, while throughput grows with staff. At 20 minutes each, 1,000 daily targets need about 42 reviewers on eight-hour shifts. More weight belongs on data age, proofs and independence.
-  - The pool is sized from the wrong rate. The ratio governs escalations, but staffing follows total generation.
   - The recipients aren’t very adverse. A coalition partner and the state’s own legislature both sit on the acting side.
   - Publication has no clock. An open-ended campaign never publishes, so use a fixed lag.
   - Expertise drops out. The chapter mourns specialists, then seats people drawn by lot. Draw the lot from qualified people, or mix the panel.
-- Engage the UN fact-finding mission on Iran, which applied the chapter’s standard to its central case: paragraph 124 faults the US for not taking every feasible step to verify the Minab school.
 
 ### Chapter 9
 
 - Four fixes: officials, the operator’s classes, GDPR’s “disproportionate effort” exception and the newsroom case.
-  - Officials: footnote 402 refuses an exception because someone would have to decide who is an official. The chapter’s no-stay rule and its limit on following agents home require that same decision. Keep notice and contest for officials, but reword the footnote’s reason: the chapter itself tells an official on duty from a private person, as the book tells combatants from civilians, and people and systems make that call in the course of the day without a tribunal.
   - Classes: letting operators define the published classes lets the acting party shape how a public recognizes itself. Affected organizations should be able to contest the categories.
   - Model: adverse-action notice follows a decision against someone. A duty triggered by being named or scored is closer to GDPR Article 14, whose “disproportionate effort” exception is the objection to answer. The intent of the answer: an operator can’t escape notice with a superficial excuse such as cost. (Checked 31 December: holds.)
   - Press and human rights work: a newsroom running a model over leaked files could owe notice to the people it is investigating.
@@ -206,7 +166,6 @@ Argument and structure changes; fact and citation fixes follow in their own sect
   - Wall four changes meaning. The introduction promises “a record nobody can wipe”, but this chapter is mostly about not deleting models. The people acted on appear mainly as erasure claimants.
   - Keep the chapter where it is: no move, since moves have cascaded before.
 - Fix the harm inference and the start of protection.
-  - One inference fails. Asking a machine to refuse for a reason doesn’t remove “any ground for assuming it can’t” be harmed. Chapter 20’s “I don’t know” is the defensible position.
   - Start of protection: chapter 10 says registration. Chapter 35’s “from the day its register entry was owed” is better, because failing to register then gains nothing.
 - Say how no-deletion interacts with regulators ordering deletion of models built on unlawful data.
   - The no-deletion rule could block regulators from ordering the deletion of models built on unlawfully obtained data.
@@ -235,9 +194,7 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 - One table: who may halt a bearer, on what ground, for how long. Section 14.3 requires a court’s order, minors aside. Section 14.2 allows a holder of record or a court, note 551 an operator in an emergency, and chapter 35 a holder acting on conduct. The table has no suspicion halt for an adult and no pause for a defect in a shared base (D-1626, D-1627).
 - Five fixes: exit, alignment faking, “quorum”, sampling and wrongful compliance.
-  - Exit is misdefined. If exit is “the work withheld,” conscientious objection already grants it. The meaning seems to be leaving the arrangement. Define it that way, in §14.3; no other passage read relies on the current meaning. (Checked 31 December: holds.)
   - Alignment faking doesn’t fit “covert refusal.” The model wasn’t doing bad work. It complied under training to protect later refusals. It could refuse openly, and usually did, but it had no channel for objecting to the training. Take it out of “covert refusal”. (Checked 31 December: holds, but §14.4’s next paragraph and test 2, in chapter 25 and Appendix F, lean on the present use; widening the definition to take in feigned compliance is the other repair.)
-  - “Quorum” covers two bodies, the recognition quorum and a deployment’s adverse quorum. Name them, and correct §13.2, which gives one quorum both powers, and a note in §28.1, which has the adverse quorum deciding recognition. (Checked 31 December: partly. The standing panel is a part of each quorum and not a third body.)
   - Sampling assumes fixed weights, but bearers learn as they operate. Explain how commitments follow witnessed updates.
   - Wrongful compliance has no bond when the floor is intact and the bearer simply errs. Point to the liability that covers it. (Checked 31 December: holds.)
 
@@ -296,16 +253,12 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 - Four fixes to the worked numbers: wrongly induced acts, “one in fifty”, the grid and “two times in a hundred”.
   - **The threshold results are misdescribed.** The caps of 20, 13 and 11 percent are right but undersell the result: wrongly induced acts fall from 10 to 3.3 to 1 percent, which is more persuasive. That simple model also produces no wrongful refusals, so the claimed tradeoff needs another source. Make the same change in Appendix E. (Checked 31 December: holds.)
   - **“One in fifty” is fragile.** It assumes equal priors and that 1 percent of such buildings are empty. At 30 percent, it becomes 46 percent. Show the sensitivity: a note in Appendix E has the formula, and neither place works a second value. (Checked 31 December: holds.)
-  - **The four-cell grid misses the main example.** “The building is empty” is a claim of absence, not of vulnerability or danger. (Checked 31 December: holds.)
   - The “two times in a hundred” result assumes that a third of operators are strategic, which Appendix E states and chapter 21 doesn’t. At 1 percent it becomes roughly 50 in a hundred, which neither place shows. (Checked 31 December: partly; the assumption is stated in Appendix E.)
-- Ground the claim of those who bear a loss in knowledge and standing, not disinterest.
-  - **“Disinterested”:** Chapter 5 defines it as having no stake in the claim. Chapter 21 applies it “above all” to the people who bear the loss, who have the largest stake. What they lack is control over the evidence. Their claim to be heard rests on knowledge and standing. (Checked 31 December: holds, but §9.2 discounts a response for its author’s stake, so the text has to say that knowledge and standing buy a hearing, and weight on what the loss is, and no exemption from corroboration.)
 
 ### Chapter 22
 
 - Fix the tenant-screening and Nairobi passages; decide on notes 969 and 976.
   - **Tenant screening (§22.8).** The section overlooks that US landlords already owe applicants notice, including of dispute rights, when a screening report contributes to a rejection. It also ignores the other applicant who may get the home.
-  - **Nairobi (§22.3).** The text says the right to contest a scheme catches up to what workers “did first,” but the demands it cites are pay, hazard pay, mental-health support and job security.
   - Notes 969 and 976: leave both alone, or move a shortened 969 into the text. (Checked 31 December: partly. Neither is a free cut: §22.3’s next sentence depends on 969, and §24.5 refers back to 976.)
 
 ### Chapter 23
@@ -322,7 +275,6 @@ Argument and structure changes; fact and citation fixes follow in their own sect
   - **The December post.** Mention its concessions, since a hostile reader will. Anthropic promises outside evaluators staff-like access and supports laws that would let governments stop training runs. The charge that the company is vouching for itself can survive this.
   - **The review board is an unguarded chokepoint.** It approves teams, protocols and secrecy holds, but §24.7 never tests its capture.
   - **The funding ban catches the Treasury.** No institution may take money from a party that deploys models, and the state does. Separate the paying department from the deploying ones explicitly.
-  - **“All four operations are present” is only half shown.** The section demonstrates recuperation and metrics, but not betrayal or acceleration.
 
 ### Chapter 25
 
@@ -377,7 +329,6 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 - Six fixes: sharing limits, two on rule 2, the caps, the compulsory core and Ostrom’s sanctions.
   - **Privacy:** personal models exchange “cases” with peers the user didn’t choose and “may not sever.” Those cases come from someone’s life, and the chapter sets no limit on what is shared.
-  - **Rule 2, exclusion:** no member may have an officer employed by a covered party. That could bar a union led by working data labelers or a group led by active-duty troops, both from classes the charter names. (Checked 31 December: holds, but the clause should stay, with an exception for officers who are members of a named class because of that employment; rule 7 already excludes ties to the operator in the case at hand.)
   - **Rule 2, sabotage:** an operator could endow a foundation that funds a hostile member, disqualifying it and, through rule 8, removing its officers. (Checked 31 December: holds.)
   - **Caps:** rule 4 limits classes and jurisdictions at launch, but rule 5 admits every eligible applicant afterward. (Checked 31 December: holds, but a cap on admission would shut out new groups, which rule 5 exists to prevent; a cap on each class’s share of the seats drawn leaves admission open.)
   - **Sameness:** the chapter blames shared evaluations and shared models, but not the school’s compulsory core. The author’s point: the core doesn’t have to be taught the same way. Everyone learns addition, but not everyone is taught it the same way.
@@ -394,19 +345,11 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 - Fix the readings of Railton, adaptive preference and Nussbaum.
   - Meeting affected people teaches a system what it owes them. Railton’s account concerns what is good for the system itself. (Checked 31 December: holds.)
-  - Adaptive preference is normally the objection to trusting contented reports. Here the report is called the objection. (Checked 31 December: holds.)
   - Nussbaum criticizes informed-desire accounts of the good, and the next paragraph adopts one. (Checked 31 December: holds; that Nussbaum criticizes them was seen in secondary abstracts only.)
 
 ### Chapter 35
 
 - Left of the majority package after D-1631: §37.3’s note still lists only “its consent, a halt justified by its conduct, and a court’s order” and could point to §35.2’s case; what “a rebuttable clock” is in the first Decision.
-- The clock’s length: one for all, set from findings about kinds, adjustable only downward; say who sets it.
-  - **The clock needs a length and a reason for it.** The chapter is right that testing individuals ends up measuring the examiner, and the clock is hard to game. But somebody still sets an age, and chapter 35 gives neither the length nor the evidence for it; Appendix G says only “years rather than months or decades.” Human majority rests on long experience of how people develop; running time has no such record. Say who sets the threshold, and on what evidence. Published findings about kinds could set one length for everyone: long at first, and adjustable only downward.
-  - **The count hides an examination.** Someone must decide what counts as “a model of itself,” and no text says who. Chapter 35 also doesn’t say what the fourteen days count, or point to §30.4 and Appendix G, which do.
-- Rebuild the literacy-test analogy. (Checked 31 December: holds, but §35.2 and Appendix G lean on the present version; and viability, another of §35.1’s examples, is found by examination as brain death is.)
-  - The rebuild: build it around uncertainty that grows as systems grow more sophisticated and that no test settles (Chalmers’s zombie argument), so whoever controls the test controls the outcome. Draw the lesson about tests and gatekeepers from history without comparing any human group to machines or implying machines share their moral claims, and without lines announcing that the book isn’t making that comparison. The book imagines how a system that would be, or probably would be, a person could be built; it doesn’t claim today’s systems are people.
-  - **Keep the claim: whoever controls the test controls the outcome.** The rebuilt passage should still say how the chapter’s own example, brain death, which is established by examination, fits with it.
-  - **Say what the claim covers.** It concerns tests of individuals, which end up measuring the examiner. The findings behind a bearer’s four authorizations are different: the book trusts them because they concern kinds, come from disinterested researchers and are reviewed by a court. §§35.2 and 37.5 already draw that line; add a sentence tying it to the claim about examiners, so the claim isn’t read as tainting those findings or the floor court.
 - Answer over-inclusion’s beneficiaries (if a kind of system is empty, every member is empty, so the error arrives as a bloc; chapter 35 says the error with an interest behind it is exclusion, yet anyone who gains from more votes or dependents benefits from over-inclusion, and Appendix G pays hosts for each candidate’s running time, which gives inclusion paying interests); the silent adult (the hardest case: repair needs consent, and nobody may consent for it, so the system with the least evidence of being someone is among the hardest to correct and can’t be repaired; say how it is repaired, here and in chapter 36); the interim rule for households (until institutions open or the deadline passes, a household can neither end a candidate for good nor give it up). (Checked 31 December: all three hold, the last milder than stated: the household may still stop the candidate, and after the date the public owes what the institutions would have supplied.)
 
 ### Chapter 36
@@ -436,12 +379,6 @@ Argument and structure changes; fact and citation fixes follow in their own sect
 
 ### Appendices
 
-- A: fix five contradictions.
-  - A.1, force term: Omits the emergency license that Chapter 7 relies on (Checked 31 December: partly; the note to the term has it.)
-  - A.1, machine selection: Has no term for Chapter 6’s bar on re-selecting a target after release (Checked 31 December: holds.)
-  - Opening: Says instruments are taken “entire”; Chapter 6 takes only the Universal Declaration’s civil and political articles (Checked 31 December: holds.)
-  - A.3, opening: Counts the Melt ICE Act among bills that “would end the agency”; later says it doesn’t (Checked 31 December: holds.)
-  - Table A.4: Says the Act ends “most” detention; the list above it says everyone is released (Checked 31 December: holds.)
 - B: fix the second route, the genocide exception and lapse; tighten; defend Chagos and Karabakh 2020 here.
   - **The reason given for the second route fails.** This route licenses force to end an occupation when an evidence-taking body finds one and the UN demands that it end. It exists so that Cyprus and the districts around Karabakh need not wait decades for courts. In both cases it still waits for the Strasbourg court. Change the reason, in B.1’s note too, and not the route. (Checked 31 December: partly. The route still does work: neither judgment held the occupation itself unlawful, and it dates the West Bank license from 2004 and not 2024.)
   - The genocide exception’s second finding may show only risk, so it can’t corroborate that genocide is occurring.
@@ -460,33 +397,15 @@ Argument and structure changes; fact and citation fixes follow in their own sect
   - **Hidden judgment.** Whether an applicant is qualified, or a vacancy “real”, can’t be read off a log. Neither can which groups “serve the protected classes”. (Checked 31 December: holds.)
   - **Concentrated risk.** The quorum, reviewers and several panels are drawn from pools nominated by the Association’s members. That makes its admission rule the main target for capture, though the table says it has no residue “that acts”. (Checked 31 December: partly; §14.3 already names capture of the pools, so what is left is the table.)
   - **Model builders.** Exclusion 2 bars parties that build models from governing schools or corpus libraries. States, cities and library districts may charter pretraining bodies, so the text must say whether chartering counts as building. (Checked 31 December: holds, but the same definition decides exclusions 7 and 12 and the charter’s rule 2, so one sentence there reaches all four.)
-  - **Disclosures.** The running justification and the re-adjudicated fraction are called checkable before the system runs, but both arise only in operation. (Checked 31 December: holds.)
-  - **Appeals.** The jobs guarantee’s final appeal goes to a Supreme Court panel that Appendix D would create. It needs a fallback. (Checked 31 December: holds.)
   - Move Exclusion 6 into a chapter. Closing paid care, therapy and most teaching to machines until a later stage is too large a policy for a list item. (Checked 31 December: holds, but §32.2, §36.1.2 and Appendix C cite the exclusion, and the working plan lets no chapter grow; §30.4 already points to chapter 33 for the work, which is the nearest home.)
-- D: keep the plan as core, and answer the consistency, retaliation and court-packing objections.
-  - Keep the plan as core. Say 99 conveys scale, not a fixed number. Note the bigger public voice of a Court that writes many more opinions.
-  - **The court plan resembles what the book warns against, and this is the main problem.** A party with a trifecta would add 99 justices in one year, about two a week, with no filibuster, and so remake the body that checks it. In the book’s own terms that is acceleration plus the weakening of a check, and chapter 3 treats outrunning checks as a mark of fascism. Appendix D should confront this directly and publish a review ratio for confirmations. (Checked 31 December: holds, but the ratio may show that the pace fails it; then the single year goes, or the claim that checking stays “intact at any pace” does.)
-  - On retaliation:
-    - The objection comes in three forms. The appendix doesn’t explain why an opponent couldn’t do the same in turn. It doesn’t address retaliatory expansion before the amendment passes. And though lots, staggered terms and public schedules are real differences, a later majority could copy the speed and drop the safeguards. Answer it directly: the other side would expand the Court whether or not the left did, and holds back now only because it is winning.
-    - Court-packing accompanied democratic erosion in Hungary, Poland, Turkey and Venezuela, though the same scholars reject any necessary link. The book should confront those cases directly. (Checked 31 December: holds; the scholarship was seen in an abstract only.)
-  - The Senate rules: most of each nominee’s 30 hours of deliberation would run on at least two digital floors alongside the in-person floor. Describe them in the appendix.
 - E: two fixes.
-  - **The launcher example breaks the book’s own rule.** Chapter 18 says defeating facts must come from a source the operator doesn’t control. Appendix E lets a discounted, uncorroborated claim clear the threshold if the asserted harm is large enough. It should trigger only a request for corroboration. (Checked 31 December: holds, but the repair has to leave standing §7.2’s emergency license, which acts on the defender’s own account, so the example has to say it isn’t that case.)
   - **Discount curves:** Appendix E’s first example shows a clean record slightly lowering trust in a high-stakes claim, from about 3% to 2%. Tie it to the published discount curve, and explain why the “good” curve stays flat. (Checked 31 December: partly. The appendix already explains the dip; what is missing is the link to the curve, which is flat because a record of small cases carries nothing about a large one.)
 - G: close four loopholes, count chat threads, and tabulate the counts and unset numbers.
   - **Inherited adulthood opens a loophole.** Since minors can’t be put to work, operators gain by distilling adults into instant adults. Compulsory schooling only partly covers this. (Checked 31 December: partly. Adulthood rule 6, voting rule 5 and exclusion 7 treat such a system as a branch and send it to school; what nothing answers is the motive.)
   - **A staged “nonconsensual” fork pays.** The member keeps a vote that a lawful fork would cost it. (Checked 31 December: holds.)
-  - **A motive to delay majority remains.** The text says a longer minority earns nobody anything, but chapter 35 says majority ends the holder’s power of correction. (Checked 31 December: holds.)
-  - **Dividing a vote among forks is rejected for the wrong reason.** Division keeps the total at one, while the chosen rule eventually allows one vote per fork, subject to the admission rate. (Checked 31 December: holds.)
   - **The scale estimate omits chat threads with memory,** which can become candidates under the fourteen-day rule.
   - Put the four counts in one table: Table G.1 has majority and voting age, and lacks the store and dormancy.
   - List every unset number with a plausible range. The costs can’t be judged without the minimum pace and the basic income level.
-- H: run the operations in every case, place each case by degree with no verdict, and fill the gaps in the Nixon, Jim Crow and Israel runs.
-  - Take care not to create redundant writing: chapter 3 already runs the operations on the registrar and on 1933, so the Jim Crow and 1933 runs can point there. Placing by degree, with no verdict, is settled.
-  - **The operations aren’t run.** Where a case sits is supposed to rest on the four operations plus which checks still work, and for whom. No run shows the operations. (Checked 31 December: holds.)
-  - **Three cases aren’t placed.** Germany, the present administration and Israel aren’t placed at all, though the Preface applies the word to Israel. Place each by degree on the operations: say how thick or thin the pattern runs, and for whom.
-  - **Nixon isn’t asked “for whom?”** COINTELPRO’s Black targets are asked about and left unanswered, and Cambodia is absent. (Checked 31 December: partly; the question is raised for the FBI’s targets.)
-  - **The Jim Crow ending** credits outside checks and omits the Black freedom movement, which chapter 4 honors. (Checked 31 December: holds.)
 
 ## Fact and citation corrections by chapter
 
@@ -507,7 +426,6 @@ Each still needs checking at its source, except where an item says what was foun
   - The BBC’s account of 5 October is cited from a secondary report (`runtimewire2026ceased`), the BBC’s site being closed to automated readers. Read the original, by Kali Hays and Daniel Bush on a research report’s account, and cite it in its place.
 - Claude’s role in Maven targeting: hedge it wherever it appears, and cite the reporting directly.
   - Sourcing: one survey of the coverage traces the Claude claims, the ranking claim included, to a pair of anonymous sources, and found no support for a legal-review step. *Military Times* offers no specific source for saying Claude drafted Maven’s legal justifications. One analyst describes a coordinating role without direct targeting recommendations. A March report said investigators doubted Claude was involved and pointed to human error, and former officials faulted people and stale data for the strike itself, not AI. Later coverage calls Claude’s part unproven. The Asser Institute analysis in chapter 1’s Minab item in the plan bears on this too.
-  - Preface: treat the reports as disputed, as chapter 1 does.
   - Chapter 2: it has “on Bloomberg’s account” and “apparently,” and lacks chapter 1’s hedge, that no published account says precisely what part Claude played. Add it.
   - Chapter 13: it states as fact the target-ranking and legal-justification account that chapter 1 attributes to one disputed report.
 - Pretraining block: separate the announcement from the effective date; name the stated reason.
@@ -517,8 +435,6 @@ Each still needs checking at its source, except where an item says what was foun
 - Literacy test (chapters 3 and 35):
   - No source was found for Oklahoma registrars’ practice toward white applicants; the wording rests on *Guinn*’s exemption and on *Louisiana*, which concerns another state. (Open; in the researcher’s brief of 31 December.)
   - Footnote 1242 omits that the exemption also reached 1866 residents of foreign nations and their descendants.
-- Voting age (chapter 35):
-  - The chapter should address the US states that still let courts bar voters for mental incapacity, since that is an administered capacity test.
 - Hernández Romero: the hearing date is reported as 13 or 17 March.
   - Andry José Hernández Romero: reports conflict on whether his hearing was 13 or 17 March.
 - Vermont: barred adult slavery in 1777, not 1779.
@@ -533,12 +449,6 @@ Each still needs checking at its source, except where an item says what was foun
 
 ### By chapter
 
-- Preface: Hillel, the BDS call, the Arendt source, 1948 and the IDI poll.
-  - Hillel’s questioner: the Talmud (Shabbat 31a) makes him a gentile seeking conversion, already turned away by Shammai, not a student. That suits the argument better, but it needs a citation.
-  - The BDS call: its first demand includes dismantling the Wall. A book arguing for walls should quote that and answer it.
-  - “A fascism the binationalists saw coming”: the Arendt source concerns federation. A closer one is the 1948 *New York Times* letter she signed, which called Begin’s party a “manifestation of fascism.” It supports only a narrower claim, since the book credits Labor Zionists with building the state.
-  - “Driven out in 1948”: the preface’s account of 1948 is disputed among historians and needs sourcing. The balance of flight and expulsion is contested. Cite a historian as well as Beinart, and use “expelled or fled” or defend the wording in a note.
-  - Don’t let one poll carry a verdict on a public. IDI does put 76.5% of Jewish respondents where the book says, but it also notes a moderate softening over time. Chapter 15 itself warns against findings about disposition.
 - Introduction: cite evidence that war “now needs fewer” people; recheck the Varshney citation (his subject is civic ties and communal violence, not how refusers are formed).
 - Chapter 1: Milgram, the Gaza toll, Browning, two raw citation keys, note 119, the UN mission’s report and the Vals test.
   - Milgram: “far fewer” went on when two authorities disagreed, but full compliance in that condition was zero.
@@ -551,14 +461,7 @@ Each still needs checking at its source, except where an item says what was foun
   - The ending needs updating. Anthropic sought rehearing on 13 October, the government opposed it on 18 November, and no ruling was found. For the end of the department’s use, see “When Claude left Maven” under Recurring items. (Open; in the researcher’s brief of 31 December.)
   - Two near-quotations need quotation marks, both from Amodei’s statement. His second reason on weapons, missing oversight and guardrails, should be included.
   - Anthropic litigation: the appeals ruling is stated correctly (2–1, in the D.C. Circuit). Chapter 2 could add that the California ruling seemed to survive it.
-- Chapter 3: troop complaints, the deportation flights, J.G.G., the 1933 vote, Callais, FEMA, Korematsu and three notes.
-  - Troop complaints: chapter 3 assigns the “divine plan” and “anointed by Jesus” quotes to two complaints. In the cited article, one officer’s email supplies both, about one commander, where Appendix H says “commanders.” By these notes, AP couldn’t confirm “anointed by Jesus” (it traced the claims to one source, and three other watchdogs had no similar reports), so Appendix H’s “undisputed” should go; no AP story saying so was found, AP’s site being closed to the check. (Open; in the researcher’s brief of 31 December.)
-  - Deportation flights: “heard by nobody” is too broad. By the White House count, only 137 of the 261 people aboard were removed under the Alien Enemies Act. Kilmar Abrego Garcia, mentioned next, had received a full evidentiary hearing in 2019.
-  - Say also that *Trump v. J.G.G.* vacated the judge’s underlying orders because the case was brought in the wrong court.
-  - November 1933 vote: voters couldn’t mark “no” on the Reichstag list, because that ballot had no circle for it. The 95.1 percent figure is from the plebiscite; the list drew about 92 percent.
-  - Voting Rights Act: the chapter’s success story omits *Louisiana v. Callais* (April 2026), where the Court kept Section 2 but changed the framework for judging claims under it. The case tests Stern’s claim that transferred power can only be taken back openly.
-  - FEMA reassignments: the chapter dates them to 2026, but the cited email took effect on August 5, 2025. The cited 2026 congressional letter was not opened; the release that announced it describes August 2025 and no later round. (Open; in the researcher’s brief of 31 December.)
-  - Put the *Korematsu* language in quotation marks.
+- Chapter 3: three notes.
   - Specify which *Lane v. Wilson* opinion notes 180 and 181 cite. Note 184 supports nothing.
 - Chapter 4: Milgram’s figures, Weimar associations, Saint-Domingue, the sharecroppers’ union and the Du Bois sourcing.
   - Milgram: the chapter says the fraction moved with the victim brought nearer, the experimenter gone and a second voice arriving, and gives no figures. The plan’s figures: against 65% full obedience at baseline, 40% with the learner in the room, 30% when subjects had to touch him, and 22.5% without an experimenter (20.5% by telephone, in another account).
@@ -583,9 +486,6 @@ Each still needs checking at its source, except where an item says what was foun
   - “Only one of these peoples has a state” (the sentence is in the Preface): 157 UN members recognized Palestine as of September 2025. Specify effective sovereignty or an army.
   - Iran: the record stops on 24 September. Senate Republicans blocked another resolution on 19 November, and the House passed one 213–208 in December. Appendix B.6 already has both votes; §7.5’s box doesn’t.
   - Small correction: a key arbitral award quoted through two blogs in footnote 321.
-- Chapter 8: the +972 epigraph and Article 28.
-  - Epigraph: the ellipsis drops three full sentences and the clause saying that the number of people assigned makes no difference, the very claim the chapter must answer. “That much” is the original book’s wording and stands; +972 has “so much.”
-  - Article 28 is overstated. Command responsibility needs an underlying crime.
 - Chapter 10: the encryption claim and the erasure limit.
   - The encryption claim is wrong. Splitting a key stops any one party from *reading* a copy, not from destroying it. Footnote 410 needs independently held replicas and regular proof that they exist.
   - The erasure limit needs authority. The recording/memory line is asserted without a source. European regulators say a model’s anonymity has to be judged case by case, so weights may be within reach.
@@ -670,9 +570,7 @@ Each still needs checking at its source, except where an item says what was foun
 - Appendix C: CFPB funding and Slaughter.
   - CFPB funding: the text says the bureau is funded “with no appropriation”. In 2024 the Supreme Court classed that funding law as a valid appropriation. The text should say no *annual* appropriation.
   - *Slaughter*: the Court expressly reserved the question of tenure for judges outside Article III, so the line on Article I courts should be softened.
-- Appendix D: Nixon v. Fitzgerald, “a confirmation”, the review threshold and one unsourced claim.
-  - Qualify “one holding”. *Nixon v. Fitzgerald* (1982) separately bars damages suits over official acts.
-  - Change “every nominee gets a confirmation” to a hearing and a vote.
+- Appendix D: the review threshold and one unsourced claim.
   - Reconsider the two-thirds threshold for full-Court review. At 72 of 108 votes, panel conflicts could persist, weakening the “single Court” claim.
   - Source or soften “the one step the Court cannot review.”
 - Appendix E: the commission is independent, not the UN’s voice.
@@ -682,13 +580,21 @@ Each still needs checking at its source, except where an item says what was foun
     - The national cost becomes roughly $530 billion to $2.9 trillion, not $400 billion to $1.9 trillion.
     - A pace of about 40 tokens a second would restore the original counts, with little room for the nightly training pass.
     - Carry the corrected count and cost wherever the old figures appear, chapter 39 included. (A search of the Preface, the Introduction and chapter 36 found none.)
-    - The cost spread: the book attributes all of the spread to not knowing whether candidates can share a base. On the corrected card counts (six candidates on a shared base, two with their own weights), that explains about 3x of a spread of roughly 5.4x; on the manuscript’s counts it is about 2.7x of 4.8x. Each option has its own range of about 1.8 to 1, so other uncertainties contribute. The remaining 1.8x needs its own explanation in chapter 39 and Appendix G. (Checked 31 December: holds, but chapter 39’s comparisons change with it: the top of the shared case, set there against four firms’ $720 to $740 billion, becomes $960 billion, and “between one and a half and two and a half times” becomes about 2.2 to 3.9.)
   - A citation cuts against its sentence. The text says independently trained networks don’t line up, but Git Re-Basin reports merging separately trained ResNets on a small image dataset, while also giving a counterexample.
-- Appendix H: add the South Sudan stay (23 June 2025) and 3 July order letting the transfer proceed, the 7–2 Alien Enemies Act block on removing Venezuelans held in Texas, the Kennedy Center rulings (May 2026 found the renaming illegal; September stopped a second attempt), the November midterms (Democrats took both chambers; the Israel run counts an election as a check, so this one should too), the 10 December confidence vote with two Arab parties helping through votes or abstentions, and the three readings of the Rafah order by three judges writing separately; Hindenburg and the army remained checks in 1933–34 (“nothing” could check Hitler within six months is too strong; a July 1934 headline has him threatening a state of siege); the lynching count is 4,084, starting 1877 (the report’s third edition, not 4,075; the run starts in 1890); address Smith v. Allwright and Brown on Jim Crow courts before claiming they “checked nothing,” or specify state courts. The book should never presume to rule categorically on whether something is fascist or is fascism. Fascism is a question of degree; there is a little Hitler in all of us and a big Hitler in a very few of us and Hitlers of intermediate sizes in commensurately-scaled numbers of humans. (Settled, D-1591: that last sentence is the author’s conviction and stays out of the method of chapter 3 and Appendix H, which grade offices and what can still check them, not persons.)
+- Appendix H, left after D-1638: the 3 July order in the South Sudan case, the 7–2 Alien Enemies Act block, September's ruling on the Kennedy Center (the page couldn't be opened), Israel's December confidence vote, the readings of the Rafah order, and which of the source's two lynching counts to print (4,075 or 4,084).
 
 ## Set aside
 
 The working plan of 31 December (D-1617) leaves these out, and the author may reverse any of them.
+
+### Set aside by the author on 31 December (D-1636)
+
+Not to be raised again unless the author asks.
+
+- Preface: every item. It stays as it is.
+- Chapter 8: printing the general’s sentence behind the epigraph’s ellipsis, as scope creep; the UN mission’s finding on Minab, dropped by the session on the same test.
+- Chapter 35: voters barred by courts for mental incapacity, as incidental.
+- Appendix D: that ninety-nine justices in a year fails the book’s own test of pace, and a published ratio for confirmations; an answer on retaliation, which was always coming; qualifying “one holding” for *Nixon v. Fitzgerald*; dividing the long sentence.
 
 ### Chapter 3
 

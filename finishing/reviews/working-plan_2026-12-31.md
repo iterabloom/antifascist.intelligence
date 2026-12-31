@@ -29,10 +29,14 @@ below are as first written.
   (D-1622, D-1623, D-1630 to D-1632). The order departed from the list: step 5's
   decided items went in before chapter 20 and Appendix F, which waited on the
   double-check of D-1625.
-- **Pass 1, next:** what is left of chapter 35 (the clock's length and who sets
-  it, the literacy-test analogy, and three smaller items); then step 6,
-  Appendices B, D and H; then step 7, the Introduction and the Preface. Not
-  started: any of step 6 or step 7. Appendix B was read only in fragments.
+- **Pass 1, after D-1636 to D-1639:** chapters 3, 8 and 35 and Appendices D and
+  H are done but for their fact items; the Preface is left as it is, on the author's word, so step 7 is
+  the Introduction alone. Appendix B waits on whether its licenses lapse. Of the
+  chapters no step names, the items that were contradictions are done and the
+  rest are not (D-1639 lists both).
+- **The test for an item**, the session's, drawn from the author's rulings of 31
+  December: it goes in only if the book contradicts itself, says something untrue, or fails to do
+  what it says it does. Anything else is his to ask for.
 - **Waiting on the author:** the curriculum passage of §20.5, which he pinned
   (D-1630); what “a rebuttable clock” is in the first Decision (D-1631); whether
   Appendix B's licenses lapse; moving §19.5 forward, which renumbers; whether
