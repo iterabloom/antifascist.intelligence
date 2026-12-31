@@ -38,6 +38,12 @@ I wrote this with language models, one of which sat inside the targeting pipelin
 
 Older filenames carry their original last-modified date as a suffix (`name_YYYY-MM-DD.ext`).
 
+## Changes over time
+
+The book as it stood at the end of each range, its prose colored by when in the range it last changed.
+
+- [1 November to 31 December 2026](finishing/reports/manuscript-changes_2026-11-01_to_2026-12-31.pdf)
+
 ---
 
 **Author:** Joshua G. Stern  

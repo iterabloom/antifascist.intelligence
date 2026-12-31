@@ -417,6 +417,35 @@ Serving the HTML as a page needs a decision the repository has not taken —
 GitHub Pages, or a third-party renderer — and it is recorded in D-083 rather
 than chosen here.
 
+## Change over time
+
+An author's phrase — "please render change over time between X and Y dates" —
+names this sequence (D-1646, `AGENTS.md` section 6). "Proofs please" does not
+include it.
+
+1. **Commit first** if the range ends today and the manuscript has uncommitted
+   edits he wants in it. The tool renders commits and says so when it leaves
+   edits out.
+2. **Run `finishing/tools/render_changes.py X Y --publish`**, dates as
+   YYYY-MM-DD, both days included. Two to three minutes. Without `--publish` the
+   PDF stays outside the repository; `--check-only` prints the seven spans and
+   their word counts and builds nothing.
+3. **Look at a few colored pages**, one of them with a change whose date is
+   known.
+4. **Commit and push** the PDF and the README line, with a DECISIONS row.
+
+The range is cut into seven spans, red to violet, and the latest change wins.
+The script's docstring has the rules: what counts as a rewrite, what counts as
+moved prose, and what takes no color, deletions among them.
+
+**The page numbers are the proof's.** The script also sets the plain book from
+the same commit and compares the two page by page. If any page but the title
+page differs, it publishes nothing.
+
+**The README's list is append-only.** A second render of the same range gets
+its own file, ending `_2`, and its own line. The PDFs stay when the dated proof
+pair is replaced. Each is about 5.5 MB, kept for good.
+
 ## STATE.md's lead
 
 `finishing/STATE.md` opens with what a session reads first. Twice the lead
