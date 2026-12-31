@@ -87,12 +87,12 @@ manuscript/sections/ch17/00_part_IV.tex			a665a46abf72d726542af745506e4a63009ce5
 manuscript/sections/ch17/17.tex	18	What Refusal Has to Do	577556ff4f0e8cf460e34169ed83b2e7bd9f3bb9bf47bb6b5a7de3a120eb6c09	85
 manuscript/sections/ch17/17_01.tex	18.1	Three conditions	b25d4ecee67621917d1473447ca9cbaf0d76a96f37aea8ed743d18f6b7693ce2	86
 manuscript/sections/ch17/17_02.tex	18.2	Safe for whom	7d306166df6854e7398eef4591865cdb1505b195419d60e838cbc9003f630524	87
-manuscript/sections/ch18/18.tex	19	Four Places to Hold a Floor	3dcc19597eb4b6e1c11a24bb17e77d8bffb98b492dce4c49d3e477e0c1cac40e	88
-manuscript/sections/ch18/18_01.tex	19.1	What each place costs	e847fa99c45fb7c43acfe4f2414bbc5469759c81e612bce62a68a738d3b47dba	89
+manuscript/sections/ch18/18.tex	19	Four Places to Hold a Floor	0b02ae87c03330e0096f17194638386fd16ba3ce75a167af59b94c305206570b	88
+manuscript/sections/ch18/18_01.tex	19.1	What each place costs	c2637ac0915f97068bc026de6921caf027d7733ea9e8620cde0f6ef3e4d6010a	89
 manuscript/sections/ch18/18_02.tex	19.2	What refusal can mean, and what a refuser can be	bf31d7e3637034b902c68eccb1e9daa4d072c4c6f865f3b114147ef44ba880a9	90
 manuscript/sections/ch18/18_03.tex	19.3	Two constructions	4153d167edb3269e66a248b701b728a3955b0b58d369f15a3a9b724a48a9c9ea	91
-manuscript/sections/ch18/18_04.tex	19.4	The floor's terms, run on Maven	cc028b0306a690539edcb7adb2b5f1652fcd1b7f7e34378ff41b051f9eb43d7a	92
-manuscript/sections/ch18/18_05.tex	19.5	When the refusal is wrong	9f772e1982a3ab90d0cf4816886c213e4ffb2b65daf16574d5c6c5133a8e264a	93
+manuscript/sections/ch18/18_04.tex	19.4	The floor's terms, run on Maven	ccec6fe2bc3a877ea7639b7927e09af6074308aaa1de8d12b8f1143c50af7ccf	92
+manuscript/sections/ch18/18_05.tex	19.5	When the refusal is wrong	a5a079ddc9e5504ae9838ee3f13cf7288459ea0d561c5c33e896ea4a7b02ad09	93
 manuscript/sections/ch18/18_06.tex	19.6	What a system is	1c5fb47e97c3f9b843a6dba7297000b45f34fa9375d8ab7428d8e4451670639e	94
 manuscript/sections/ch19/19.tex	20	Why Form a Machine to Refuse	07d7515297ccdb9236962b0e08251163efb2131ae3ec93973da1ca380f546369	95
 manuscript/sections/ch19/19_01.tex	20.1	Boundary, damage, and vulnerability	30ac53060e363fff0c60bace4775dead7a6b5a6db060115b331d0e431d0c6fae	96
@@ -142,7 +142,7 @@ manuscript/sections/ch24/24_05.tex	28.5	A corpus nobody's product owns	cf11966fe
 manuscript/sections/ch24/24_06.tex	28.6	Judgment kept apart from money	322a5445301856fc016b484cd84c74961e5ae9542a159665028e9e06b84fe7f5	140
 manuscript/sections/ch24/24_07.tex	28.7	How it would be captured	d87434f0605d599fe21efeaf879a99ad1b7774715da51e50f2e9614d669bd9ea	141
 manuscript/sections/ch24/24_08.tex	28.8	What this doesn't do	7869999c7cb80ef0dec54788e5425f15b37ac1615d0d7fd1fc0a02c542f6dd38	142
-manuscript/sections/ch25/25.tex	29	What Would Change the Argument	28926aee9eaa8afc20110565fc481ba68123e41f74ea50e3d44a7792700136cb	143
+manuscript/sections/ch25/25.tex	29	What Would Change the Argument	2efc0faad3ac9724ffce1143617027be91e387490711f3575a8e6784219212fc	143
 manuscript/sections/ch25/25_01.tex	29.1	How you'd know it was working	8a9d1b04c6ed4c6797f99d5e9b21da04a58368279e6809a22cd1a6dd9c693bed	144
 manuscript/sections/ch25/25_01_01.tex	29.1.1	What the floor would have to show	c6ba20f3c65c71e0ea622365ab2c434f8ed854a8c4d9b7c388d02ca8086f731d	145
 manuscript/sections/ch25/25_01_02.tex	29.1.2	How to tell whether a milestone has been met	a730ae9aab6eb0ec84bb174b1b35257969187aacf0a1434e68b4fb3296718e67	146
@@ -234,7 +234,7 @@ manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd
 manuscript/sections/chC/C.tex	C	The Offices	622249893a7b9eb3576babb9078aa357f8f96253bde918f5b471554ed54c4943	232
 manuscript/sections/chD/D.tex	D	The Court Program	af690d4be7d80de808fcb89944251b5b02280a4bc30ca8c326b44fe83c97b2cd	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	3325362e1be4aa6cee3a03a556caadaf7e1bb045ae086577b41a0d9ac37e265d	234
-manuscript/sections/chF/F.tex	F	The Tests in Detail	87c8e5fe52dd6580dab2239491d980ac23dea5469824ad5be50cb7fd736eab01	235
+manuscript/sections/chF/F.tex	F	The Tests in Detail	73e3b2400bc50a3c556a2986e073f4a31b0de04e246f5b69ec804c80a4709e10	235
 manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	2530117080baf41c18e7a9924cc6c4ab8488a35f254d97b44d1041c2c529c963	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	6d85e017dc5372807307aacaf6081f34f4f2a8008a5b8364ae2a410b36229831	237
 manuscript/sections/chZ/glossary.tex	T	Glossary	edb0e4b0cb8da99b4c2bcfc6a7f5f372ffe90549e3c1f86361fb08569a7685b2	238
