@@ -28,7 +28,8 @@ not grow.
 - **Checking.**
   - Every item is checked against the manuscript before it is applied. Of
     fourteen of the plan's claims about the manuscript's wording sampled on 31
-    December, eleven stood as quoted and three did not.
+    December, twelve stood as quoted and two did not (D-1617 has eleven and
+    three; D-1625 corrects it).
   - An outside source is opened in three cases: where the plan itself flags an
     item (from memory, secondary coverage, a source not opened, read in part,
     “double-check first”); where words go into the book inside quotation
@@ -100,6 +101,9 @@ not grow.
 ## Pass 5: one read of the whole book, in order, before the final proofs
 
 ## Left out, as defaults the author may reverse
+
+Since D-1625 the plan's items of these kinds stand in its last section, “Set
+aside”.
 
 - New cases for chapter 3 and Appendix H, until the five existing runs are
   sourced.
