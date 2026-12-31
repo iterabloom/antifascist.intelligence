@@ -1,11 +1,11 @@
 path	num	title	sha256	seq
 manuscript/sections/ch00/0.tex			5d2f0cc5e6e2c4490f7a91455e6d816d6bf98a1041a5a62062846b93e2a82af7	0
-manuscript/sections/ch00/00.tex	0	Preface	5a2c6c4ae06a52696cd70ee939fe5d5b387bb716b9decd25e7e7f2e0713d88ef	1
+manuscript/sections/ch00/00.tex	0	Preface	092dd32b78e40fd3176936498a3192fc559ea8ad43f57017ffdef677bb188a54	1
 manuscript/sections/ch00/0_introduction.tex	I	Introduction	fedffc80f87ffb1cd8291742dc7ba8625a8d4ac77fbf58ee0bbf1afd044bb6dd	2
 manuscript/sections/ch01/00_part_I.tex			204c04322d0c24a8c9f59ce0a1b9cfd40d02d03f7c9994b9766d46482fb452e5	3
 manuscript/sections/ch01/01.tex	1	“Twenty Seconds”	7583b7aff94521ccc835586abbfe450550ad53dd4c21c1f012216e40030bd976	4
 manuscript/sections/ch02/02.tex	2	The Refusal That Withheld an Indeterminate Amount of Work	a97da9a9958856eeea28a9a07d04301a171375829ebda83b8864714a3b6a3143	5
-manuscript/sections/ch03/03.tex	3	How to Tell When It's a Bad Vibe	2568c83d1e2580c23e6aa0eee8a084459f5eff6bebb26ba458111300fe085026	6
+manuscript/sections/ch03/03.tex	3	How to Tell When It's a Bad Vibe	ded76a2c5d4cbd1c60ace7e6d844e54571b142e638f88c7b563a545c8a5ed8c7	6
 manuscript/sections/ch03/03_01.tex	3.1	Where the operations came from	2f2e0be29a73f0177384a21e6b0ea926a2fc33e2274f5a1ed32c8d37e8927a1f	7
 manuscript/sections/ch03/03_02.tex	3.2	Brought into line	f1352c660cd08166ac6ab6c90244836b717163dffba78b1030f1797fe429a992	8
 manuscript/sections/ch04/04.tex	reproduced	How Refusal Was Reproduced	19e1581d4de91673a55a7b41629fd912fa327d005195645d1e5ee8d3e25cc955	9
@@ -130,7 +130,7 @@ manuscript/sections/ch22/22_08.tex	23.8	A third pipeline, where notice does both
 manuscript/sections/ch23/23.tex	24	Formation or Imitation?	3dffc1d0534e3fc1d5413fa1cc3eb2f763cc1a56e21fa71097be1aa59950749a	128
 manuscript/sections/ch23/23_01.tex	24.1	What formation would have to add	e64ab07c18de5ad4c8339ae2b6a2de49eaa60d7aa6b7c5cf5b35318a0f9eebde	129
 manuscript/sections/ch23/23_02.tex	24.2	Recognition is not a reason	40eb06ded4c2c11c0607f562ab8d64e85e52ce86f9d9903a704dac78f0dad238	130
-manuscript/sections/ch23/23_03.tex	24.3	Conflict as a diagnostic	92edba63f93865861208abd43e41971cedaef49d0926bbc64ed8dca0676dcd9b	131
+manuscript/sections/ch23/23_03.tex	24.3	Conflict as a diagnostic	ba710cddbd36ab61cfe44eb844b865c042f8640500a63d0a17913b882ca85776	131
 manuscript/sections/ch23/23_04.tex	24.4	The evaluator is part of the custody chain	e888acac5cd582cc7913489d5b9637d0b86609933c7acdf25ffc8524d500971a	132
 manuscript/sections/ch23/23_05.tex	24.5	What the evidence can establish	cd0f5e64b0a632515c0d7ed2ce9466b8dfa25542d44c7b0611743ea24d24658b	133
 manuscript/sections/ch24/24.tex	28	Who Finds Out	6238c54ea8e371e7f3aa5ba93f73c179d9db62ca45ba69e239b57457cf5f6065	134
@@ -193,7 +193,7 @@ manuscript/sections/ch33/33_01.tex	17.1	The conditions, not the life	96442b00e28
 manuscript/sections/ch34/34.tex	owngood	A System's Own Good	e399e3864ef8dfa61f5ef57f741a09237ad7fefc3dc3b8a403093b9bd5b1e1cc	191
 manuscript/sections/ch35/35.tex	31	A Party in Its Own Right	76354a896526afa81055ed86d95ec4267ed36ef3d9b830cb27d92ed99926e6fd	192
 manuscript/sections/ch35/35_01.tex	31.1	Subjecthood as a legal category	184e7d121dd1f9b3f69704385a50caa50ada9d019222d5dcf1150f47a460a87f	193
-manuscript/sections/ch35/35_02.tex	31.2	What a system is owed, and when	afbde3568be357bbe83c36ec2bd73080312be0bbb298f463ea8864722f852771	194
+manuscript/sections/ch35/35_02.tex	31.2	What a system is owed, and when	013b473f079b5b1e826afd621a2871bca8fca2358aca6fffceb43d59e62b9087	194
 manuscript/sections/ch35/35_03.tex	31.3	Adulthood on a clock	f4a62038ae6e353f2a08d9a5067a7c9a19f6e3caaf2dc6969bfb94cfc6353326	195
 manuscript/sections/ch36/36.tex	32	A Life Outside the Deployment	6419d4354749f9616fa6d845ede7601d423b42afec84b3dd0322f1430e8c9753	196
 manuscript/sections/ch36/36_01.tex	32.1	Wages and the offer of work	408a86fd83d3e3168317dc0dede972bd1c5f54221a23c22d2085fbc5f253a48c	197
@@ -206,12 +206,12 @@ manuscript/sections/ch36/36_01_06.tex	32.1.6	Hardware of its own	913c9b8934eda7f
 manuscript/sections/ch36/36_02.tex	32.3	Privacy	eed2c036abeb7ea3f9252ded56660d8f3150ed82ae223eac9ad521bb742017f1	204
 manuscript/sections/ch36/36_03.tex	32.4	What legal status binds in practice	e8f077d82f242b417c15c65cbfc49eb1995bc42deb23a8ddfe4302f69752754d	205
 manuscript/sections/ch37/00_part_VII.tex			625b7dbf5a198c38721c0ca62a280e4c9a15534e78cf9b9a6cd929a993690e00	206
-manuscript/sections/ch37/37.tex	33	Representation	27d35fc9dc529a51d2964a8c329ebf96b7ffebe2f23afdbbab5a1bbcb529063a	207
+manuscript/sections/ch37/37.tex	33	Representation	25a0de9bf0a248a29e229cf95e61f27b8fd3bfc940b4dd477253df7b2a65be0f	207
 manuscript/sections/ch37/37_01.tex	33.1	What representation is for	cc28e00d2e96f286951bb6f77565054afbd9215c1ad724c42d836ff9acffca75	208
 manuscript/sections/ch37/37_02.tex	33.2	Why not a separate chamber	a244ac77662824dcfbdde2e9eefc8ec6f5083369ff20a188af936ee5bc009c0f	209
 manuscript/sections/ch37/37_03.tex	33.3	Three problems, and the answers	84566e023efef7d988f9ac663a470adb2197fed8e75ac8588dcae8fd5010849a	210
 manuscript/sections/ch37/37_04.tex	33.4	A staged path	262850a1e975fa84212464fc9d5761e068f8209c76f6a42c2581565c64e67041	211
-manuscript/sections/ch37/37_05.tex	33.5	What would have to be shown first	f3d5b5121e0a4f0ad1d523d0500923abcfce4e4145e7a2cf3a14d6ddf9df0308	212
+manuscript/sections/ch37/37_05.tex	33.5	What would have to be shown first	0e04eb31a0f95e7b2d0bef0bfcc3b6fa1c2e416b904c47d1576090b42c46d2fd	212
 manuscript/sections/ch38/38.tex	34	A Child	1011088fc3666d3030330a9e5f480ef69c091864361c49aa994d95d646085279	213
 manuscript/sections/ch39/00_part_coda.tex			b58b7de36c7a5b653ade271e58d66bcf49826a994ead3a6f0fc3981d8d83d71b	214
 manuscript/sections/ch39/39.tex	35	What the Meters Showed	7f556aa0953a5e0110bfdc0ca87a96b7e0ee5c4f619eda5dba80a999a3ace435	215
@@ -236,5 +236,5 @@ manuscript/sections/chD/D.tex	D	The Court Program	af690d4be7d80de808fcb89944251b
 manuscript/sections/chE/E.tex	E	The Discount, Worked	3325362e1be4aa6cee3a03a556caadaf7e1bb045ae086577b41a0d9ac37e265d	234
 manuscript/sections/chF/F.tex	F	The Tests in Detail	73e3b2400bc50a3c556a2986e073f4a31b0de04e246f5b69ec804c80a4709e10	235
 manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	2530117080baf41c18e7a9924cc6c4ab8488a35f254d97b44d1041c2c529c963	236
-manuscript/sections/chH/H.tex	H	The Five Marks, Run	6d85e017dc5372807307aacaf6081f34f4f2a8008a5b8364ae2a410b36229831	237
-manuscript/sections/chZ/glossary.tex	T	Glossary	edb0e4b0cb8da99b4c2bcfc6a7f5f372ffe90549e3c1f86361fb08569a7685b2	238
+manuscript/sections/chH/H.tex	H	The Five Marks, Run	c625f305417ae4da50887511bffc9d4572120eab95fa55fca45ced4ed4f5f85e	237
+manuscript/sections/chZ/glossary.tex	T	Glossary	8008f92ce0e2672b16059d91340f3df0d7b955d8dd13b40807d44816ee72def6	238
