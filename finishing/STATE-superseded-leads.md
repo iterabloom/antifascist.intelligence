@@ -8,6 +8,8 @@ There are two kinds. Those that begin `**Superseded lead, kept for the record.**
 
 <!-- leads begin -->
 
+**Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1670.** **Committed to main**: D-1669 by `9aeed9b9`; the 2027-01-01 pair rebuilt from it and D-1670 in the next. 636 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,949 HTML links, none broken. Page seen: PDF 470. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
+
 **Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1668.** **Committed to main**: D-1666 and D-1667 by `8d3f60f8`; the 2027-01-01 pair rebuilt from it and D-1668 in the next. 636 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,948 HTML links, none broken. Pages seen: PDF 466, 469. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
 
 **Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1665.** **Committed to main**: D-1663 and D-1664 by `920c00a5`; the 2027-01-01 pair rebuilt from it and D-1665 in the next. 636 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,948 HTML links, none broken. Pages seen: PDF 126, 127, 372, 379, 405, 582. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
