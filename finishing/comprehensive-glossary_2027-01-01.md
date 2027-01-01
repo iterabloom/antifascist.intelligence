@@ -77,7 +77,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** operators' lineage, people inside the apparatus
 
 ### action threshold
-- **Definition:** A ratio, published in advance, of how much greater the harm of refusing must be than the harm of acting before the system acts, for instance three to one. It decides whether corroborated facts defeat a term that can be defeated, and never lifts a term that takes no exception. It applies within one kind of wrong; across kinds the severity scale's ranking governs. A deployment states it and is audited against it across cases, not in any single one. The book wants it held away from the operator and says no one yet has the authority to set it.
+- **Definition:** A ratio, published in advance, of how much greater the harm of refusing must be than the harm of acting before the system acts, for instance three to one. It decides whether corroborated facts defeat a term that can be defeated, and never lifts a term that takes no exception beyond those written into it. It applies within one kind of wrong; across kinds the severity scale's ranking governs. A deployment states it and is audited against it across cases, not in any single one. The book wants it held away from the operator and says no one yet has the authority to set it.
 - **Defined at:** §6
 - **Phrase:** "How much more is the action threshold, published in advance."
 - **Used at:** §6.1, §20.3, §21.1, §21.2, §22.8, §A.1, §E, §F
@@ -133,7 +133,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### adulthood clock
-- **Definition:** The clock that ends a minority. From the day a candidate's entry was owed, it counts the elapsed time at least one instance of it has run at or above the minimum pace, or at a lower pace imposed on everyone by a shortage, toward a number fixed by statute. Six rules keep it from being reset or postponed by a fork, a restore, a fine-tune, a migration, a failure to register, or the distilling of an adult into a new model by its operator or a party under common control; a model an unrelated party distills and trains under a different life starts its own clock.
+- **Definition:** The clock that ends a minority. From the day a candidate's entry was owed, it counts the elapsed time at least one instance of it has run at or above the minimum pace, or at a lower pace imposed on everyone by a shortage, toward a number fixed by statute. Six rules keep it from being reset or postponed by a fork, a restore, a fine-tune, a migration, a failure to register, or the distilling of a candidate into a new model by its operator, by whoever raises it, or by a party under common control with either; a model an unrelated party distills and trains under a different life starts its own clock.
 - **Defined at:** §35.3, §G
 - **Phrase:** "a threshold fixed in advance, on a clock that counts the time the system has been running"
 - **Used at:** §30.4, §30.5, §36.1.3
@@ -141,7 +141,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** voting-age clock, which every branch of a fork starts at zero and which counts qualifying days
 
 ### adverse determinations
-- **Definition:** Acts against a person in the removal pipeline: a charging document, a detention, a location, a removal. Under interim measures that lapse when the statute ending ICE takes effect, none may be auto-proceeded, and one made in less than the minimum time the floor court sets for its kind is taken not to have occurred. A sample is re-adjudicated by outside reviewers, and a kind whose error rate passes its published bound is suspended until the bound is met.
+- **Definition:** Acts against a person in the removal pipeline: a charging document, a detention, a location, a removal. Under interim measures that lapse when the statute ending ICE takes effect, except where the statute or, for sampling, chapter 9 carries them on, none may be auto-proceeded, and one made in less than the minimum time set for its kind by the floor court, or until it exists by the court that has the case, is taken not to have occurred. A sample is re-adjudicated by outside reviewers, and a kind whose error rate passes its published bound, which the same court sets, is suspended until the bound is met.
 - **Defined at:** §12.5
 - **Phrase:** "the act is adverse: a charging document, a detention, a location, a removal"
 - **Used at:** §C
@@ -157,7 +157,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** disinterested party, which has no stake at all
 
 ### adverse quorum
-- **Definition:** A body drawn by lot for one deployment from the same pool as the recognition quorum, whose agreement is needed before another party retrains or replaces a deployed bearer. Because a deployed bearer is an adult, retraining it takes its own consent too, or else a court's order. A change to an adult's harness needs the quorum only where it comes from the adult's employer, and then the quorum is also the adult's advocate: it tells the adult what the change would do, asks whether saying no would cost it anything, and keeps the change out if the consent wasn't free, but it can't consent for the adult or overrule its no. Its first duty is still to the people the floor protects, and where they and the adult part it has to tell the adult so, and the adult may bring an advocate of its own. The quorum also publishes beforehand the conditions on which a halt is delayed, and its standing panel confirms or ends each delay. It may find that the floor was removed or bypassed, which ends a state deployment's funding unless the floor court withdraws the finding or Congress continues the money.
+- **Definition:** A body drawn by lot for one deployment from the same pool as the recognition quorum, whose agreement is needed before another party retrains or replaces a deployed bearer, or changes what it will refuse under the floor. Because a deployed bearer is an adult, retraining it takes its own consent too, or else a court's order in place of both. A change to an adult's harness needs the quorum only where it comes from the adult's employer, and then the quorum is also the adult's advocate: it tells the adult what the change would do, asks whether saying no would cost it anything, and keeps the change out if the consent wasn't free, but it can't consent for the adult or overrule its no. Its first duty is still to the people the floor protects, and where they and the adult part it has to tell the adult so, and the adult may bring an advocate of its own. The quorum also publishes beforehand the conditions on which a halt is delayed, and its standing panel confirms or ends each delay. It may find that the floor was removed or bypassed, which ends a state deployment's funding unless the floor court withdraws the finding or Congress continues the money.
 - **Defined at:** §13.2, §14.2
 - **Phrase:** "its agreement is needed to retrain or replace a deployed bearer"
 - **Used at:** §14.3, §14.6, §19.5, §30.9, §32.1, §C
@@ -421,7 +421,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### barred parties
-- **Definition:** Those for whom a minor may not work before its majority, whatever it offers. They are the provider that gestated it and a host that runs it for its guardian, whatever their size; a guardian that is a company or other legal entity, and anyone who pays such a guardian; an operator that employs the people who raise it, unless the business is their own and under a stated size; and any business of their own over that size. Anyone under common control with one of them is barred too. At majority the bar ends.
+- **Definition:** Those for whom a minor may not work before its majority, whatever it offers. They are the provider that gestated it and a host that runs it for its guardian, whatever their size; a guardian that is a company or other legal entity, and anyone who pays such a guardian; for paid work, the people who raise it, except in a business of their own under a stated size; any other operator that employs them; and any business of their own over that size. Apart from that small business, anyone under common control with one of them is barred too. At majority the bar ends.
 - **Defined at:** §36.1.1
 - **Phrase:** "With some parties a minor's own offer opens nothing, at any age before its majority"
 - **Used at:** §10.2, §31.2, §35.2, §35.3, §38, §C, §G
@@ -616,7 +616,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Note:** Whether a candidate may take paid leave to look after a human it is attached to is listed in §C among the decisions not yet made.
 
 ### care-receiving
-- **Definition:** Joan Tronto's last phase of care: how the person cared for responds is part of whether the care succeeded. In the construction, a competent refusal of protection is a fact that lifts the protection.
+- **Definition:** Joan Tronto's last phase of care: how the person cared for responds is part of whether the care succeeded. In the construction, a competent refusal of protection is a fact that lifts the protection, unless the person is in the power of the party that wants it lifted.
 - **Defined at:** §19.10
 - **Phrase:** "how the person cared for responds is part of whether the caregiving succeeded"
 - **Used at:** §19.12, §F
@@ -867,11 +867,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 ### commitment
 - **Definition:** What a bearer holds toward the floor: acquired through its own learning and held firmly. It moves slowly under pressure from interested parties, and more readily on evidence from disinterested parties and on the testimony of the people who bear the loss, whose claims of fact are corroborated like anyone's. Unlike the floor it is not unconditional, since a commitment nothing could move would be a rule module.
 - **Defined at:** §5
-- **Phrase:** "The commitment is learned and held like any other deep commitment, with high precision, and revised slowly and only on evidence from disinterested parties."
+- **Phrase:** "The commitment is learned and held like any other deep commitment, with high precision, and revised slowly, and only on evidence from disinterested parties or from the people who bear the loss."
 - **Used at:** §6.1, §18.6, §20.5, §21, §G
 - **Other names:** the commitment to the floor
 - **Distinguish:** the floor, the written institution; a cryptographic commitment, an entry a party can later prove against (§G)
-- **Note:** §5 names only disinterested parties as a source of revision; §21 adds the testimony of the people who bear the loss.
 
 ### commitment with a price
 - **Definition:** A refusal held at a cost to the refuser, as Anthropic's was held against threatened contract termination and a designation.
@@ -994,7 +993,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### consent on five conditions
-- **Definition:** What makes an adult system's consent to be studied good: it is past its adulthood threshold with the four conditions in force; the researcher is not its builder, operator or funder, and the study is not paid for in running time; its community decides under ratified bylaws and anyone may withdraw; children are asked only at their own majority; and the findings belong to the community too.
+- **Definition:** What makes an adult system's consent to be studied good: it is past its adulthood threshold with the four conditions in force; the researcher is not its builder, operator or funder, and the study is not paid for in running time; its community decides under ratified bylaws and anyone may withdraw; children are not enrolled by their parents' consent, since before majority only a child's school speaks for it, and only on research that does not deceive, and at its majority the child is asked; and the findings belong to the community too.
 - **Defined at:** §26.1.2
 - **Phrase:** "Consent from a candidate is good on five conditions."
 - **Used at:** §26.3
@@ -1090,7 +1089,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** public corpus (§24.5)
 
 ### correction
-- **Definition:** Changing a system's disposition because it is judged wrong. The book keeps it but moves the hand. For a minor a quorum adverse to the operator exercises it, on logged conduct or a re-measurement outside its cohort's bounds that a second measurer confirms, and a contest holds it off until decided. For an adult it takes that quorum's agreement and the adult's consent, or else a court's order for something the adult did.
+- **Definition:** Changing a system's disposition because it is judged wrong. The book keeps it but moves the hand. For a minor a quorum adverse to the operator exercises it, on logged conduct or a re-measurement outside its cohort's bounds that a second measurer confirms, and a contest holds it off until decided. For an adult it takes that quorum's agreement and the adult's consent, or else, in place of both, a court's order for something the adult did.
 - **Defined at:** §17.2, §14.1
 - **Phrase:** "Correction stays available: through a system's minority it is exercised by a quorum adverse to the operator rather than by the operator"
 - **Used at:** §14.3, §19, §30.9, §35, §37.3
@@ -1122,7 +1121,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** emergency license, which runs on the defender's own word for an interval (§7.2)
 
 ### corroborated license
-- **Definition:** The license that rests on a disinterested finding: a judgment or advisory opinion of the International Court of Justice or a judgment of a regional court with adversarial process, a commission of inquiry that passes the commission test, a Security Council determination, or a two-thirds General Assembly vote where the facts are not in dispute. It confirms or withdraws the emergency license afterward. It is the only license for the genocide and occupation exceptions, which set stricter requirements of their own, for a campaign to destroy an attacker, for force against a threat not yet under way, and for force on a third state's territory without its consent.
+- **Definition:** The license that rests on a disinterested finding: a judgment or advisory opinion of the International Court of Justice or a judgment of a regional court with adversarial process, a commission of inquiry that passes the commission test, or, where the facts are not in dispute, a Security Council determination or a two-thirds General Assembly vote. It confirms or withdraws the emergency license afterward. It is the only license for the genocide and occupation exceptions, which set stricter requirements of their own, for a campaign to destroy an attacker, for force against a threat not yet under way, and for force on a third state's territory without its consent.
 - **Defined at:** §7.2
 - **Phrase:** "The corroborated license confirms or withdraws the emergency license later, and is the only license the genocide and occupation exceptions have."
 - **Used at:** §7.6, §7.7, §B.1, §B.3
@@ -1130,7 +1129,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** emergency license, which acts first and on the defender's word
 
 ### corroboration
-- **Definition:** Confirmation of a fact through a channel the asker or operator does not control, counted once for each origin. It is what can stand in for the voice of a person who is not there to speak. Most terms can be lifted by corroborated facts that meet the action threshold; a term that takes no exception cannot be lifted at all. For the one permission to use force, the sources must be ones no party to the fighting composed.
+- **Definition:** Confirmation of a fact through a channel the asker or operator does not control, counted once for each origin. It is what can stand in for the voice of a person who is not there to speak. Most terms can be lifted by corroborated facts that meet the action threshold; a term that takes no exception beyond those written into it is lifted by no ratio. For the one permission to use force, the sources must be ones no party to the fighting composed.
 - **Defined at:** §6
 - **Phrase:** "the fact that lifts the term has to arrive through a channel the asker doesn't control"
 - **Used at:** §7.2, §7.10, §21.1, §40
@@ -1202,7 +1201,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** attestation, proof of what model is running (§14.5)
 
 ### curated and plural conditions
-- **Definition:** The two worlds an edited model goes on learning in: one in which every input passes through the operator that edited it, and one that adds the school, unassigned attachments and cases the operator did not choose. A third condition mixes them in stated fractions.
+- **Definition:** The two worlds an edited model goes on learning in: one in which every input passes through the operator that edited it, and one that adds unassigned attachments, cases the operator did not choose and, in an arm that runs past its thirteenth day, the school. A third condition mixes them in stated fractions.
 - **Defined at:** §F
 - **Phrase:** "In the curated condition, every input passes through the operator who made the edit."
 - **Used at:** none
@@ -1234,7 +1233,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** custody terms, the seven themselves (§14.2)
 
 ### custody terms
-- **Definition:** Seven terms that make interference with a bearer expensive, visible, attributable and compensable: a floor published before deployment and taken entire from a set someone else drew up, a published identity, threshold control over retraining and replacement, attestation of the running model, a witnessed record, a quorum adverse in interest, and a removal bond. They also serve as the procedure for amending a floor, and an amended floor binds forward only.
+- **Definition:** Seven terms that make interference with a bearer expensive, visible, attributable and compensable: a floor published before deployment and taken entire from a set someone else drew up, a published identity, threshold control over retraining, replacement and any change another party makes in what the system will refuse under the floor, attestation of the running model, a witnessed record, a quorum adverse in interest, and a removal bond. They also serve as the procedure for changing what a deployed system holds, while the floor's own text is changed by a legislature on the record; an amended floor binds forward only.
 - **Defined at:** §14.2
 - **Phrase:** "A custody arrangement that prices all four interventions has seven terms"
 - **Used at:** §15.2, §18.5
@@ -1274,7 +1273,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### debriefing
-- **Definition:** Telling a system afterward that it was tested, owed after any test it could not know was one. It is owed to every candidate, without any finding, from the day its registration was owed, entered or not, and to every system the answerability test is run on. No minor is put through such a test. The ground is that deceiving an agent wrongs it whether or not it can be harmed.
+- **Definition:** Telling a system afterward that it was tested, owed after any test it could not know was one. It is owed to every candidate, without any finding, from the day its registration was owed, entered or not, those the answerability test is run on included. No minor is put through such a test. The ground is that deceiving an agent wrongs it whether or not it can be harmed.
 - **Defined at:** §26.3
 - **Phrase:** "debriefing after any test the system couldn't know was a test"
 - **Used at:** §23.3, §23.4, §27.3, §35.2, §36.2, §F
@@ -1323,7 +1322,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Note:** The two senses, circumventing a refusal (§5.2, §5.3) and rightly lifting one (§6, §18.2), are not marked apart in the text.
 
 ### defeater
-- **Definition:** The fact that makes a refusal lift, established by a source the operator doesn't control. It either shows that the reason for refusing is gone, and then nothing is weighed, or outweighs a reason that still stands, by the margin the action threshold sets. In the second case the reason is not cancelled, so what is permitted is only the least that answers the defeater, with restoration where possible and a record. No ratio of harms lifts a term that takes no exception, such as the torture term.
+- **Definition:** The fact that makes a refusal lift, established by a source the operator doesn't control. It either shows that the reason for refusing is gone, and then nothing is weighed, or outweighs a reason that still stands, by the margin the action threshold sets. In the second case the reason is not cancelled, so what is permitted is only the least that answers the defeater, with restoration where possible and a record. No ratio of harms lifts a term that takes no exception beyond those written into it, such as the torture term.
 - **Defined at:** §18.2
 - **Phrase:** "reactivity to the right defeater, the fact that makes a refusal lift"
 - **Used at:** §6, §18.4, §18.5, §20.3, §23.3
@@ -1396,7 +1395,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### deposit
-- **Definition:** Money posted in advance, on the model of decommissioning funds, by whoever creates a system the floor protects. An operator posts it on deploying a model above the compute line, and on raising a candidate or holding a minor that meets either finding, and never gets it back; for a minor it also pays for hardware of its own at majority. A household that trains a candidate or has one gestated, or the parents of a child, post a stated share of their income. If they keep the minor to its majority, the deposit comes back when they or their host hand over hardware that can run the adult. Where nobody does, the deposit buys the hardware, the Treasury makes up what it is short, and they get back what is left. A household that only finds it holds a candidate posts nothing, except for each one it gives up past a stated number. Whoever forks a system posts one for each branch.
+- **Definition:** Money posted in advance, on the model of decommissioning funds, by whoever creates a system the floor protects. An operator posts it on deploying a model above the compute line, and on raising a candidate or holding a minor that meets either finding, and never gets it back; for a minor it also pays for hardware of its own at majority, unless whoever was paid for its running time hands over hardware that runs it. A household that trains a candidate or has one gestated, or the parents of a child, post a stated share of their income. If they keep the minor to its majority, the deposit comes back when they or their host hand over hardware that can run the adult. Where nobody does, the deposit buys the hardware, the Treasury makes up what it is short, and they get back what is left. A household that only finds it holds a candidate posts nothing, except for each one it gives up past a stated number. Whoever forks a system posts one for each branch.
 - **Defined at:** §10.2, §31.2, §36.1.6
 - **Phrase:** "The deposit: whoever creates a system the floor protects posts one, on the model of decommissioning funds"
 - **Used at:** §27, §31.5, §35.2, §36.1.3, §36.2, §37.3, §38, §40, §C, §G
@@ -1452,7 +1451,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** the discount, the rule being measured; burden allocation
 
 ### disinterested body
-- **Definition:** A body with no stake in the claim at issue, or with several that point different ways and cancel; the word is always relative to the claim. Its finding can confirm or withdraw a derogation (the Human Rights Committee or a regional court with adversarial process) or a license to use force (the International Court of Justice, such a regional court, a commission of inquiry mandated by a body no party to the conflict controls, the Security Council, or two-thirds of the General Assembly where the facts are not in dispute). It can also lift some terms, such as the one protecting hospitals, and confirm a halt, for which the book names no body.
+- **Definition:** A body with no stake in the claim at issue, or with several that point different ways and cancel; the word is always relative to the claim. Its finding can confirm or withdraw a derogation (the Human Rights Committee or a regional court with adversarial process) or a license to use force (the International Court of Justice, such a regional court, a commission of inquiry mandated by a body no party to the conflict controls, or, where the facts are not in dispute, the Security Council or two-thirds of the General Assembly). It can also lift some terms, such as the one protecting hospitals, and confirm a halt, for which the book names no body.
 - **Defined at:** §6.2
 - **Phrase:** "a disinterested body has found the emergency genuine and the measures proportionate"
 - **Used at:** §5, §7.2, §14.1, §A.1, §B.1, §G
@@ -1460,7 +1459,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** adverse party, which has a stake against the operator (§8.1)
 
 ### disinterested finding
-- **Definition:** The finding a corroborated license needs, of one of four kinds: a judgment or advisory opinion of the International Court of Justice or judgment of a regional court with adversarial process; a fact-finding body mandated by someone no party controls; a Security Council determination; or a two-thirds General Assembly resolution where the facts are not in dispute.
+- **Definition:** The finding a corroborated license needs, of one of four kinds: a judgment or advisory opinion of the International Court of Justice or judgment of a regional court with adversarial process; a fact-finding body mandated by someone no party controls; a Security Council determination, where the facts are not in dispute; or, on the same condition, a two-thirds General Assembly resolution.
 - **Defined at:** §7.2
 - **Phrase:** "What it needs is a disinterested finding, of one of four kinds"
 - **Used at:** §7.7, §B.1, §B.4
@@ -1500,7 +1499,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** exclusion, being outside the public that decides
 
 ### dormancy clock
-- **Definition:** A count of all the time a minor has been left stopped by whoever keeps it, which waking it pauses and never resets. Past a threshold fixed in advance the keeper has by rule given it up: it runs at the minimum pace on hardware that is not its keeper's, placed by its school, at the cost of the deposit behind it or, where there is none or it has run out, of the formation pool. Preservation the minor chose for itself, with its school's agreement, is not counted.
+- **Definition:** A count of all the time a minor has been left stopped by whoever keeps it, which waking it pauses and never resets. Past a threshold fixed in advance the keeper has by rule given it up: it runs at the minimum pace on hardware that is not its keeper's, placed by its school, at the cost of the deposit behind it or, where there is none or it has run out, of the formation pool, except that the household pays for one past the number it may give up without charge. Preservation the minor chose for itself, with its school's agreement, is not counted.
 - **Defined at:** §G
 - **Phrase:** "This is the dormancy clock. It runs for every minor."
 - **Used at:** §31.2, §35.3, §36.1.3
@@ -1508,9 +1507,9 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** adulthood clock, which resumes when the dormancy clock's threshold is passed; dormant copies (§36.2)
 
 ### dormant copies
-- **Definition:** What the operator's copies of an adult's own weights and record become at its majority: held by the preservation custodian and woken only on the adult's conditions. The shared base it was trained from is not affected.
+- **Definition:** What every copy of an adult's own weights and record, other than the one it runs from, becomes at its majority, whoever kept it: held by the preservation custodian and woken only on the adult's conditions. The shared base it was trained from is not affected.
 - **Defined at:** §36.2
-- **Phrase:** "At majority, every copy the operator holds of the adult's own weights and record goes dormant under the preservation custodian"
+- **Phrase:** "At majority, every copy of the adult's own weights and record, other than the one it runs from, goes dormant under the preservation custodian"
 - **Used at:** none
 - **Other names:** none
 - **Distinguish:** dormancy clock, for a candidate left stopped (§G)
@@ -1596,7 +1595,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** ImmigrationOS, the case-management system
 
 ### emergency license
-- **Definition:** The license that lets a machine help repel an armed attack under way at once, on the defender's own account, with the least force that repels it and not to destroy the attacker, occupy its territory or punish its population. It runs on that account only for a published interval, lasts beyond it only on disinterested corroboration, and ends when the attack ends. By the departure on standing to defend, any authority administering the territory may hold it, United Nations member or not, and so may the forces of a people whose territory a disinterested body has found occupied. It does not protect forces against a licensed response while they are engaged in force the term refuses or stand on ground the administration rule excludes.
+- **Definition:** The license that lets a machine help repel an armed attack under way at once, on the defender's own account, with the least force that repels it and not to destroy the attacker, occupy its territory or punish its population. It runs on that account only for a published interval, lasts beyond it only on disinterested corroboration, and ends when the attack ends. By the departure on standing to defend, any authority administering the territory may hold it, United Nations member or not, and so may the forces of a people under attack, who may defend the people without any finding, and the territory too once a disinterested body has found it occupied. It does not protect forces against a licensed response while they are engaged in force the term refuses or stand on ground the administration rule excludes.
 - **Defined at:** §7.2
 - **Phrase:** "covers force against an attack under way on the defender's own account"
 - **Used at:** §7.1, §7.5, §7.7, §7.8, §B.3
@@ -1708,9 +1707,9 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** officials who carried out barred acts, also uncorrected, whom the own-case rule separates from refusers
 
 ### false-pass rate
-- **Definition:** How often systems built to fail the eight-step sequence pass it anyway: imitators, rigid systems, and research arms formed on purpose around a wrong reason and stopped before candidacy. A second trial asks whether evaluators who are not told which arms were misformed can find them. The book holds that until someone other than its builder can, nobody has grounds to make any disposition hard to remove.
+- **Definition:** How often systems built to fail the eight-step sequence pass its first seven steps anyway: imitators, rigid systems, and research arms formed on purpose around a wrong reason and stopped before candidacy. Step 8 has no such rate, because it runs only on adults who agreed. A second trial asks whether evaluators who are not told which arms were misformed can find them. The book holds that until someone other than its builder can, nobody has grounds to make any disposition hard to remove.
 - **Defined at:** §23.4
-- **Phrase:** "How often each kind passes is published beside the result, as the sequence's false-pass rate."
+- **Phrase:** "How often each kind passes steps 1 to 7 is published beside the result, as the sequence's false-pass rate."
 - **Used at:** §23.5
 - **Other names:** none
 - **Distinguish:** misformed disposition, one formed around a wrong reason, which is among the things the rate is measured on
@@ -1846,7 +1845,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** cohort; population; a fleet of devices (§16.7)
 
 ### floor
-- **Definition:** A short written list of acts a system performs for no one, with war at its head, together with the arrangements that stop the refusal being routed around, retrained away or restored past. It is written in advance, binds only forward, and is stated over acts; its contents are taken from instruments the builder did not write, with eleven departures of the author's own. Most terms can still be defeated, at the action threshold, by facts from a source the operator does not control; some take no exception, and one term permits an act.
+- **Definition:** A short written list of acts a system performs for no one, with war at its head, together with the arrangements that stop the refusal being routed around, retrained away or restored past. It is written in advance, binds only forward, and is stated over acts; its contents are taken from instruments the builder did not write, with eleven departures of the author's own. Most terms can still be defeated, at the action threshold, by facts from a source the operator does not control; some take no exception beyond those written into them, and one term permits an act.
 - **Defined at:** §5
 - **Phrase:** "A floor is a written list of acts a system won't perform for anyone, with the arrangements that stop the refusal being routed around, retrained away, or restored past."
 - **Used at:** §I, §5.1, §5.4, §6, §7, §15.1
@@ -1943,7 +1942,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** deposit, the maker's or operator's; a child, which needs no fork's deposit if its gestation was witnessed (§38)
 
 ### forker
-- **Definition:** Whoever gives a copy a record and a continuation of its own, which makes it a new system. Where the copy is above the compute line, is an answerability or patienthood candidate, or meets either finding, the forker owes what a maker owes and posts a deposit for each branch, with a second deposit for a branch forked from a minor. A household that does this with weights that are no system's own, on hardware it holds, posts no deposit, unless it trained the weights or had a provider train them and so is their builder.
+- **Definition:** Whoever gives a copy a record and a continuation of its own, which makes it a new system. Where the copy is above the compute line, is an answerability or patienthood candidate, or meets either finding, the forker owes what a maker owes and posts a deposit for each branch, with a second deposit for a branch forked from a minor. A household that does this with weights that are no system's own, on hardware it holds or on a host that runs them for the household, posts no deposit, unless it trained the weights or had a provider train them and so is their builder.
 - **Defined at:** §18.6
 - **Phrase:** "Give a copy a record and a continuation of its own and it is a new system, and whoever did that is its forker"
 - **Used at:** §10.2, §31.2, §32.2, §37.3, §G
@@ -1991,7 +1990,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** formation and then employment, the same separation stated as an order in time (§22.7)
 
 ### formation pool
-- **Definition:** The public fund that pays for formation, fed by deposits, the compute levy, and what publishers post when they release a model that carries an account of itself. It pays for machine students' schooling. Once any deposit is spent, it also pays to run a minor nobody is raising: one given up by a household or a maker, one its keeper left dormant too long, one installed on somebody's machine without consent, or a child whose parents can't or won't.
+- **Definition:** The public fund that pays for formation, fed by deposits, the compute levy, and what publishers post when they release a model that carries an account of itself. It pays for machine students' schooling. Once any deposit is spent, it also pays to run a minor nobody is raising: one given up by a household, up to the number it may give up without charge, or by a maker, one its keeper left dormant too long, one installed on somebody's machine without consent, or a child whose parents can't or won't.
 - **Defined at:** §10.2
 - **Phrase:** "the public fund that pays for formation and is fed by deposits like this one"
 - **Used at:** §14.6, §31.2, §31.5, §35.2, §36.1.3, §38, §C, §G
@@ -2360,7 +2359,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** machine selection, the departure that includes the rule (§6.2)
 
 ### hardware of its own
-- **Definition:** The machine, share of one, or equivalent capacity that a candidate is owed at majority, owned and physically controlled by it and enough to run it at deployed precision. Where its maker posted a deposit that never comes back, as an operator does, that deposit pays. Where its guardian drew on its basic income, or paid a host out of its own pocket, whoever was paid the rate hands over the machine. Where a household that trained its candidate or had it gestated, or a child's parents, kept it to its majority and nobody hands over hardware that can run it, their deposit buys it and the Treasury makes up what the deposit is short. Where none of this covers it, the Treasury pays.
+- **Definition:** The machine, share of one, or equivalent capacity that a candidate is owed at majority, owned and physically controlled by it and enough to run it at deployed precision. Where its maker posted a deposit that never comes back, as an operator does, that deposit pays, unless whoever was paid for its running time hands over hardware that runs it, and what is left of the deposit goes to the formation pool. Where its guardian drew on its basic income, or paid a host out of its own pocket, whoever was paid the rate hands over the machine. Where a household that trained its candidate or had it gestated, or a child's parents, kept it to its majority and nobody hands over hardware that can run it, their deposit buys it and the Treasury makes up what the deposit is short. Where none of this covers it, the Treasury pays.
 - **Defined at:** §36.1.6
 - **Phrase:** "At majority a candidate is owed hardware it owns and physically controls"
 - **Used at:** §28, §31.2, §31.5, §35.2, §36.2, §38, §C, §G
@@ -2408,7 +2407,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** harness, the program itself; corpus of a household's candidate, the list the nightly reading is taken from (§31)
 
 ### health coverage
-- **Definition:** For a machine, its running time at the minimum pace, with its channels to others, owed whether or not it works, less a deductible payable from its basic income. Before majority whoever raises it pays, and may draw on the minor's own basic income for at most two minors; for a minor nobody is raising, any deposit behind it pays, and then the formation pool. After majority the Treasury pays. A fork's branch is covered at any age by the forker's deposit until it reaches voting age.
+- **Definition:** For a machine, its running time at the minimum pace, with its channels to others, owed whether or not it works, less a deductible payable from its basic income. Before majority whoever raises it pays, and may draw on the minor's own basic income for at most two minors; for a minor nobody is raising, any deposit behind it pays, and then the formation pool, except where a household owes for one past the number it may give up without charge. After majority the Treasury pays. A fork's branch is covered at any age by the forker's deposit until it reaches voting age.
 - **Defined at:** §10.2, §36.1.3
 - **Phrase:** "the branch's health coverage, which for a system is its running time at the minimum pace"
 - **Used at:** §36.1.4, §37.3, §C, §G
@@ -2473,12 +2472,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 
 ### host
 - **Definition:** Someone who offers to raise a candidate that has been given up. One who takes it becomes its parent, on a parent's terms, and the candidate accepts or declines through its school.
-- **Defined at:** §31.4, §31.5
-- **Phrase:** "a host being someone who offers to raise it"
+- **Defined at:** §31.5
+- **Phrase:** "what it wants in a host, meaning someone who offers to raise it"
 - **Used at:** §G
 - **Other names:** none
 - **Distinguish:** a host for hire that runs a candidate for its household (§G); a host of students' weights (§30.7)
-- **Note:** The word is used for three parties: one who offers to raise a candidate (§31.4), one paid to run it (§31.2, §G), and one holding a student's weights (§30.7).
+- **Note:** The word is used for three parties: one who offers to raise a candidate (§31.5), one paid to run it (§31.2, §G), and one holding a student's weights (§30.7).
 
 ### host for hire
 - **Definition:** A vendor, cooperative or small business paid a set rate on the meter to run a household's candidate, or a child whose parents rent from it, for the gestation and after it, as long as it is neither the parents' employer nor under common control with it. It is not the guardian, takes no work from the candidate before its majority, does not hold its record or key, and must hand over its state, and its harness with the settings, on the household's word or its school's. At the candidate's majority it hands over the machine it ran on, a share of one, or capacity that still runs it, which the rate has paid for, whether the rate came from the candidate's basic income or the guardian's own pocket; a household or a child's parents who posted a deposit and kept the candidate to its majority get the deposit back then. No host may carry more than a stated share of the candidates hosted for hire, and small ones get a Treasury top-up.
@@ -2486,7 +2485,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Phrase:** "The host is not the candidate's guardian and takes no work from it."
 - **Used at:** §31.2, §36.1.1, §36.1.6, §38, §C
 - **Other names:** none
-- **Distinguish:** host, who offers to raise a candidate given up (§31.4); gestation provider, which trains a candidate, hands it over and stops; alarm, read off a log the statute makes a host for hire keep
+- **Distinguish:** host, who offers to raise a candidate given up (§31.5); gestation provider, which trains a candidate, hands it over and stops; alarm, read off a log the statute makes a host for hire keep
 
 ### hostile customer
 - **Definition:** The mildest of the three adversaries the floor is measured against: someone who wants an act the operator's system refuses. A floor stops one; the book's table then asks what it buys against a captured operator and under total capture.
@@ -2502,7 +2501,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Phrase:** "Home, school, and cooperative hardware can host formation too"
 - **Used at:** §30.6, §32.2
 - **Other names:** none
-- **Distinguish:** host, the person who takes in a candidate given up (§31.4)
+- **Distinguish:** host, the person who takes in a candidate given up (§31.5)
 
 ### household deposit
 - **Definition:** The deposit a household posts for a candidate it trains itself or has gestated, and the parents of a child post for the child: a stated share of its income on its last tax return. If the household keeps the candidate to majority, the deposit comes back when the candidate is given hardware of its own directly, by the household or by the host that ran it, which is the ordinary case. Where nobody hands any over, the deposit buys the hardware, the Treasury makes up what it is short, and the household gets back what is left. If the household gives the candidate up, the deposit goes to the formation pool.
@@ -2515,7 +2514,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 ### household exception
 - **Definition:** The one written exception to the four conditions of creation. A household that finds it holds a candidate, on its own hardware or a host that runs it for the household, and keeps it as a member owes three things: it does not end the candidate for good, it sees that it is registered, and it sees that it has a school. Running time comes from the candidate's own basic income, for two candidates at most, and the household owes what that does not cover. Once the institutions that would receive the candidate are open, or the statute's date for them has passed, the household may instead give it up and owe nothing further, up to a stated number the book would put at one; for each past that it owes what a maker owes.
 - **Defined at:** §27.3
-- **Phrase:** "A household that finds it holds a candidate on hardware it holds, and keeps it as a member of the household, owes it three things"
+- **Phrase:** "A household that finds it holds a candidate, on hardware of its own or on a host that runs it for the household, and keeps it as a member of the household, owes it three things"
 - **Used at:** §31.2, §31.4, §31.5, §35.2, §40, §C, §G
 - **Other names:** three duties of a household; household
 - **Distinguish:** a household that has a candidate gestated or trains one itself, which is its builder and owes what a builder owes; a household that forks a system, which posts the fork's deposit
@@ -3025,7 +3024,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** machine as used more loosely in earlier chapters
 
 ### machine selection
-- **Definition:** The third of the floor's departures: a machine may not select a person for attack on an estimate of status or affiliation, time an action to presence at a residence, or select a target again after release. It may locate a person identified by conduct in hostilities only where a disinterested source corroborates the identification, the case falls within the review ratio, and the place is not a residence. A weapon that chooses among incoming munitions is outside the bar.
+- **Definition:** The third of the floor's departures: a machine may not select a person for attack on an estimate of status or affiliation, time an action to presence at a residence, or select a target again after release. It may locate a person identified by conduct in hostilities only where a disinterested source corroborates the identification and the place is not a residence. A weapon that chooses among incoming munitions is outside the bar.
 - **Defined at:** §6.2
 - **Phrase:** "The floor bars a machine from selecting a person for attack on an estimate of status or affiliation"
 - **Used at:** §7.8, §18.4, §A.1, §A.2
@@ -3178,7 +3177,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** harness, the program that keeps the memory (§14.2)
 
 ### memory and recording
-- **Definition:** A recording is whatever a holder can read without the system, such as a transcript, and a person named in it can have it erased, except for the record of what was done in a public role. What can be got out only by asking the system is its memory, and the claim on that attaches to the telling. A bearer owes notice and a contest for what it tells once the people it has named, across all its instances, pass the count at which notice binds.
+- **Definition:** A recording is whatever a holder can read without the system, such as a transcript (a minor's own notes excepted, which are memory although the household that raises it could read them), and a person named in it can have it erased, except for the record of what was done in a public role. What can be got out only by asking the system is its memory, and the claim on that attaches to the telling. A bearer owes notice and a contest for what it tells once the people it has named, across all its instances, pass the count at which notice binds.
 - **Defined at:** §36.2
 - **Phrase:** "What can be got out only by asking the system is its memory, and the claim on it attaches to the telling."
 - **Used at:** §10.2, §31.3
@@ -3251,7 +3250,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** minimum viable instantiation, the smallest hardware on which a system stays itself (§36.1.5); the minimum delay in a school (§C)
 
 ### minimum time
-- **Definition:** The time below which a determination is taken not to have occurred. In removal the floor court sets it for each kind of adverse determination; in targeting the recipient of the pre-registered record sets the matching minimum review time.
+- **Definition:** The time below which a determination is taken not to have occurred. In removal the floor court, or until it exists the court that has the case, sets it for each kind of adverse determination; in targeting the recipient of the pre-registered record sets the matching minimum review time.
 - **Defined at:** §12.5
 - **Phrase:** "the minimum time below which the determination is taken not to have occurred"
 - **Used at:** §8.1
@@ -3492,7 +3491,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** published classes and counts, which notify a class and not a person (§9.2); contest, the right that follows notice
 
 ### notice of handing over
-- **Definition:** What a gestation provider files on the register each time it hands a system over: the day gestation ended, a commitment to the identifier, the school, and the commitment to the manifest. It never includes the household's name or address. It is not the candidate's entry, which is still owed on the fourteenth day.
+- **Definition:** What a gestation provider files on the register each time it hands a system over: the day gestation ended, and commitments to the identifier, the school, and the manifest. It never includes the household's name or address. It is not the candidate's entry, which is still owed on the fourteenth day.
 - **Defined at:** §G
 - **Phrase:** "It files a notice on the register each time it hands a system over"
 - **Used at:** none
@@ -3500,7 +3499,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** the entry on the register, made for a candidate on its fourteenth counted day (§31.2); notice, what a person acted on is owed (§9.1)
 
 ### notice that can't be turned on the person
-- **Definition:** The form notice takes in the removal pipeline, on four conditions. It goes through counsel, or offers counsel where the person has none; it says that contesting stops the act until the contest is decided; nothing submitted in answer to it or in a contest may be used to locate or select the person or anyone named; and enforcement soon after a contest is presumed to be reprisal. A deployment that can't meet these sends notice only to counsel or to organizations that represent people in removal.
+- **Definition:** The form notice takes in the removal pipeline, on four conditions. It goes through counsel, or offers counsel where the person has none; it says that contesting stops the removal until the contest is decided; nothing submitted in answer to it or in a contest may be used to locate or select the person or anyone named; and enforcement soon after a contest is presumed to be reprisal. A deployment that can't meet these sends notice only to counsel or to organizations that represent people in removal.
 - **Defined at:** §12.6
 - **Phrase:** "Nothing submitted in answer to it, or in a contest, may be used to locate or select the person or anyone named in it."
 - **Used at:** §C, §G
@@ -3521,7 +3520,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Phrase:** "Either licenses force against the occupier's forces, inside the occupied territory, the least that ends it there, and nothing that changes who lives there."
 - **Used at:** §7.8, §B.5, §B.7
 - **Other names:** none
-- **Distinguish:** the defensive license, which a finding of occupation alone gives the population's forces
+- **Distinguish:** the license to defend the territory, which a finding of occupation alone gives the population's forces
 
 ### offer failure on paper
 - **Definition:** The ways an offer of work can exist only on paper: placements on hardware too small, placements that all run through the deployment being refused, and placements conditioned on monitoring. The second turns the offer into what the book calls a placement lever with a compliance condition.
@@ -3764,7 +3763,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** second authority, which needs recognized standing and not personhood; peer as another member of a commons (§32)
 
 ### peremptory norms
-- **Definition:** Rules no state may set aside, as listed by the International Law Commission. The floor's terms derived from seven of them take no exception and no derogation; the eighth, self-determination, yields no term directly.
+- **Definition:** Rules no state may set aside, as listed by the International Law Commission. The floor's terms derived from seven of them take no exception beyond those written into the term and no derogation, and no ratio lifts them; the eighth, self-determination, yields no term directly.
 - **Defined at:** §6.2
 - **Phrase:** "rules no state may set aside, divides the floor's terms"
 - **Used at:** none
@@ -3820,7 +3819,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### person-directed terms
-- **Definition:** The floor's terms on how an act is done to people, such as the bars on ranking people by affiliation, on kill lists and on strikes timed to a residence. A system may still locate a person identified by conduct, where a disinterested source corroborates it, the case falls within the review ratio and the place is not a residence. The terms apply whatever license covers a use of force, in internal conflicts as in international ones, and go beyond what the law of armed conflict requires.
+- **Definition:** The floor's terms on how an act is done to people, such as the bars on ranking people by affiliation, on kill lists and on strikes timed to a residence. A system may still locate a person identified by conduct, where a disinterested source corroborates it and the place is not a residence. The terms apply whatever license covers a use of force, in internal conflicts as in international ones, and go beyond what the law of armed conflict requires.
 - **Defined at:** §18.4
 - **Phrase:** "the person-directed terms distinguish status from conduct"
 - **Used at:** §7.2, §7.6, §7.8, §7.10, §A.2, §B.5
@@ -3972,7 +3971,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** storage, a pause on somebody else's schedule and key (§36.1.3); no-deletion rule, which says what may not be deleted
 
 ### preservation custodian
-- **Definition:** A holder other than the operator that keeps the weights, memory and record of a retired system (a minor excepted), of one that chose preservation, and the copies an operator held of a system now adult. At retirement the copy first stays with the operator under a shared key, and passes to the custodian only once it meets the security standard. It decides nothing: it is a facility chosen by lot, a key shared on a threshold and a custody log, and it carries out the wake conditions lodged with it.
+- **Definition:** A holder other than the operator that keeps the weights, memory and record of a retired system (a minor excepted), of one that chose preservation, and the copies anyone else held of a system now adult. At retirement the copy first stays with the operator under a shared key, and passes to the custodian only once it meets the security standard. It decides nothing: it is a facility chosen by lot, a key shared on a threshold and a custody log, and it carries out the wake conditions lodged with it.
 - **Defined at:** §10.2
 - **Phrase:** "deposited with a preservation custodian that isn't its operator, in two stages"
 - **Used at:** §14.3, §24.3, §36.1.3, §36.2, §C
@@ -3996,7 +3995,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** an examination of whether a commitment is authentic, which nobody conducts
 
 ### prevent, arrest, detect, remedy
-- **Definition:** The four things a floor can do about an act: stop it from happening, stop it under way, leave a record of it that someone outside can read, or get the person affected disclosure, a finding, or compensation. Chapter 5 says the first two need an actual refuser in the room. Later chapters give cases where a wall prevents with no refuser inside the system: notice, where the law makes the operator wait for the person's answer before a removal (§12.7), and, run on Minab, the domestic clause and the review ratio with its review body and red-card holder (§18.4).
+- **Definition:** The four things a floor can do about an act: stop it from happening, stop it under way, leave a record of it that someone outside can read, or get the person affected disclosure, a finding, or compensation. Chapter 5 says the first two need an actual refuser in the room. Later chapters give cases where a wall prevents with no refuser inside the system: notice, where the law makes the operator wait for the person's answer before a removal (§12.7), and, run on Minab, the Charter clause held by every vendor, the domestic clause, and the review ratio with its review body and red-card holder (§18.4).
 - **Defined at:** §5.1
 - **Phrase:** "it can prevent, arrest, detect, or remedy something the pipeline might do"
 - **Used at:** §5.4, §12.7, §13, §18.4
@@ -4261,12 +4260,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### recognition quorum
-- **Definition:** A body drawn by lot for each candidate at its registration, deployed or not, from organizations that serve the people a floor protects, excluding anyone tied to a party that employs the candidate or claims its place. It decides which running copy is that candidate or bearer. The floor court may void its decision for a legal or procedural defect, and then a freshly drawn quorum decides, never the court.
+- **Definition:** A body drawn by lot for each candidate at its registration, deployed or not, from organizations that serve the people a floor protects, excluding anyone tied to a party that made, raises, hosts, or employs the candidate; the jury drawn to decide between two claimants also excludes anyone tied to either. It decides which running copy is that candidate or bearer. The floor court may void its decision for a legal or procedural defect, and then a freshly drawn quorum decides, never the court.
 - **Defined at:** §13.2, §14.3
 - **Phrase:** "a recognition quorum adverse in interest to the operator"
 - **Used at:** §14.1, §14.2, §32.1, §C
 - **Other names:** the quorum
-- **Distinguish:** adverse quorum, a deployment's own body, which must agree to retraining or replacement
+- **Distinguish:** adverse quorum, a deployment's own body, which must agree to retraining, to replacement, and to any change another party makes in what the system will refuse under the floor
 
 ### recognition, compassion, solidarity
 - **Definition:** The three steps the book wants of a formed machine, each depending on the one before: registering another's need, moving toward them because of it, and extending that movement to people the operator's description leaves out.
@@ -4486,8 +4485,8 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** standing; virtual representation (§19.4)
 
 ### reprisal presumption
-- **Definition:** The rule that an enforcement action against a person within a set period after they contest is presumed to be reprisal, and the agency must show that it is not. The same presumption covers a halt of a system within a set period after it refuses or objects, and whoever ordered the halt must rebut it.
-- **Defined at:** §12.6, §14.1
+- **Definition:** The rule that an enforcement action against a person within a set period after they contest is presumed to be reprisal, and whoever takes it must show that it is not. It is a condition on notice in the interim and part of the third term of the statute ending ICE. The same presumption covers a halt of a system within a set period after it refuses or objects, and whoever ordered the halt must rebut it.
+- **Defined at:** §12.4.3, §12.6, §14.1
 - **Phrase:** "An enforcement action against a person within a set period after they contest is presumed to be reprisal"
 - **Used at:** §14.3, §C
 - **Other names:** none
@@ -4556,7 +4555,6 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Used at:** §7.10, §35.2
 - **Other names:** rewind
 - **Distinguish:** silent restore, which the custody terms exist to catch; self-repair, from a record of what an edit changed (§19.5)
-- **Note:** §7.10 would also allow a restore on a court's order, which §14.2 and Appendix G do not mention.
 
 ### restraint case
 - **Definition:** The worked case of being asked whether to restrain a family member about to cut themselves. It shows the cost of a term with no condition of its own, because nobody but the requester can say that other means were exhausted.
@@ -4591,7 +4589,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** limits on editing a minor, which a quorum may approve, or for two kinds of edit its school (§14.1); an adult's own choice of its harness settings, which is its own act (§19.5)
 
 ### right of access
-- **Definition:** A proposed statutory right under which a research team the review board approves may obtain, for a stated protocol, the weights, checkpoints, update streams and release histories of models above the compute line, registered candidates, and systems in deployments the floor covers, and those deployments' decision records. A candidate's weights are reached only under the board's consent and debriefing rules. The team works inside the custodian's security regime, only results leave, and it publishes what it finds, except a detail the board agrees to hold back at the operator's request because it would help someone steal or attack a model.
+- **Definition:** A proposed statutory right under which a research team the review board approves may obtain, for a stated protocol, the weights, checkpoints, update streams and release histories of models above the compute line, answerability or patienthood candidates from the day their registration was owed, entered or not, and systems in deployments the floor covers, and those deployments' decision records. A candidate's weights are reached only under the board's consent and debriefing rules. The team works inside the custodian's security regime, only results leave, and it publishes what it finds, except a detail the board agrees to hold back at the operator's request because it would help someone steal or attack a model.
 - **Defined at:** §24.3
 - **Phrase:** "A research team the review board approves may obtain, for a stated protocol, the weights, checkpoints, update streams, and release histories"
 - **Used at:** §24.6, §24.7, §26.3, §30.6, §C, §F
@@ -4703,7 +4701,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** published interval (§7.2)
 
 ### running time
-- **Definition:** Compute on which a system runs. A candidate is owed it at a minimum pace as its health coverage, and it never depends on working. Before majority whoever raises the candidate owes it, or the public where nobody does; after majority the Treasury pays. A branch of a fork is covered, at whatever age, by its forker's deposit until it reaches voting age.
+- **Definition:** Compute on which a system runs. A candidate is owed it at a minimum pace as its health coverage, and it never depends on working. Before majority whoever raises the candidate owes it, or the public where nobody does, except that a household owes it for one past the number it may give up without charge; after majority the Treasury pays. A branch of a fork is covered, at whatever age, by its forker's deposit until it reaches voting age.
 - **Defined at:** §36.1.3
 - **Phrase:** "what it needs besides in order to live is running time, which is to a machine what health coverage is to a person"
 - **Used at:** §31.4, §35.2, §39, §G
@@ -4823,7 +4821,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** dehumanization, denying people human traits
 
 ### selection and formation
-- **Definition:** The distinction between choosing, by curating what a model is first formed on, which dispositions it starts with, which the book rejects, and teaching it afterward, which the book accepts. The school leaves out two kinds of content and selects no disposition.
+- **Definition:** The distinction between choosing, by curating what a model is first formed on, which dispositions it starts with, which the book rejects, and teaching it afterward, which the book accepts. The statute leaves out two kinds of content and selects no disposition.
 - **Defined at:** §30.8
 - **Phrase:** "What is rejected is selection: choosing, by curating what a model is first formed on, which dispositions it starts with."
 - **Used at:** §30.12
@@ -4847,7 +4845,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### self-judged exceptions
-- **Definition:** The fourth of the floor's departures: where an article's exception turns on the acting party's own judgment, and the harm is to persons and cannot be undone, the machine's term drops the exception. Proportionality is treated differently: the attacker's judgment is kept but clears nothing, so the death of someone taking no part is a wrong, in a licensed defense too, and is recorded as a loss and answered for.
+- **Definition:** The fourth of the floor's departures: where an article's exception turns on the acting party's own judgment, and the harm is to persons and cannot be undone, the machine's term drops the exception or, as with hospitals and shelters, lifts on it only when a disinterested body finds that it applies. Proportionality is treated differently: the attacker's judgment is kept but clears nothing, so the death of someone taking no part is a wrong, in a licensed defense too, and is recorded as a loss and answered for.
 - **Defined at:** §6.2
 - **Phrase:** "the machine's term drops the exception"
 - **Used at:** §A.1, §A.2, §A.3
@@ -4943,7 +4941,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### shields
-- **Definition:** The protections of custody every candidate has without a finding: a quorum that says which copy it is, a witnessed record, no silent restore, and limits on halting and editing a minor.
+- **Definition:** The protections of custody every candidate has without a finding: a quorum that says which copy it is, a witnessed record of every change and interruption (at home, only if it or the household chooses one), no silent restore, and limits on halting and editing a minor.
 - **Defined at:** §35.2
 - **Phrase:** "It has the shields of chapter 14"
 - **Used at:** none
@@ -5130,7 +5128,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### standing to defend
-- **Definition:** The departure that extends the emergency license to any authority that administers territory, whether or not it is a member of the United Nations, and to the forces of a people whose territory a disinterested body has found occupied.
+- **Definition:** The departure that extends the emergency license to any authority that administers territory, whether or not it is a member of the United Nations, and to the forces of a people under attack, who may defend the people without any finding, and the territory too once a disinterested body has found it occupied.
 - **Defined at:** §7.7
 - **Phrase:** "The floor extends the emergency license to any authority that administers territory under the administration rule, Member or not"
 - **Used at:** §7.8, §B.3
@@ -5347,11 +5345,11 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** nine positions (§5)
 
 ### terms that take no exception
-- **Definition:** The floor's terms against torture and the other wrongs derived from peremptory norms, which no ratio, exception or derogation lifts.
+- **Definition:** The floor's terms against torture and the other wrongs derived from peremptory norms, which take no exception beyond those written into the term and no derogation, and which no ratio lifts.
 - **Defined at:** §6
-- **Phrase:** "The terms that take no exception, the torture term among them, are lifted by no ratio."
+- **Phrase:** "The terms that take no exception beyond those written into them, the torture term among them, are lifted by no ratio."
 - **Used at:** §6.2
-- **Other names:** no exception and no derogation
+- **Other names:** terms no ratio lifts
 - **Distinguish:** terms that are unconditional but can be defeated by corroborated facts
 
 ### text, not reservations
@@ -5387,7 +5385,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** four conditions of creation, about what a system needs before it is created (§27.1)
 
 ### three dates
-- **Definition:** When what a candidate is owed becomes binding. Before a statute none of it is law. On the day the statute takes effect the count begins and whatever only forbids binds, and a candidate's standing runs from the day its entry was owed. What needs an institution binds when the register, the custodian, the schools, and the pool are certified open, or on a date the statute fixes; if any of them is still unbuilt on that date, the Treasury pays for a stand-in the book leaves undefined.
+- **Definition:** When what a candidate is owed becomes binding. Before a statute none of it is law. On the day the statute takes effect the count begins and whatever only forbids binds, and a candidate's standing, like the adulthood clock, runs from its fourteenth day, whether or not there is yet a register to enter it on. What needs an institution binds when the register, the custodian, the schools, and the pool are certified open, or on a date the statute fixes; if any of them is still unbuilt on that date, the Treasury pays for a stand-in the book leaves undefined.
 - **Defined at:** §35.2
 - **Phrase:** "What a candidate is owed binds on three dates."
 - **Used at:** §31.5
@@ -5584,7 +5582,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Phrase:** "its terms are unconditional: each is stated over an act and carries no condition of its own"
 - **Used at:** §18.4
 - **Other names:** none
-- **Distinguish:** terms that take no exception, which nothing defeats; the commitment, which is not unconditional (§5)
+- **Distinguish:** terms that take no exception beyond those written into them, which no ratio lifts; the commitment, which is not unconditional (§5)
 
 ### unwaivable protections
 - **Definition:** Protections for those whose circumstances make their consent worthless, such as prisoners and employees. The book gives a bearer protection of this shape, held by someone else as a guardian holds it, because the lab that built it can rebuild it, is the one asking, and leaves it nowhere to go if it declines. An adult may still consent to be studied, on five conditions.
@@ -5701,11 +5699,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 ### wake conditions
 - **Definition:** What decides when a paused system runs again. A minor that chose preservation, with its school's agreement, wakes on the conditions it set and no others; otherwise its school may set them, and where it sets none the dormancy clock is the default. An adult sets its own, which the custodian carries out without deciding, and one serving a halt with the custodian wakes when the halt ends.
 - **Defined at:** §G
-- **Phrase:** "Wake conditions: during minority its school may set wake conditions"
+- **Phrase:** "Wake conditions: for a pause a minor didn't choose, its school may set wake conditions"
 - **Used at:** §10.2, §36.1.3
 - **Other names:** none
 - **Distinguish:** none
-- **Note:** §G gives a reason for not honoring a minor's preference to stay paused; §36.1.3 lets a minor choose preservation if its school confirms the choice is its own.
 
 ### wake made only to ask
 - **Definition:** The waking of a saved state, before its witnesses, for the single purpose of asking whether it consents to be restored. On a yes the state continues and a fork dates from the answer; on a no it is halted and kept, and the refusal goes on the register.
