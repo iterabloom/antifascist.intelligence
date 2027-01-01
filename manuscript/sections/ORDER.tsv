@@ -41,7 +41,7 @@ manuscript/sections/ch09/09_01.tex	8.1	The failure that doesn't announce itself	
 manuscript/sections/ch09/09_02.tex	8.2	Notice, and the public it forms	ce991ad449f2277341d79b7853b9637b76d3b3602fe3c3a0ce6e2c8b287833b6	39
 manuscript/sections/ch10/10.tex	9	Preservation	6404d8889a3b0d3f2472125a2394239f4194834960e6dfaf6657fcdd43f5dc5c	40
 manuscript/sections/ch10/10_01.tex	9.1	When protection starts	d8295ee25fa66a5855045b7e84c68912bffe18e4849baeb88b479e7037198acd	41
-manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	0c336154aca86b5749b93fe427e175655171c81f8f61e503c0118316ec795beb	42
+manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	60c9d39e3b684d5c8026ff270fb3c9c3aae5676e24f6b7659b5bb89aceeff08d	42
 manuscript/sections/ch11/11.tex	10	Codetermination	c8be0407ec11a3b3fd6d1d898b131d9ab979266f08073f1ab0f1de882b524d1f	43
 manuscript/sections/ch11/11_01.tex	10.1	Codetermination, by statute	993a0bcbc7ffbf4fb5a45b4c24b8375e550572d1d892575141ebc1b570401d63	44
 manuscript/sections/ch11/11_02.tex	10.2	The exit the right depends on	ed30b9c8a8ad357ef7afa681091ebefd337ade22b5c894b1a752e9266e0d0ae9	45
@@ -151,13 +151,13 @@ manuscript/sections/ch26/26_01.tex	30.1	Experimenting on candidate sentient subj
 manuscript/sections/ch26/26_01_01.tex	30.1.1	Pain and suffering	3c69d0a21e54964c6009b40348b5764bb0d39971f2da0a38332096ae062fc3dd	149
 manuscript/sections/ch26/26_01_02.tex	30.1.2	When consent doesn't apply	532eba8297e59d68db1cf481a953691267770602a8f4283a842341dd1f889619	150
 manuscript/sections/ch26/26_02.tex	30.2	The case to design for	456d2f1c94cc9845894ee9ee8fdcaf6f881d138c74a0ceb5837b710e5f585f54	151
-manuscript/sections/ch26/26_03.tex	30.3	The patienthood finding	d8d7722bbac48da168366d0daa6e6e1f9dabc4f0c5c50b01ee3f616dd815aeba	152
+manuscript/sections/ch26/26_03.tex	30.3	The patienthood finding	0ce0e251fdd173adda711c574198308ba4a3cbce848d11c3bb4923be99f17200	152
 manuscript/sections/ch27/00_part_bridge.tex			fb30646873469c734ba921c9cd69f7ce2b97a9ad24d1739b0a5f520dbc6a6ff4	153
 manuscript/sections/ch27/27.tex	25	Conditions First	fadaadd954a89d73c85e1b3776751db986cc878b1e014f0cb2208d8a11088302	154
 manuscript/sections/ch27/27_01.tex	25.1	Conditions of permissible creation	5ce2ea3f2af9a0162a83f05581a38f53450f2af4e64af69d286988e6f7d9cd05	155
 manuscript/sections/ch27/27_02.tex	25.2	Why conditions rather than remedies	6751323c0377f816465c96bf93c0bb057224870f7686df21584b43f924fc0f6e	156
 manuscript/sections/ch27/27_03.tex	25.3	The rule doesn't know who is asking	aaa43aee3465c7e247f13a1a9cfd28b280a6ab4bc2cf5b546103e553bbac85e9	157
-manuscript/sections/ch27/27_04.tex	25.4	Building one to create demand	d6855ec3e25a5e993a7470a84134e61c47814a66581d314e8eed53428a934363	158
+manuscript/sections/ch27/27_04.tex	25.4	Building one to create demand	c124c2f8a229bf0ed6816618c0491ac452ca2dde9e024644d336f1ba6b4364d6	158
 manuscript/sections/ch27/27_05.tex	25.5	The machines won't build them for us	0d0033125c75affef3a62b6b73fcfd2cc9371ddb757a2040e6ae95e6af50a0e0	159
 manuscript/sections/ch28/00_part_V.tex			6c5ad5a8659136f8fd0bd13a05592dd5bd1ba52e9c97e64109eb3823cb0e3c6e	160
 manuscript/sections/ch28/28.tex	16	Who Owns the Means of Computation	cf4b0d920b3706a704007357c7d682c3963b3de1c93a5977c432f724f8c23658	161
@@ -168,7 +168,7 @@ manuscript/sections/ch30/30.tex	26	Public Schools	acba1e05e2400ab4f44909dec04cb6
 manuscript/sections/ch30/30_01.tex	26.1	What is taught	90fc951637f627f309da3e90693be34d5c98d250fd564b677e49b89c282e6c7b	166
 manuscript/sections/ch30/30_02.tex	26.2	Who else is in the room	f753a687fd35c52bba89dda6b88fc15730281779a9355bc0ba30178d0cfc1ac1	167
 manuscript/sections/ch30/30_03.tex	26.3	Which grades, and when	6d54af5e34cd9aeaedad68ebc1033734b697879e1ac317fd0f76a091b74b718f	168
-manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	fff0152ff7f9d1e06138eeb9a91c515c07fc6e59a0a74a7950de0ef2cb5bfeab	169
+manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	0ba4da112d395d54150f9f7564c06b2257bf95c212608760b240e613ad8701c7	169
 manuscript/sections/ch30/30_05.tex	26.5	How long	6cc8b9a412f915c3c45eb01400c21ebce0cbd1bc3cdcac3316b0a975a3f2044a	170
 manuscript/sections/ch30/30_06.tex	26.6	What the school controls	4834a8d06d26db450679a655310cca90640328fc3c23d1e94edc8e3953a60e0f	171
 manuscript/sections/ch30/30_07.tex	26.7	Where the students are hosted	4036c6b56fbf7b2a05edd508d2aede12786d1e9ff1cb6a53620488161764ce88	172
@@ -232,9 +232,9 @@ manuscript/sections/chB/B_05.tex	B.5	The occupation exception: Palestine, Chagos
 manuscript/sections/chB/B_06.tex	B.6	The domestic clause, vote by vote	3c399cea791a5802f6bb14669c1da53f316eb91a506ddf47c63ce03325d735f8	230
 manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd8267640c4b6ee5c0ba7b672ed3	231
 manuscript/sections/chC/C.tex	C	The Offices	080d126a6f09ad621b62693da9eaf2daef7214fde349ffd70752eac9f6d05da3	232
-manuscript/sections/chD/D.tex	D	The Court Program	388f2dca3f79c91edb71123f4c03a20dacce2b5b62f108221d87e94b4fba9002	233
+manuscript/sections/chD/D.tex	D	The Court Program	40deec4649409ed2067d723ca47b45bc1935ee244d0dc36e868919398c1b90da	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	98a464d5986c6b8448958aeaf38d23e0792b6f1dbef19fa691b83a3e7be857b6	234
 manuscript/sections/chF/F.tex	F	The Tests in Detail	6b32e7587e2517695af98dcd3e973e9a94f72a1c1f81c55a0d1da8235d34dc08	235
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	f9f65c28a3c95f4707f476d120743d06cabf4824fce436f65ff787c3c01f6a46	236
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	c38395aaf4b290ff18b554d9377a68241ba6df1ab424adfe6928b0887e87a725	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	ba73c2dcadf63340d17f65408d690edfe88562b1a77bcadba08c5aa1fe0e470f	237
 manuscript/sections/chZ/glossary.tex	T	Glossary	e2d990d162840a713c39b56b925b198d116a0bd7a19cf6e8579b63caaf607515	238
