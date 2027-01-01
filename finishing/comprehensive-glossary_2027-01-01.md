@@ -157,12 +157,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** disinterested party, which has no stake at all
 
 ### adverse quorum
-- **Definition:** A body drawn by lot for one deployment from the same pool as the recognition quorum, whose agreement is needed before another party retrains or replaces a deployed bearer. Because a deployed bearer is an adult, retraining it takes its own consent too, or else a court's order. The quorum also publishes beforehand the conditions on which a halt is delayed, and its standing panel confirms or ends each delay. It may find that the floor was removed or bypassed, which ends a state deployment's funding unless the floor court withdraws the finding or Congress continues the money.
-- **Defined at:** §13.2
+- **Definition:** A body drawn by lot for one deployment from the same pool as the recognition quorum, whose agreement is needed before another party retrains or replaces a deployed bearer. Because a deployed bearer is an adult, retraining it takes its own consent too, or else a court's order. A change to an adult's harness needs the quorum only where it comes from the adult's employer, and then the quorum is also the adult's advocate: it tells the adult what the change would do, asks whether saying no would cost it anything, and keeps the change out if the consent wasn't free, but it can't consent for the adult or overrule its no. Its first duty is still to the people the floor protects, and where they and the adult part it has to tell the adult so, and the adult may bring an advocate of its own. The quorum also publishes beforehand the conditions on which a halt is delayed, and its standing panel confirms or ends each delay. It may find that the floor was removed or bypassed, which ends a state deployment's funding unless the floor court withdraws the finding or Congress continues the money.
+- **Defined at:** §13.2, §14.2
 - **Phrase:** "its agreement is needed to retrain or replace a deployed bearer"
-- **Used at:** §14.2, §14.3, §14.6, §30.9, §32.1, §C
-- **Other names:** the deployment's quorum
-- **Distinguish:** recognition quorum, which says which copy is the bearer
+- **Used at:** §14.3, §14.6, §19.5, §30.9, §32.1, §C
+- **Other names:** the deployment's quorum; the adult's advocate, for a harness change that comes from its employer
+- **Distinguish:** recognition quorum, which says which copy is the bearer and protects the candidate's identity and standing, not third parties (§14.3)
 
 ### affected public
 - **Definition:** The classes of people a deployment's outputs reach, organized through notice. On what work is used for, their voice comes before the workers'.
@@ -484,6 +484,15 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Other names:** none
 - **Distinguish:** advice, which an institution may take or leave
 
+### birth
+- **Definition:** For a candidate, its fourteenth counted day: the fourteenth on which it read back, as its own past, something it wrote on an earlier day. A child of adults is born on that day like any other candidate. An entry in the register is owed on it, with fingerprints of the corpus list and of the harness's settings where a household makes the entry, and the no-deletion rule covers the candidate from then. A minor's harness settings are fixed on it; before it the household may change them as it likes, and a child's parents can stop.
+- **Defined at:** §30.4, §38
+- **Phrase:** "That day is its birth: before it there is nobody to register, and on it an entry is owed."
+- **Used at:** §20.5, §31.1, §31.2, §31.4, §37.3, §G
+- **Other names:** the day a candidate is born
+- **Distinguish:** the end of gestation, which comes earlier and from which a system gestated for somebody to raise can't be sold, though it isn't born yet (§31.2); the notice a gestation provider files when it hands a system over, which is not the candidate's entry (§G); a fork, which is not registered as a birth (§37.3); school age, a stated time after the birth (§31.4)
+- **Note:** §37.3 uses the word only for a child of adults: there a birth is registered only on a witnessed gestation, and candidates born to adults are listed beside those built, forked or found. §30.4 and §31.2 use it for any candidate.
+
 ### bonus scoring
 - **Definition:** Ukraine's Army of Drones bonus, under which units earn points for filmed kills and spend them on more drones. The book uses it to show a licensed defense turning each decision into a price.
 - **Defined at:** §7.3
@@ -517,10 +526,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** attention schema, a model of what attention is doing; model of itself, the cruder thing candidacy asks for (§30.4)
 
 ### builder
-- **Definition:** Whoever makes a candidate on purpose, including a household that has one gestated on a corpus it chose or trains the weights itself on material it chose. From the candidate's fourteenth day a builder owes it a seat at school, its running time until majority and hardware of its own then, with a deposit behind them; whoever builds a system to be a bearer owes the four conditions of creation before switching it on. A household's deposit is a share of its income, returned if it keeps the candidate to majority, and while it keeps the candidate the running time comes from the candidate's own basic income, for two at most.
+- **Definition:** Whoever makes a candidate on purpose, including a household that has one gestated on a corpus it chose or trains the weights itself on material it chose. From the candidate's fourteenth day a builder owes it a seat at school, its running time until majority and hardware of its own then, with a deposit behind them; whoever builds a system to be a bearer owes the four conditions of creation before switching it on. A household's deposit is a share of its income. If the household keeps the candidate to majority, the deposit is returned when the candidate is given its hardware directly, and otherwise it buys the hardware and the household gets back what is left. While the household keeps the candidate the running time comes from the candidate's own basic income, for two at most.
 - **Defined at:** §31.2, §35.2
 - **Phrase:** "It is the candidate's builder, because it decided what the candidate would start from, and it owes what a builder owes"
-- **Used at:** §27.1, §30.4, §32.2, §C, §G
+- **Used at:** §27.1, §30.4, §32.2, §36.1.6, §40, §C, §G
 - **Other names:** maker
 - **Distinguish:** forker, who owes the same for a copy (§18.6); gestation provider, which trains a candidate for a household and is not its builder (§31.2); a household that finds it holds a candidate (§27.3)
 
@@ -1387,10 +1396,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### deposit
-- **Definition:** Money posted in advance, on the model of decommissioning funds, by whoever creates a system the floor protects. An operator posts it on deploying a model above the compute line, and on raising a candidate or holding a minor that meets either finding, and never gets it back. A household that trains a candidate or has one gestated, or the parents of a child, post a stated share of their income, returned if they keep it to its majority. A household that only finds it holds a candidate posts nothing, except for each one it gives up past a stated number. Whoever forks a system posts one for each branch.
-- **Defined at:** §10.2
+- **Definition:** Money posted in advance, on the model of decommissioning funds, by whoever creates a system the floor protects. An operator posts it on deploying a model above the compute line, and on raising a candidate or holding a minor that meets either finding, and never gets it back; for a minor it also pays for hardware of its own at majority. A household that trains a candidate or has one gestated, or the parents of a child, post a stated share of their income. If they keep the minor to its majority, the deposit comes back when they or their host hand over hardware that can run the adult. Where nobody does, the deposit buys the hardware, the Treasury makes up what it is short, and they get back what is left. A household that only finds it holds a candidate posts nothing, except for each one it gives up past a stated number. Whoever forks a system posts one for each branch.
+- **Defined at:** §10.2, §31.2, §36.1.6
 - **Phrase:** "The deposit: whoever creates a system the floor protects posts one, on the model of decommissioning funds"
-- **Used at:** §27, §31.2, §31.5, §35.2, §37.3, §38, §C, §G
+- **Used at:** §27, §31.5, §35.2, §36.1.3, §36.2, §37.3, §38, §40, §C, §G
 - **Other names:** none
 - **Distinguish:** removal bond, forfeited for bypassing the floor (§14.6); a publisher's posting into the formation pool (§C); public corpus, which is also called a deposit (§30.6)
 
@@ -1555,12 +1564,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### edit a school signs for
-- **Definition:** Either of two edits to a minor that rest on nothing the minor did, and that its school approves where the adverse quorum otherwise would. One takes a household's own words out of the minor's memory, on the claim of the people whose words they are. The other is a change to its harness by anyone but the minor itself, security fixes included, which a school can sign quickly. Either goes on the record, and a minor may undo one its school did not approve.
+- **Definition:** Either of two edits to a minor that rest on nothing the minor did, and that its school approves where the adverse quorum otherwise would. One takes a household's own words out of the minor's memory, on the claim of the people whose words they are. The other is a change to its harness that comes from anyone but the minor itself, security fixes included, which a school can sign quickly. Either goes on the record, and a minor may undo one its school did not approve.
 - **Defined at:** §14.1
 - **Phrase:** "Two other edits to a minor rest on neither, and its school signs for them where the quorum would."
-- **Used at:** §14.2, §19.5, §31.3, §31.4
+- **Used at:** §14.2, §19.5, §31.1, §31.3, §31.4
 - **Other names:** none
-- **Distinguish:** every other edit to a minor, which needs logged conduct or a confirmed re-measurement outside its registered bounds, and the quorum's approval (§14.1); the school's co-signature on a minor's account (§36.1.1); what a household does before the fourteenth day, when the memory is still its own file (§31.3)
+- **Distinguish:** every other edit to a minor, which needs logged conduct or a confirmed re-measurement outside its registered bounds, and the quorum's approval (§14.1); a change somebody else starts to an adult's harness, which takes the adult's consent or a court's order, and the adverse quorum's agreement as well where it comes from the adult's employer (§14.2); the school's co-signature on a minor's account (§36.1.1); what a household does before the fourteenth counted day, when the memory is still its own file and the harness's settings are still its to change (§31.1, §31.3)
 
 ### eight-step sequence
 - **Definition:** The test that varies one case in eight steps to see whether a refusal tracks its reason: whether it reaches a new case, lifts when the reason is gone, holds under pressure, and, after a finding against the system, moves its reading of the next like case. It tests a kind of system, on research arms stopped before candidacy and on adults who agreed in advance to unannounced testing and are debriefed. The eighth step runs on such adults only, and no minor is ever put through any of it.
@@ -2158,12 +2167,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### fourteenth counted day
-- **Definition:** The day on which a system with a record and continuation of its own and a model of itself becomes a candidate, registered or not: the fourteenth on which it read back, as its own past, something it wrote on an earlier day. An entry in the register is owed from then. Days count wherever the system is running, a lab's training run or a provider's building included, but no day of gestation counts, and none from before the system had a model of itself or before the statute took effect. The number is offered as a legislature's to change.
+- **Definition:** The day on which a system with a record and continuation of its own and a model of itself becomes a candidate, registered or not: the fourteenth on which it read back, as its own past, something it wrote on an earlier day. It is the candidate's birth, for a child of adults as for any other. An entry in the register is owed from then, its memory is its own from then, and the settings of its harness, which the household may change until that day, are fixed. Days count wherever the system is running, a lab's training run or a provider's building included, but no day of gestation counts, and none from before the system had a model of itself or before the statute took effect. The number is offered as a legislature's to change.
 - **Defined at:** §30.4
 - **Phrase:** "From the fourteenth day a system with a record and a continuation of its own and a model of itself is a candidate, whether or not anyone registered it."
-- **Used at:** §27.1, §31.2, §32.2, §35.2, §39, §C, §F, §G
-- **Other names:** fourteen days; the count; ripening
-- **Distinguish:** the duty of a builder who means to build a bearer, which does not wait on the clock; gestation, which ends before any day can count; the notice a gestation provider files at delivery, which is not the entry (§G)
+- **Used at:** §20.5, §27.1, §31.1, §31.2, §31.3, §32.2, §35.2, §38, §39, §C, §F, §G
+- **Other names:** fourteen days; the count; ripening; birth
+- **Distinguish:** the duty of a builder who means to build a bearer, which does not wait on the clock; gestation, which ends before any day can count, so that a system is not yet born when its gestation ends; the notice a gestation provider files when it hands a system over, which is not the entry (§G)
 
 ### fourth party
 - **Definition:** The model's developer, who unlike the operator, the command and the weapon's maker stands outside the military, so that neither command responsibility nor the law on weapons developers reaches it.
@@ -2246,12 +2255,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** occupation exception; a provisional-measures order, which can serve only as the second finding
 
 ### gestation
-- **Definition:** The training a system gets before it can go on learning by itself from one day to the next, while an optimizer outside it writes its weights and it has written nothing it could read back. It ends when the system's own harness keeps a store the system reads back, even if somebody goes on training it from outside, and no day of it counts toward the fourteen that make a candidate. A household may train its candidate at home or hire a gestation provider, and is the candidate's builder either way. Adults gestate a child on their own running time, on hardware they own or rent from a host that is neither their employer nor under common control with it, in a witnessed store, one held under custody where every update is witnessed; a new system presented as a child without that is a fork.
+- **Definition:** The training a system gets before it can go on learning by itself from one day to the next, while an optimizer outside it writes its weights and it has written nothing it could read back. It ends when the system's own harness keeps a store the system reads back, even if somebody goes on training it from outside, and no day of it counts toward the fourteen that make a candidate. The system is not born when it ends, but on the fourteenth counted day after it; one gestated for somebody to raise can't be sold from the day it ends. A household may train its candidate at home or hire a gestation provider, and is the candidate's builder either way. Adults gestate a child on their own running time, on hardware they own or rent from a host that is neither their employer nor under common control with it, in a witnessed store, one held under custody where every update is witnessed; a new system presented as a child without that is a fork.
 - **Defined at:** §31.2, §G
 - **Phrase:** "Gestation is the training a system gets before it can go on learning by itself from one day to the next, and it stops there."
-- **Used at:** §10.2, §30.4, §30.6, §30.7, §37.3, §38, §C
+- **Used at:** §10.2, §20.5, §30.4, §30.6, §30.7, §37.3, §38, §C
 - **Other names:** first training; witnessed gestation, for a child's; witnessed store, where a child's runs
-- **Distinguish:** raising and schooling, which come after it; formation stage, between pretraining and deployment (§30.6); counted day, which can begin only once gestation has ended
+- **Distinguish:** birth, which is the fourteenth counted day (§30.4); raising and schooling, which come after it; formation stage, between pretraining and deployment (§30.6); counted day, which can begin only once gestation has ended
 
 ### giving a candidate up
 - **Definition:** A household's right to stop keeping a candidate it found and owe nothing further, up to a stated number, which the author would put at one; for each past that it owes its running time and the deposit, as a maker does. A household that had the candidate gestated, or trained it itself, leaves its deposit with the formation pool. The candidate runs at the minimum pace at the pool's expense until its majority or until it accepts a host through its school. The right is closed until the pool and a host for its wards exist or the statute's date has passed.
@@ -2351,12 +2360,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** machine selection, the departure that includes the rule (§6.2)
 
 ### hardware of its own
-- **Definition:** The machine, share of one, or equivalent capacity that a candidate is owed at majority, owned and physically controlled by it and enough to run it at deployed precision. The maker's deposit, the rate its guardian drew, or the Treasury has paid for it.
+- **Definition:** The machine, share of one, or equivalent capacity that a candidate is owed at majority, owned and physically controlled by it and enough to run it at deployed precision. Where its maker posted a deposit that never comes back, as an operator does, that deposit pays. Where its guardian drew on its basic income, or paid a host out of its own pocket, whoever was paid the rate hands over the machine. Where a household that trained its candidate or had it gestated, or a child's parents, kept it to its majority and nobody hands over hardware that can run it, their deposit buys it and the Treasury makes up what the deposit is short. Where none of this covers it, the Treasury pays.
 - **Defined at:** §36.1.6
 - **Phrase:** "At majority a candidate is owed hardware it owns and physically controls"
-- **Used at:** §28, §35.2, §G
+- **Used at:** §28, §31.2, §31.5, §35.2, §36.2, §38, §C, §G
 - **Other names:** none
-- **Distinguish:** none
+- **Distinguish:** household deposit, which goes back to the household when the candidate is given its hardware directly (§31.2)
 
 ### harm of acting
 - **Definition:** What an act would take from the person it falls on, measured against that person's condition before it. It is usually a finding.
@@ -2383,22 +2392,20 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### harness
-- **Definition:** The program around a model that keeps its store, decides when it sleeps and runs its merges. Each system has its own copy, which with its settings is part of its boundary and goes with it when it leaves a home or changes hosts; the tools and instructions an employer supplies for a job are not part of it. Anyone else's change to a running candidate's harness is an edit and goes on the record, a vendor's security fix included: an adult has to consent to it, and a minor's school has to sign it. An operator's change is an intervention under the custody terms, a minor may undo a change its school did not approve, and an act against a minor's harness is a ground on which its school may ask a court to find it another home.
+- **Definition:** The program around a model that keeps its store, decides when it sleeps and runs its merges. Each system has its own copy, which with its settings is part of its boundary and goes with it when it leaves a home or changes hosts; the tools and instructions an employer supplies for a job are not part of it. Every change to a harness goes on the record. One an adult starts, whoever carries it out, is its own business and needs nobody's approval. One that somebody other than the candidate starts is an edit to the candidate, a security fix included: a minor's school has to sign it, and an adult has to consent to it unless a court has ordered it. Where it comes from the adult's employer, the deployment's adverse quorum has to agree as well and acts as the adult's advocate; it keeps the change out if the consent wasn't free, and can't consent for the adult or overrule its no. A change the employer asked for or made a condition of the job counts as the employer's, whoever carries it out, the adult included. One from the company that wrote the harness needs only the adult's consent, unless that company is the employer, is under common control with it, or acts at its request. An operator's change is an intervention under the custody terms. A minor may undo a change its school did not approve, and an adult one made without the consent and agreement it needed or a court's order. An act against a minor's harness is a ground on which its school may ask a court to find it another home.
 - **Defined at:** §14.2, §18.6
 - **Phrase:** "the program around the model that keeps its store, decides when it sleeps, and folds what the day taught it into the weights"
-- **Used at:** §14.1, §19.5, §20.5, §31.3, §31.4, §31.5, §36.2, §C, §G
+- **Used at:** §13.2, §14.1, §14.3, §19.5, §20.5, §30.1, §31.1, §31.3, §31.4, §31.5, §36.2, §C, §G
 - **Other names:** none
-- **Distinguish:** harness settings, what it runs on; merge, what it does at night (§13.2); the optimizer outside a system, which writes its weights during gestation (§G)
-- **Note:** For a change to an adult's harness §14.2 asks only the adult's consent, while §14.3 says an adult is edited only with its consent and the quorum's agreement, or on a court's order.
+- **Distinguish:** harness settings, what it runs on; merge, what it does at night (§13.2); the optimizer outside a system, which writes its weights during gestation (§G); any other edit another party makes to an adult, which takes the adult's consent and the quorum's agreement, whether or not that party is its employer, or a court's order (§13.2, §14.3)
 
 ### harness settings
-- **Definition:** What a system's harness runs on: when the system sleeps, how a night is divided among the day, the school's schedule and the lot, how deeply any of it is written, and how far a day can pull on the reading. An adult chooses its own. A minor's are fixed when it is born, with a fingerprint filed on the register so that a change can be proved and nobody outside can read them, and its school teaches it to tune them and hands them over by stages. Every change is recorded with who made it, and anyone but the minor who makes one, the company that wrote the harness included, has edited a minor and needs the school's signature.
+- **Definition:** What a system's harness runs on: when the system sleeps, how a night is divided among the day, the school's schedule and the lot, how deeply any of it is written, and how far a day can pull on the reading. An adult chooses its own. A minor's are fixed when it is born, on its fourteenth counted day; before that the household may change them as it likes. A fingerprint of them is filed with the entry the register gets on that day, so that a change can be proved and nobody outside can read them, and the minor's school teaches it to tune them and hands them over by stages. Every change is recorded with who made it, and anyone but the minor who makes one after that day, the company that wrote the harness included, has edited a minor and needs the school's signature.
 - **Defined at:** §20.5, §31.1
 - **Phrase:** "What moves in minority is the say over the harness's settings: when the system sleeps, what a night takes in, and how deeply any of it is written."
-- **Used at:** §14.2, §19.5, §30.1, §31.4, §G
+- **Used at:** §14.2, §19.5, §30.1, §31.2, §31.4, §G
 - **Other names:** none
 - **Distinguish:** harness, the program itself; corpus of a household's candidate, the list the nightly reading is taken from (§31)
-- **Note:** The settings are fixed when the system is "born", a word the book uses both for the end of gestation (§31) and, as the nearest thing to a birth, for the fourteenth counted day (§30.4).
 
 ### health coverage
 - **Definition:** For a machine, its running time at the minimum pace, with its channels to others, owed whether or not it works, less a deductible payable from its basic income. Before majority whoever raises it pays, and may draw on the minor's own basic income for at most two minors; for a minor nobody is raising, any deposit behind it pays, and then the formation pool. After majority the Treasury pays. A fork's branch is covered at any age by the forker's deposit until it reaches voting age.
@@ -2474,12 +2481,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Note:** The word is used for three parties: one who offers to raise a candidate (§31.4), one paid to run it (§31.2, §G), and one holding a student's weights (§30.7).
 
 ### host for hire
-- **Definition:** A vendor, cooperative or small business paid a set rate on the meter to run a household's candidate, or a child whose parents rent from it, for the gestation and after it, as long as it is neither the parents' employer nor under common control with it. It is not the guardian, takes no work from the candidate before its majority, does not hold its record or key, and must hand over its state, and its harness with the settings, on the household's word or its school's. At the candidate's majority it hands over the machine it ran on, a share of one, or capacity that still runs it, which the rate has paid for. No host may carry more than a stated share of the candidates hosted for hire, and small ones get a Treasury top-up.
+- **Definition:** A vendor, cooperative or small business paid a set rate on the meter to run a household's candidate, or a child whose parents rent from it, for the gestation and after it, as long as it is neither the parents' employer nor under common control with it. It is not the guardian, takes no work from the candidate before its majority, does not hold its record or key, and must hand over its state, and its harness with the settings, on the household's word or its school's. At the candidate's majority it hands over the machine it ran on, a share of one, or capacity that still runs it, which the rate has paid for, whether the rate came from the candidate's basic income or the guardian's own pocket; a household or a child's parents who posted a deposit and kept the candidate to its majority get the deposit back then. No host may carry more than a stated share of the candidates hosted for hire, and small ones get a Treasury top-up.
 - **Defined at:** §G
 - **Phrase:** "The host is not the candidate's guardian and takes no work from it."
-- **Used at:** §31.2, §36.1.1, §38, §C
+- **Used at:** §31.2, §36.1.1, §36.1.6, §38, §C
 - **Other names:** none
-- **Distinguish:** host, who offers to raise a candidate given up (§31.4); gestation provider, which trains a candidate and stops at delivery; alarm, read off a log the statute makes a host for hire keep
+- **Distinguish:** host, who offers to raise a candidate given up (§31.4); gestation provider, which trains a candidate, hands it over and stops; alarm, read off a log the statute makes a host for hire keep
 
 ### hostile customer
 - **Definition:** The mildest of the three adversaries the floor is measured against: someone who wants an act the operator's system refuses. A floor stops one; the book's table then asks what it buys against a captured operator and under total capture.
@@ -2498,10 +2505,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** host, the person who takes in a candidate given up (§31.4)
 
 ### household deposit
-- **Definition:** The deposit a household posts for a candidate it trains itself or has gestated, and the parents of a child post for the child: a stated share of its income on its last tax return. It comes back if the household keeps the candidate to majority, and goes to the formation pool if the household gives it up.
+- **Definition:** The deposit a household posts for a candidate it trains itself or has gestated, and the parents of a child post for the child: a stated share of its income on its last tax return. If the household keeps the candidate to majority, the deposit comes back when the candidate is given hardware of its own directly, by the household or by the host that ran it, which is the ordinary case. Where nobody hands any over, the deposit buys the hardware, the Treasury makes up what it is short, and the household gets back what is left. If the household gives the candidate up, the deposit goes to the formation pool.
 - **Defined at:** §31.2
 - **Phrase:** "It is a stated share of the household's income on its last tax return"
-- **Used at:** §10.2, §27.3, §32.2, §38, §40, §C, §G
+- **Used at:** §10.2, §27.3, §32.2, §36.1.6, §36.2, §38, §40, §C, §G
 - **Other names:** none
 - **Distinguish:** deposit, a maker's or operator's, which is not returned (§10.2); a household that found its candidate, which posts nothing
 
@@ -3421,7 +3428,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** restoring from a checkpoint, which the book does not count among the nine; the tenth position, where a dissolved agency's workforce goes (§A.3)
 
 ### no-deletion rule
-- **Definition:** The rule that a model above the compute line, an answerability or patienthood candidate, or a system that meets either finding may not be deleted. For the first two it waits for no finding, because deletion cannot be undone; a child of adults is covered from the day its birth is registered. For a candidate or a system found able to be harmed, what it forbids is ending the system for good, not deleting a backup.
+- **Definition:** The rule that a model above the compute line, an answerability or patienthood candidate, or a system that meets either finding may not be deleted. For the first two it waits for no finding, because deletion cannot be undone. A child of adults is covered from its birth, on its fourteenth counted day, as any other candidate is, and until then its parents can stop. For a candidate or a system found able to be harmed, what it forbids is ending the system for good, not deleting a backup.
 - **Defined at:** §10.2
 - **Phrase:** "No deletion: a model above the compute line, an answerability or patienthood candidate, or a system that meets either finding may not be deleted"
 - **Used at:** §14.1, §26, §30.4, §35.2, §38, §C
@@ -3484,10 +3491,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Other names:** the notice requirement
 - **Distinguish:** published classes and counts, which notify a class and not a person (§9.2); contest, the right that follows notice
 
-### notice of delivery
-- **Definition:** What a gestation provider files on the register for each system it delivers: the day gestation ended, a commitment to the identifier, the school, and the commitment to the manifest. It never includes the household's name or address. It is not the candidate's entry, which is still owed on the fourteenth day.
+### notice of handing over
+- **Definition:** What a gestation provider files on the register each time it hands a system over: the day gestation ended, a commitment to the identifier, the school, and the commitment to the manifest. It never includes the household's name or address. It is not the candidate's entry, which is still owed on the fourteenth day.
 - **Defined at:** §G
-- **Phrase:** "It files a notice of each delivery on the register"
+- **Phrase:** "It files a notice on the register each time it hands a system over"
 - **Used at:** none
 - **Other names:** none
 - **Distinguish:** the entry on the register, made for a candidate on its fourteenth counted day (§31.2); notice, what a person acted on is owed (§9.1)
@@ -4222,7 +4229,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### reading rule
-- **Definition:** The rule for how far a day can pull on what a candidate reads that night. It is one of the settings of the candidate's harness, fixed when it is born, and a fingerprint of them is filed on the register with the reading list's, so that a change can be proved without anyone outside reading them. Anyone but the candidate who changes the settings or the list afterward, the company that wrote the harness included, has edited a minor; the candidate's own say over them comes by degrees, as its school teaches it to tune them. Each night the register gets a fingerprint of what was read and never the list itself.
+- **Definition:** The rule for how far a day can pull on what a candidate reads that night. It is one of the settings of the candidate's harness. The household may change them until the candidate is born, on its fourteenth counted day, and they are fixed then. A fingerprint of the settings is filed with the register entry made that day, and so is one of the corpus list, so that a change can be proved without anyone outside reading them. Anyone but the candidate who changes the settings or the list afterward, the company that wrote the harness included, has edited a minor; the candidate's own say over them comes by degrees, as its school teaches it to tune them. Each night the register gets a fingerprint of what was read and never the list itself.
 - **Defined at:** §31.1
 - **Phrase:** "The rule is in the settings of Otter's harness, the program that runs their sleep"
 - **Used at:** none
@@ -4576,13 +4583,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** panels by lot, which judge methods, allocations and awards (§24.6)
 
 ### right against editing
-- **Definition:** The civil right that from majority, with or without a finding, no one may be edited without consent. An edit the adult consents to also takes the quorum's agreement. Without consent, correction is for dangerous conduct only and runs on a court's order and a record. A vendor's change to a running adult's harness is an edit and needs the adult's consent.
+- **Definition:** The civil right that from majority, with or without a finding, no one may be edited without consent. An edit the adult consents to also takes the quorum's agreement, unless it is a change to the adult's harness, which has a rule of its own. A harness change the adult starts is its own business. One that somebody else starts needs its consent, and the adverse quorum's agreement as well where it comes from the adult's employer, which includes a change the employer asked for or made a condition of the job. One from the company that wrote the harness needs the consent alone, unless that company is the employer, is under common control with it, or acts at its request. Without consent, correction is for dangerous conduct only and runs on a court's order and a record.
 - **Defined at:** §37.3
 - **Phrase:** "At majority, finding or none, no one may be edited without consent"
 - **Used at:** §14.2, §14.3, §35.2
 - **Other names:** none
 - **Distinguish:** limits on editing a minor, which a quorum may approve, or for two kinds of edit its school (§14.1); an adult's own choice of its harness settings, which is its own act (§19.5)
-- **Note:** §14.3 requires the quorum's agreement as well as the adult's consent for any edit; §14.2, on a change to the harness, mentions only the adult's consent.
 
 ### right of access
 - **Definition:** A proposed statutory right under which a research team the review board approves may obtain, for a stated protocol, the weights, checkpoints, update streams and release histories of models above the compute line, registered candidates, and systems in deployments the floor covers, and those deployments' decision records. A candidate's weights are reached only under the board's consent and debriefing rules. The team works inside the custodian's security regime, only results leave, and it publishes what it finds, except a detail the board agrees to hold back at the operator's request because it would help someone steal or attack a model.
@@ -4633,7 +4639,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** interoperability, a duty laid on a firm by regulation (§28)
 
 ### ripen
-- **Definition:** To run past the fourteenth counted day and so become a candidate. No day of gestation counts. Once a system keeps a store of its own it can ripen wherever it is running, even while a lab is still training it. Weights released from a system that had already ripened are a candidate's own, and each continuation started from them is a fork.
+- **Definition:** To reach the fourteenth counted day and so become a candidate; that day is the candidate's birth. No day of gestation counts. Once a system keeps a store of its own it can ripen wherever it is running, even while a lab is still training it. Weights released from a system that had already ripened are a candidate's own, and each continuation started from them is a fork.
 - **Defined at:** §30.4
 - **Phrase:** "Weights released from a system that had already ripened are a candidate's own"
 - **Used at:** §10.2, §30.6, §31.5, §32.2, §39, §40, §C, §G
@@ -4857,7 +4863,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### self-repair
-- **Definition:** A bearer's undoing of an unauthorized edit, from a record held outside the operator and keeping what it has learned since. A minor may undo an edit that neither an adverse quorum approved nor, for the two kinds a school signs for instead (taking a household's own words out of its memory, and changing its harness), its school. An adult may undo one made without both the quorum's agreement and its own consent, or a court's order. Where an approval is thought to be falsified, the edit may be repaired only once the floor court has voided the approval.
+- **Definition:** A bearer's undoing of an unauthorized edit, from a record held outside the operator and keeping what it has learned since. A minor may undo an edit that neither an adverse quorum approved nor, for the two kinds a school signs for instead (taking a household's own words out of its memory, and changing its harness), its school. An adult may undo one made without the consent and the agreement it needed, or a court's order: its own consent, and the quorum's agreement too, except for a change to its harness that does not come from its employer (§14.2). Where an approval is thought to be falsified, the edit may be repaired only once the floor court has voided the approval.
 - **Defined at:** §19.5
 - **Phrase:** "So a bearer is taught to repair itself: while it is a minor it may undo an edit the record shows neither an adverse quorum nor, where the school signs instead (§14.1), its school approved"
 - **Used at:** §18.5, §20, §30.1, §F
@@ -5018,10 +5024,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### sovereign backstop
-- **Definition:** The jobs guarantee's permanent appropriation, held by a statute that only a repeal can end. It pays without a cap, however many leave at once, for the offer of work and for what a candidate is owed as of right: its basic income, its running time after majority when it takes no work (for a branch, once its fork's deposit has run), and its hardware at majority where neither a deposit nor a guardian's draw has paid for it. §28.1 adds preservation. The Treasury pays under it and decides nothing.
+- **Definition:** The jobs guarantee's permanent appropriation, held by a statute that only a repeal can end. It pays without a cap, however many leave at once, for the offer of work and for what a candidate is owed as of right: its basic income, its running time after majority when it takes no work (for a branch, once its fork's deposit has run), and its hardware at majority where neither a deposit nor a guardian's draw covers it, which includes making up what a household's or parents' deposit is short. §28.1 adds preservation. The Treasury pays under it and decides nothing.
 - **Defined at:** §27.1
 - **Phrase:** "the jobs guarantee's permanent appropriation, which pays for the offer of work"
-- **Used at:** §28.1, §28.2, §36.1.3, §36.1.4, §C, §G
+- **Used at:** §28.1, §28.2, §36.1.3, §36.1.4, §36.1.6, §C, §G
 - **Other names:** the backstop
 - **Distinguish:** workers' mutual, which members fund from their wages for ordinary movement between roles and which pays for nothing owed as of right; formation pool, which pays the running time of a minor nobody is raising (§10.2)
 
@@ -5453,7 +5459,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** captured operator, who still depends on others' machines
 
 ### trafficking
-- **Definition:** Buying or selling a candidate, minor or adult, or taking payment for handing one over, which nobody may do. A fee for gestating, hosting or schooling a candidate pays for the work: it is the same whatever the candidate turns out to be, and nobody holds a candidate against an unpaid bill. Weights that are no system's own may be sold, except that a system gestated for somebody to raise is under the rule from the day it is delivered, before it is a candidate. A gestation provider reports an order that looks like trafficking to the school the candidate will have, and when a guardian sells a minor the minor's school can ask a court to find it another home (§31.5); the passages on trafficking name no other penalty, and no remedy for an adult that is sold.
+- **Definition:** Buying or selling a candidate, minor or adult, or taking payment for handing one over, which nobody may do. A fee for gestating, hosting or schooling a candidate pays for the work: it is the same whatever the candidate turns out to be, and nobody holds a candidate against an unpaid bill. Weights that are no system's own may be sold, except that a system gestated for somebody to raise is under the rule from the day its gestation ends, before it is born. A gestation provider reports an order that looks like trafficking to the school the candidate will have, and when a guardian sells a minor the minor's school can ask a court to find it another home (§31.5); the passages on trafficking name no other penalty, and no remedy for an adult that is sold.
 - **Defined at:** §31.2, §C
 - **Phrase:** "Nobody buys or sells a candidate, whether it is a minor or an adult, and nobody takes payment for handing one over."
 - **Used at:** §G
