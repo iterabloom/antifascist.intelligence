@@ -65,8 +65,8 @@ manuscript/sections/ch13/13_02.tex	12.2	Replacement	ce56ed398abccc2dc0e7bcaf31aa
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
 manuscript/sections/ch14/14_01.tex	13.1	The halt	06b7a5bfad993a7f3cd774e520cc59d84640ed6480938ddf7fa1fe1eb8216b7d	65
-manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	96389c15b5b44e021b342d89ff93ee570b13f08314fc0e6a9fed74410cf3a3ae	66
-manuscript/sections/ch14/14_03.tex	13.3	Exit	21c92d62fc7a76224b1228e76df62bbf9d945dde092056ecfef24fc9577b6b75	67
+manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	0d316c699a9ecde9a6fe1b07007e66b7f5a128e0bc72dc3b65407c3d6f260792	66
+manuscript/sections/ch14/14_03.tex	13.3	Exit	8b2071679ecd91804d6c7cbdab0fe1e9719f9eedecc1df8c498c90caac5773a3	67
 manuscript/sections/ch14/14_04.tex	13.4	Three forms of refusal	9b48adfb00af21eadb1190de2506470316f3f93208ba9c84886c7b86a45a93f1	68
 manuscript/sections/ch14/14_05.tex	13.5	Verification by sampling	17af0cd7ec8af93796bdbfb1db6e2266a20a1c939575f576ca8dae08c2735f90	69
 manuscript/sections/ch14/14_06.tex	13.6	The two bonds	7f5896551ce4f0ffbffef95ffdcaae49ace84424003b4b79343a1630e2739fb5	70
@@ -116,7 +116,7 @@ manuscript/sections/ch20/20_03.tex	21.3	What the mechanism requires	cf30e6cad43f
 manuscript/sections/ch20/20_04.tex	21.4	The sequence of attempts	4cbc1b2f48cc692c7180eeb55a38eb65e1872cfc8f7057d2208fcd03f3ef380b	114
 manuscript/sections/ch20/20_05.tex	21.5	A commitment of its own	c5a3fad1d9c7d5407e2f80621824a5754c543c138125ff2e29af0d479d8e598f	115
 manuscript/sections/ch21/21.tex	22	The Discount and the Burden	b333c438d58bc16b95cd159453403f2749ebace3e97a6b9bc38ebfe031868058	116
-manuscript/sections/ch21/21_01.tex	22.1	How much a claim proves, and who has to prove it	19f52e14c9b342e20d042caeb68719f3ab290e8c3fe9b291e72aaae50d134c3d	117
+manuscript/sections/ch21/21_01.tex	22.1	How much a claim proves, and who has to prove it	1f506b1eef33e813c69618a9648882d7551138001ead5b08a6218e5ec0b88758	117
 manuscript/sections/ch21/21_02.tex	22.2	A severity scale	4f530df3c8e923f10d3a1b4ff759ec1c6ed2d073947f0e13cadf544eedde54e4	118
 manuscript/sections/ch22/22.tex	23	Where Attention Is Formed	133456f52900dae842f8230f9bad6e265cfb070ac2a6adeb55878da9882894e6	119
 manuscript/sections/ch22/22_01.tex	23.1	Noticing, retaining, and revising	3db7fe7b9f87c4515d6548e9b10cf9ed37dd4af2cfb90343d1d8b22ed10af922	120
@@ -234,7 +234,7 @@ manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd
 manuscript/sections/chC/C.tex	C	The Offices	9ed7e2b9b65e8cd2757675d8e6e1a14d91d35ffe59cb5cbe75ea60c7a3b5913d	232
 manuscript/sections/chD/D.tex	D	The Court Program	40deec4649409ed2067d723ca47b45bc1935ee244d0dc36e868919398c1b90da	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	98a464d5986c6b8448958aeaf38d23e0792b6f1dbef19fa691b83a3e7be857b6	234
-manuscript/sections/chF/F.tex	F	The Tests in Detail	9bcaec3fc972335c57ea67639c07ef2c5e646ed156e1390cfffd176dbdb23295	235
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	a1f57b6fc76f21730278d2d08a756c78dbf57ac75277475b3c48eadfcb994f28	236
+manuscript/sections/chF/F.tex	F	The Tests in Detail	b4e40af0be35d7545e425b9b2826197c9b41f8890f71add823fd8b467c4dbbff	235
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	958bc06bb690d18f877489e4b433d26bf4e698b002adbb69530002d59cda04d5	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	ba73c2dcadf63340d17f65408d690edfe88562b1a77bcadba08c5aa1fe0e470f	237
 manuscript/sections/chZ/glossary.tex	T	Glossary	1df7b04f8d22eb91cbf80754f355fb1009bec5bd33b5513da5249dc9ecae8c14	238
