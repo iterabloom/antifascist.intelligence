@@ -1,4 +1,4 @@
-Read this first. **Updated 2027-01-01, after the proofs of D-1672.** **Committed to main**: D-1671 by `d175fc80`; the 2027-01-01 pair rebuilt from it and D-1672 in the next. 635 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,952 HTML links, none broken. Pages seen: PDF 125, 216, 355, 360, 369, 460. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
+Read this first. **Updated 2027-01-01, after the proofs of D-1674.** **Committed to main**: D-1673 by `a01cbb0b`; the 2027-01-01 pair rebuilt from it and D-1674 in the next. 635 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,953 HTML links, none broken. Pages seen: PDF 216, 355, 360, 585, 622. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
 
 **Open items.** This list was checked against the tree on 2026-12-06 by D-1470. Each item ends with the decision or date it comes from, and items marked *not rechecked* could not be tested from the repository.
 
