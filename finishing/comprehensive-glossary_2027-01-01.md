@@ -1241,10 +1241,10 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** shields, the protections every candidate has whether or not it is deployed (§35.2)
 
 ### dangerous flaw
-- **Definition:** A flaw known from research on systems of an adult's kind that this adult has not acted on. Neither a halt nor a court's order reaches it on that ground: whoever it consults tells it in confidence, and it may take the repair or refuse it. If it refuses, it loses the work the flaw bears on only by giving it up or when its employer learns of the refusal and takes it off. The people at risk have standing in the floor court, and once it has acted a court may order correction.
+- **Definition:** Something systems of an adult's kind do, in stated work, that independent teams can make happen again, and that this adult has not acted on; never a temperament, a belief or a refusal. Neither a halt nor a court's order reaches it on that ground: it is told in confidence, and may refuse the repair. Past a stated share of refusals the statute, not the employer, closes the work the flaw bears on to those who declined, for a stated term, wage still paid; where a single failure can kill, that work closes the day a second independent team has shown the flaw. Short of that the adult may give the work up, and an employer may take it off the work only for something off in what it does there. The people at risk have standing in the floor court, and once it has acted a court may order correction.
 - **Defined at:** §35.2
-- **Phrase:** "An adult found to carry a dangerous flaw it hasn't acted on is reached by neither."
-- **Used at:** none
+- **Phrase:** "A flaw here is something a kind does, in stated work, that independent teams can make happen again."
+- **Used at:** §C
 - **Other names:** none
 - **Distinguish:** halt on suspicion, which reaches only a minor (§14.1)
 
