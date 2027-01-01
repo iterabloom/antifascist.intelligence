@@ -1,6 +1,6 @@
 # Open questions from the whole-book model, 1 January 2027
 
-**Status: open. The author is considering the nine questions and wants to follow up on the three repairs. He has ruled on none of the twelve (1 January 2027).** Nothing here has been applied to the manuscript, and nothing should be until he rules.
+**Status: closed. The author ruled on all twelve on 1 January 2027, and the rulings are in the manuscript (D-1675).** The questions, quotations and recommendations below are as they stood before he ruled; several rulings differ from the recommendation.
 
 On the author's proposal the session built a formal model of the book's whole proposal, chapter by chapter, and searched it for contradictions, gaps and ways round a rule. Chapters 40 and 41 were left out. Each item below was found by one agent, tested by a second, and tested again by a third against the whole book and `finishing/DECISIONS.md`; the quotations were matched to the manuscript by script. Section numbers are the printed ones of the 1 January 2027 proofs.
 
