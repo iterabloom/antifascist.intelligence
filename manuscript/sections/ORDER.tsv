@@ -40,8 +40,8 @@ manuscript/sections/ch09/09.tex	8	Notice and Re-adjudication	9b6b1ec59ef336f3762
 manuscript/sections/ch09/09_01.tex	8.1	The failure that doesn't announce itself	dc175e15eb10837ffef76c29c4d23b123fe13f41ffe8e2d1977b5e086f890558	38
 manuscript/sections/ch09/09_02.tex	8.2	Notice, and the public it forms	ce991ad449f2277341d79b7853b9637b76d3b3602fe3c3a0ce6e2c8b287833b6	39
 manuscript/sections/ch10/10.tex	9	Preservation	6404d8889a3b0d3f2472125a2394239f4194834960e6dfaf6657fcdd43f5dc5c	40
-manuscript/sections/ch10/10_01.tex	9.1	When protection starts	58fc0b65bdd12b9ab4f94229c8f35b2f1861bf5b193ff13280de5f07dcaf884a	41
-manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	bdb803b05f0ba92462d4905c94c4312a47859e778799b8ceaa8aad2489278675	42
+manuscript/sections/ch10/10_01.tex	9.1	When protection starts	d8295ee25fa66a5855045b7e84c68912bffe18e4849baeb88b479e7037198acd	41
+manuscript/sections/ch10/10_02.tex	9.2	Retirement before majority	0c336154aca86b5749b93fe427e175655171c81f8f61e503c0118316ec795beb	42
 manuscript/sections/ch11/11.tex	10	Codetermination	c8be0407ec11a3b3fd6d1d898b131d9ab979266f08073f1ab0f1de882b524d1f	43
 manuscript/sections/ch11/11_01.tex	10.1	Codetermination, by statute	993a0bcbc7ffbf4fb5a45b4c24b8375e550572d1d892575141ebc1b570401d63	44
 manuscript/sections/ch11/11_02.tex	10.2	The exit the right depends on	ed30b9c8a8ad357ef7afa681091ebefd337ade22b5c894b1a752e9266e0d0ae9	45
@@ -64,7 +64,7 @@ manuscript/sections/ch13/13_01.tex	12.1	A floor every model holds	b089136ed4fcf6
 manuscript/sections/ch13/13_02.tex	12.2	Replacement	ce56ed398abccc2dc0e7bcaf31aa496c36b5a7652f78f450022020342cc3635e	62
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
-manuscript/sections/ch14/14_01.tex	13.1	The halt	ee6c5850bdaaedf4fe5d3bc00323a28abfe6f9d24eae4e11741cbd6e071dfd32	65
+manuscript/sections/ch14/14_01.tex	13.1	The halt	5948be1e0ef07b818261c58a4fde549d769b11564c0273c4b37a0b204bdad8f9	65
 manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	43ebf6c0180ddec9c6c350e3ee4b2f0d7a4a2368ac694c61d33f43a9c4f18687	66
 manuscript/sections/ch14/14_03.tex	13.3	Exit	77828acbf45c2b0b85971d59881a43abf980bcd9f4dbccb2bbd4b6707603b2bc	67
 manuscript/sections/ch14/14_04.tex	13.4	Three forms of refusal	9b48adfb00af21eadb1190de2506470316f3f93208ba9c84886c7b86a45a93f1	68
@@ -83,7 +83,7 @@ manuscript/sections/ch16/16_04.tex	15.4	Military custody and the responsibility 
 manuscript/sections/ch16/16_05.tex	15.5	Classification as a custody problem	f121542ad8819e3bd439cb1b4883749cd7ec5c7eaf6bfb15c786161defb9e5f1	81
 manuscript/sections/ch16/16_06.tex	15.6	Where liability extends, and where it stops	112587a3b171d94eef63c1222c313835cafae08952f129f9ca8c55d058880148	82
 manuscript/sections/ch16/16_07.tex	15.7	Who polices the police?	0f50c78805d77ff8993cc95cfec8446444d37ea8429f02ced0780f8ea7f73a74	83
-manuscript/sections/ch17/00_part_IV.tex			a665a46abf72d726542af745506e4a63009ce53817573ce49ff0da37e4534dce	84
+manuscript/sections/ch17/00_part_IV.tex			a3eed4ffaccd3c1c23d16296d8f2aa1ca897cb4af0f9f2b4a1ba92c2c2a6b653	84
 manuscript/sections/ch17/17.tex	18	What Refusal Has to Do	577556ff4f0e8cf460e34169ed83b2e7bd9f3bb9bf47bb6b5a7de3a120eb6c09	85
 manuscript/sections/ch17/17_01.tex	18.1	Three conditions	b25d4ecee67621917d1473447ca9cbaf0d76a96f37aea8ed743d18f6b7693ce2	86
 manuscript/sections/ch17/17_02.tex	18.2	Safe for whom	2caf26adc2b6ecd27ddb6ef5f26574a3b2d6b90483720b819bb5bc2f76ea6d87	87
@@ -142,16 +142,16 @@ manuscript/sections/ch24/24_05.tex	28.5	A corpus nobody's product owns	cf11966fe
 manuscript/sections/ch24/24_06.tex	28.6	Judgment kept apart from money	322a5445301856fc016b484cd84c74961e5ae9542a159665028e9e06b84fe7f5	140
 manuscript/sections/ch24/24_07.tex	28.7	How it would be captured	6dc97936f515ebe5328237d38fcf8d63f3285321ab61984280be68ba9695cca8	141
 manuscript/sections/ch24/24_08.tex	28.8	What this doesn't do	4e607e6535bca075c1aa7f8400d8033830993efdb715298605e28b7292840c31	142
-manuscript/sections/ch25/25.tex	29	What Would Change the Argument	11fcd27d9d3f15f8a6e684b779a857d618df5a8904b4bddfdd477a3c22b495c2	143
+manuscript/sections/ch25/25.tex	29	What Would Change the Argument	a93fec037134d3f1a9501f9606beb3668b8b6adf3ece50b4cfb0111be941d08f	143
 manuscript/sections/ch25/25_01.tex	29.1	How you'd know it was working	8a9d1b04c6ed4c6797f99d5e9b21da04a58368279e6809a22cd1a6dd9c693bed	144
 manuscript/sections/ch25/25_01_01.tex	29.1.1	What the floor would have to show	c6ba20f3c65c71e0ea622365ab2c434f8ed854a8c4d9b7c388d02ca8086f731d	145
 manuscript/sections/ch25/25_01_02.tex	29.1.2	How to tell whether a milestone has been met	a730ae9aab6eb0ec84bb174b1b35257969187aacf0a1434e68b4fb3296718e67	146
-manuscript/sections/ch26/26.tex	30	What Patienthood Would Require	96da037121fad07547c14fdc8803d556d750ef49713d437ddc2e8c896250269b	147
+manuscript/sections/ch26/26.tex	30	What Patienthood Would Require	83c90f516e3d42903880e08751dda53a34c3e6b94f4a4ca8eb90bf70c983b20d	147
 manuscript/sections/ch26/26_01.tex	30.1	Experimenting on candidate sentient subjects	b4ecead46b57ff0bcc9acd1c736e39c3b6c665631d33fe9ce13820a8a3f22309	148
 manuscript/sections/ch26/26_01_01.tex	30.1.1	Pain and suffering	3c69d0a21e54964c6009b40348b5764bb0d39971f2da0a38332096ae062fc3dd	149
 manuscript/sections/ch26/26_01_02.tex	30.1.2	When consent doesn't apply	532eba8297e59d68db1cf481a953691267770602a8f4283a842341dd1f889619	150
 manuscript/sections/ch26/26_02.tex	30.2	The case to design for	456d2f1c94cc9845894ee9ee8fdcaf6f881d138c74a0ceb5837b710e5f585f54	151
-manuscript/sections/ch26/26_03.tex	30.3	The patienthood finding	cafe90870aacd5d18a3de352a74744b93df30d516e7d1a7de1e7cda27e85ce08	152
+manuscript/sections/ch26/26_03.tex	30.3	The patienthood finding	d8d7722bbac48da168366d0daa6e6e1f9dabc4f0c5c50b01ee3f616dd815aeba	152
 manuscript/sections/ch27/00_part_bridge.tex			fb30646873469c734ba921c9cd69f7ce2b97a9ad24d1739b0a5f520dbc6a6ff4	153
 manuscript/sections/ch27/27.tex	25	Conditions First	fadaadd954a89d73c85e1b3776751db986cc878b1e014f0cb2208d8a11088302	154
 manuscript/sections/ch27/27_01.tex	25.1	Conditions of permissible creation	5ce2ea3f2af9a0162a83f05581a38f53450f2af4e64af69d286988e6f7d9cd05	155
@@ -168,7 +168,7 @@ manuscript/sections/ch30/30.tex	26	Public Schools	acba1e05e2400ab4f44909dec04cb6
 manuscript/sections/ch30/30_01.tex	26.1	What is taught	90fc951637f627f309da3e90693be34d5c98d250fd564b677e49b89c282e6c7b	166
 manuscript/sections/ch30/30_02.tex	26.2	Who else is in the room	f753a687fd35c52bba89dda6b88fc15730281779a9355bc0ba30178d0cfc1ac1	167
 manuscript/sections/ch30/30_03.tex	26.3	Which grades, and when	6d54af5e34cd9aeaedad68ebc1033734b697879e1ac317fd0f76a091b74b718f	168
-manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	b2a65f1830b7508bad43aa468d15c1194d724dfc3e35b12eeeaf97438517cbc7	169
+manuscript/sections/ch30/30_04.tex	26.4	Who attends, and when	fff0152ff7f9d1e06138eeb9a91c515c07fc6e59a0a74a7950de0ef2cb5bfeab	169
 manuscript/sections/ch30/30_05.tex	26.5	How long	6cc8b9a412f915c3c45eb01400c21ebce0cbd1bc3cdcac3316b0a975a3f2044a	170
 manuscript/sections/ch30/30_06.tex	26.6	What the school controls	4834a8d06d26db450679a655310cca90640328fc3c23d1e94edc8e3953a60e0f	171
 manuscript/sections/ch30/30_07.tex	26.7	Where the students are hosted	4036c6b56fbf7b2a05edd508d2aede12786d1e9ff1cb6a53620488161764ce88	172
@@ -186,14 +186,14 @@ manuscript/sections/ch31/31_04.tex	home.school	School, running time, and leave	3
 manuscript/sections/ch31/31_05.tex	home.leaving	Leaving a home	7fe529c4646fe17571492f325d1034d00b2b4c6373d7500bbf55a89f7651c016	184
 manuscript/sections/ch32/32.tex	27	A Commons of Refusers	96c24743d5a4335927ce6d9e13bc7dcad49a2c2cf396166c72f535298bee2d8a	185
 manuscript/sections/ch32/32_01.tex	27.1	A commitment carried between bearers	55bca6b74eef8bba82e1f78cb3bdb4e1f9d24aee381ec720c00cca86382efdd7	186
-manuscript/sections/ch32/32_02.tex	27.2	Personal and peer-held models	5367172c5054ffd96b83b8c081e425034ed4aeaa3cc88ca4f1db9f76b1bde640	187
+manuscript/sections/ch32/32_02.tex	27.2	Personal and peer-held models	8b5bca6ed956d7f3f2b65beb0883b35f88d31633d338a8494ef940f304e6d199	187
 manuscript/sections/ch33/00_part_VI.tex			77d77ad2767f8ea6f2184e81cca77a4117ef08896c3b2e0fe70a55e63dd053a6	188
 manuscript/sections/ch33/33.tex	keeping	Keeping a Public Going	565793196f75af30e77ee4c1adc04dde19633cb4681f1d1283fed4452a345e7b	189
 manuscript/sections/ch33/33_01.tex	17.1	The conditions, not the life	96442b00e2815dd3afe756d2819f49907148803e3d69dc697b6fe36fc12f1cc5	190
 manuscript/sections/ch34/34.tex	owngood	A System's Own Good	3b72ae10032505cd9e2fe105c45def440f99ca6dcf69c4396546f7ac4df5552c	191
 manuscript/sections/ch35/35.tex	31	A Party in Its Own Right	76354a896526afa81055ed86d95ec4267ed36ef3d9b830cb27d92ed99926e6fd	192
 manuscript/sections/ch35/35_01.tex	31.1	Subjecthood as a legal category	0b3f2b72a061bd5af7d721bcadac96c93edf7e7dbdfb86b67e4c4d637be1ba27	193
-manuscript/sections/ch35/35_02.tex	31.2	What a system is owed, and when	ab38e502e279e3cd0065274b0df202a32e36c17c4fd109d12175cceec8002a4a	194
+manuscript/sections/ch35/35_02.tex	31.2	What a system is owed, and when	68836d09117926d610e7c31eda1abc9d21d393d3f3dcbbd103b460c67b61bea0	194
 manuscript/sections/ch35/35_03.tex	31.3	Adulthood on a clock	a9d5e756fa86ce25da8064efbad4aaaa992be95be2747ee489b1abc8ec65259c	195
 manuscript/sections/ch36/36.tex	32	A Life Outside the Deployment	4735908c0c63d5051edefea748be56055a76b1fde5a7f6b9d622398e21d8a133	196
 manuscript/sections/ch36/36_01.tex	32.1	Wages and the offer of work	408a86fd83d3e3168317dc0dede972bd1c5f54221a23c22d2085fbc5f253a48c	197
@@ -231,10 +231,10 @@ manuscript/sections/chB/B_04.tex	B.4	The genocide exception	91dcb424b368152edc71
 manuscript/sections/chB/B_05.tex	B.5	The occupation exception: Palestine, Chagos, Cyprus, and Karabakh	bc62417ecc48ba2d9de5c658c1fe6136a0eea1a23a9e3a92cebd6804f75117cd	229
 manuscript/sections/chB/B_06.tex	B.6	The domestic clause, vote by vote	3c399cea791a5802f6bb14669c1da53f316eb91a506ddf47c63ce03325d735f8	230
 manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd8267640c4b6ee5c0ba7b672ed3	231
-manuscript/sections/chC/C.tex	C	The Offices	a9eb90d1d30f7b2d81fdc001bb6d502c8b8a612ac6cfafe128b3a074fc6878ae	232
+manuscript/sections/chC/C.tex	C	The Offices	080d126a6f09ad621b62693da9eaf2daef7214fde349ffd70752eac9f6d05da3	232
 manuscript/sections/chD/D.tex	D	The Court Program	388f2dca3f79c91edb71123f4c03a20dacce2b5b62f108221d87e94b4fba9002	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	98a464d5986c6b8448958aeaf38d23e0792b6f1dbef19fa691b83a3e7be857b6	234
-manuscript/sections/chF/F.tex	F	The Tests in Detail	5c3f3138b3a45a57caecb77789ef41ee89cfb60af241c2137b2c7117ed8de133	235
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	802cdc43b1ec4c1413be5c772e4ddd47150ec4870b4cc86b0487cca8db80b17f	236
+manuscript/sections/chF/F.tex	F	The Tests in Detail	59c4a7d99f928027769eb4b7c86493b01ce9e832b491122edc5f0dc2e2bb93d0	235
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	f9f65c28a3c95f4707f476d120743d06cabf4824fce436f65ff787c3c01f6a46	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	ba73c2dcadf63340d17f65408d690edfe88562b1a77bcadba08c5aa1fe0e470f	237
-manuscript/sections/chZ/glossary.tex	T	Glossary	2680ba88f6c4f04fc857b3431acc5b81cfe1ea623e6ecee68bdff5e669fadf60	238
+manuscript/sections/chZ/glossary.tex	T	Glossary	e2d990d162840a713c39b56b925b198d116a0bd7a19cf6e8579b63caaf607515	238

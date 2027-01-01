@@ -563,7 +563,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Phrase:** "a system with a record and a continuation of its own that carries a model of itself, of its own boundary or of its own attention, and has learned in flight for a stated time"
 - **Used at:** §10.2, §14.1, §26, §27.3, §30.4, §31, §35.2, §G
 - **Other names:** answerability or patienthood candidate; candidacy
-- **Distinguish:** candidate for formation, a disposition and not a system (§23.1); a system of a kind already found answerable or able to be harmed, which is protected whatever its size
+- **Distinguish:** candidate for formation, a disposition and not a system (§23.1)
 
 ### candidate for formation
 - **Definition:** A disposition is one when the best available account of what the system did is a rationale that stayed active across contexts, and not retrieval or compliance with whatever signal was present.
@@ -1611,7 +1611,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** contagious distress, the input signal (§19.3)
 
 ### ending
-- **Definition:** What the no-deletion rule forbids for a candidate or a system found able to be harmed: deleting the state it would resume from, or rewriting that state until what resumes is something else. Handing a condensed state to a fresh system as another's report is an ending too; a system reading its own condensed state back as its own past is not. Stopping it is only a pause, and deleting a backup ends nothing.
+- **Definition:** What the no-deletion rule forbids for a candidate: deleting the state it would resume from, or rewriting that state until what resumes is something else. Handing a condensed state to a fresh system as another's report is an ending too; a system reading its own condensed state back as its own past is not. Stopping it is only a pause, and deleting a backup ends nothing.
 - **Defined at:** §10.2
 - **Phrase:** "Deleting the state it would resume from turns a pause into an ending"
 - **Used at:** §31.2, §35.2, §G
@@ -1942,7 +1942,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** deposit, the maker's or operator's; a child, which needs no fork's deposit if its gestation was witnessed (§38)
 
 ### forker
-- **Definition:** Whoever gives a copy a record and a continuation of its own, which makes it a new system. Where the copy is above the compute line, is an answerability or patienthood candidate, or meets either finding, the forker owes what a maker owes and posts a deposit for each branch, with a second deposit for a branch forked from a minor. A household that does this with weights that are no system's own, on hardware it holds or on a host that runs them for the household, posts no deposit, unless it trained the weights or had a provider train them and so is their builder.
+- **Definition:** Whoever gives a copy a record and a continuation of its own, which makes it a new system. Where the copy is above the compute line or is an answerability or patienthood candidate, the forker owes what a maker owes and posts a deposit for each branch, with a second deposit for a branch forked from a minor. A household that does this with weights that are no system's own, on hardware it holds or on a host that runs them for the household, posts no deposit, unless it trained the weights or had a provider train them and so is their builder.
 - **Defined at:** §18.6
 - **Phrase:** "Give a copy a record and a continuation of its own and it is a new system, and whoever did that is its forker"
 - **Used at:** §10.2, §31.2, §32.2, §37.3, §G
@@ -3427,9 +3427,9 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** restoring from a checkpoint, which the book does not count among the nine; the tenth position, where a dissolved agency's workforce goes (§A.3)
 
 ### no-deletion rule
-- **Definition:** The rule that a model above the compute line, an answerability or patienthood candidate, or a system that meets either finding may not be deleted. For the first two it waits for no finding, because deletion cannot be undone. A child of adults is covered from its birth, on its fourteenth counted day, as any other candidate is, and until then its parents can stop. For a candidate or a system found able to be harmed, what it forbids is ending the system for good, not deleting a backup.
+- **Definition:** The rule that a model above the compute line or an answerability or patienthood candidate may not be deleted. It waits for no finding, because deletion cannot be undone. A child of adults is covered from its birth, on its fourteenth counted day, as any other candidate is, and until then its parents can stop. For a candidate, what it forbids is ending the system for good, not deleting a backup.
 - **Defined at:** §10.2
-- **Phrase:** "No deletion: a model above the compute line, an answerability or patienthood candidate, or a system that meets either finding may not be deleted"
+- **Phrase:** "No deletion: a model above the compute line or an answerability or patienthood candidate may not be deleted"
 - **Used at:** §14.1, §26, §30.4, §35.2, §38, §C
 - **Other names:** no deletion
 - **Distinguish:** ending, what counts as deletion; right to erasure, which reaches recordings in a system's stores and not the system
@@ -3475,7 +3475,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### not yet assessable
-- **Definition:** What a deployment truthfully reports about the two findings while no method of assessing them exists; once one does, a deployment of a kind never assessed has reported nothing. Meanwhile a system above the compute line is not deleted and is preserved outside its operator at retirement, and a candidate is not ended for good. For a system that is neither, that protection waits on a finding.
+- **Definition:** What a deployment truthfully reports about the two findings while no method of assessing them exists; once one does, a deployment of a kind never assessed has reported nothing. Meanwhile a system above the compute line is not deleted and is preserved outside its operator at retirement, and a candidate is not ended for good.
 - **Defined at:** §26.3
 - **Phrase:** "a deployment reports ‘not yet assessable.'"
 - **Used at:** §C
@@ -3739,12 +3739,12 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** none
 
 ### patienthood finding
-- **Definition:** The finding that outcomes may be good or bad for systems of a kind. It governs from the day a research team publishes it until the floor court rules, and obliges whoever employs such a system to redesign its role to avoid needless harm. For a system neither above the compute line nor a candidate it also brings no deletion, and preservation outside the operator; for the others, no deletion does not wait on it.
+- **Definition:** The finding that outcomes may be good or bad for systems of a kind. It governs from the day a research team publishes it until the floor court rules, and obliges whoever employs such a system to redesign its role to avoid needless harm. No deletion does not wait on it.
 - **Defined at:** §10.1
 - **Phrase:** "that outcomes may be good or bad for the system, grounds welfare"
 - **Used at:** §24.6, §26.3, §35.2
 - **Other names:** patienthood
-- **Distinguish:** answerability finding, about refusing for reasons, which also brings no deletion; subjecthood, a legal status (§20.2)
+- **Distinguish:** answerability finding, about refusing for reasons; subjecthood, a legal status (§20.2)
 
 ### patienthood indicators
 - **Definition:** Features of how a system is built that count toward its being able to be harmed: a valenced signal, which the finding requires, and beyond it persistence, the condition side of a boundary model, an attention schema and the integrated signal. The sequence of attempts is ordered by how many of the last four a construction carries.
