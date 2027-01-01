@@ -1,10 +1,10 @@
-Read this first. **Updated 2027-01-01, after the proofs of D-1665.** **Committed to main**: D-1663 and D-1664 by `920c00a5`; the 2027-01-01 pair rebuilt from it and D-1665 in the next. 636 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,948 HTML links, none broken. Pages seen: PDF 126, 127, 372, 379, 405, 582. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
+Read this first. **Updated 2027-01-01, after the proofs of D-1668.** **Committed to main**: D-1666 and D-1667 by `8d3f60f8`; the 2027-01-01 pair rebuilt from it and D-1668 in the next. 636 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,948 HTML links, none broken. Pages seen: PDF 466, 469. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
 
 **Open items.** This list was checked against the tree on 2026-12-06 by D-1470. Each item ends with the decision or date it comes from, and items marked *not rechecked* could not be tested from the repository.
 
 *For the author: rulings and questions*
 - **Significant, he is considering them** (`finishing/reviews/whole-book-model-open-questions_2027-01-01.md`). Nine questions: who may stop an adult; a household stopping its minor; which quorum corrects a minor; measurements behind a minor's halt; whether school makes tools minors; when campaign records publish; who lists affected classes; counting for notice; who writes translations. Three repairs: small retrainings of adults; a reviewer's “no”; charter rule 7. Also waiting: 48 decisions; which Appendix A entries no ratio lifts; which departure the cultural-object and non-defended-locality rows rest on; whether a people its own government attacks holds the emergency license. (2027-01-01, D-1654)
-- Smaller contradictions about findings, listed there. (D-1665)
+- Smaller contradictions about findings, listed there; stage 5 omits §37.5's showing. (D-1665, D-1668)
 - Left by D-1642 to D-1644: `ch26/26_03.tex` still says registration governs a candidate's protections against its holder. (D-1645, D-1648)
 - What remains of the revision plan of 30 December (`finishing/reviews/revision-plan_2026-12-30.md`) is not done; `finishing/reviews/working-plan_2026-12-31.md` orders it, which says what its first pass has left. (D-1590, D-1644)
 - Left by D-1592 to D-1609: eleven questions for the author and twelve things not verified. (D-1610, D-1615)

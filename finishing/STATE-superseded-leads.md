@@ -8,6 +8,8 @@ There are two kinds. Those that begin `**Superseded lead, kept for the record.**
 
 <!-- leads begin -->
 
+**Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1665.** **Committed to main**: D-1663 and D-1664 by `920c00a5`; the 2027-01-01 pair rebuilt from it and D-1665 in the next. 636 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,948 HTML links, none broken. Pages seen: PDF 126, 127, 372, 379, 405, 582. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
+
 **Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1662.** **Committed to main**: D-1661 in `05341649`; the 2027-01-01 pair rebuilt from it, and D-1662, in the next. 637 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,948 HTML links, none broken. Pages seen: PDF 125, 127, 372, 448. **Since D-1660**: findings no longer bear on deletion. Distillation current. Legal statements re-read at D-1650. Translated editions not built.
 
 **Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1660.** **Committed to main**: D-1656 to D-1659 in `c8d94770`; the rebuilt pair and D-1660 in the next. The 2027-01-01 pair, rebuilt from `c8d94770`: 637 pages; footer 20/959; nothing undefined, no missing characters, two overfull boxes, one biber warning; 4,953 internal HTML links, none broken. Pages seen: PDF 446 to 448, 540. **Since D-1655**: §35.2's rule on refused repairs, merged. Distillation: 17,017 words, none stale. Legal statements re-read at D-1650. **Open list**: 137 items. Translated editions not built.
