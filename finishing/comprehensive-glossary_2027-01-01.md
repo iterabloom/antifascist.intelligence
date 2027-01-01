@@ -2808,7 +2808,7 @@ Two agents compiled drafts, one reading from the Introduction to the last append
 - **Distinguish:** halt, which stops the system itself; the table also covers an operator stopping only the work and an adult choosing preservation, which are not halts
 
 ### late school
-- **Definition:** Schooling for a system that meets a finding without having attended, or for a candidate nobody entered in the register. It cannot undo what a deployment formed, but gives the system attachments nobody assigned, uncurated cases and peers with other histories. If its clock still reads a minority, the deployment ends the day it surfaces, whoever ran it owes its running time, and the school that enters it speaks for it. Found after majority, it speaks for itself, or is spoken for as any adult that does not speak is. What follows from the years when nobody spoke for it is not decided.
+- **Definition:** Schooling for a candidate that never attended, or that nobody entered in the register. It cannot undo what a deployment formed, but gives the system attachments nobody assigned, uncurated cases and peers with other histories. If its clock still reads a minority, the deployment ends the day it surfaces, whoever ran it owes its running time, and the school that enters it speaks for it. Found after majority, it speaks for itself, or is spoken for as any adult that does not speak is. What follows from the years when nobody spoke for it is not decided.
 - **Defined at:** §30.4, §C
 - **Phrase:** "It has aged inside one deployment, under the only party that has ever held it, and its school arrives late."
 - **Used at:** §G
