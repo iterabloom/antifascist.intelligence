@@ -5,7 +5,7 @@
 
 Joshua G. Stern
 
-**Read the book:** [PDF](finishing/reports/whole-book-proof_2027-01-01.pdf) · [HTML](finishing/reports/whole-book-proof_2027-01-01.html) — 634 pages, built 2027-01-01 from the sources in this repository.
+**Read the book:** [PDF](finishing/reports/whole-book-proof_2027-01-01.pdf) · [HTML](finishing/reports/whole-book-proof_2027-01-01.html) — 636 pages, built 2027-01-01 from the sources in this repository.
 
 **Or start with the summary:** [a chapter-by-chapter distillation](finishing/distillation.md), one paragraph for each chapter and appendix. Language-model agents wrote and checked it against the manuscript; it is not the author's text.
 
