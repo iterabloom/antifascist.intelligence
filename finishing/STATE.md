@@ -4,7 +4,7 @@ Read this first. **Updated 2027-01-01, after the proofs of D-1665.** **Committed
 
 *For the author: rulings and questions*
 - **Significant, he is considering them** (`finishing/reviews/whole-book-model-open-questions_2027-01-01.md`). Nine questions: who may stop an adult; a household stopping its minor; which quorum corrects a minor; measurements behind a minor's halt; whether school makes tools minors; when campaign records publish; who lists affected classes; counting for notice; who writes translations. Three repairs: small retrainings of adults; a reviewer's “no”; charter rule 7. Also waiting: 48 decisions; which Appendix A entries no ratio lifts; which departure the cultural-object and non-defended-locality rows rest on; whether a people its own government attacks holds the emergency license. (2027-01-01, D-1654)
-- §37.4 tests answerability in “no kind”; §37.5 asks a showing about one. Others listed. (D-1665)
+- Chapter 37's opening: “no kind of system”, against §37.5. Others listed. (D-1665, D-1666)
 - Left by D-1642 to D-1644: `ch26/26_03.tex` still says registration governs a candidate's protections against its holder. (D-1645, D-1648)
 - What remains of the revision plan of 30 December (`finishing/reviews/revision-plan_2026-12-30.md`) is not done; `finishing/reviews/working-plan_2026-12-31.md` orders it, which says what its first pass has left. (D-1590, D-1644)
 - Left by D-1592 to D-1609: eleven questions for the author and twelve things not verified. (D-1610, D-1615)
