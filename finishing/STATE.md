@@ -1,8 +1,9 @@
-Read this first. **Updated 2027-01-01, after the proofs of D-1678.** **Committed to main**: D-1675 to D-1677, the last by `c8ef2e94`; the 2027-01-01 pair rebuilt from it and D-1678 in the next. 634 pages; footer 20/959; nothing undefined; 4,959 HTML links, none broken. Pages seen: PDF 90, 166, 413, 429, 456, 595. Distillation current. Legal statements re-read at D-1650. Whole-book model stands at `de1cf9d9`. Translated editions not built.
+Read this first. **Updated 2027-01-01, after the proofs of D-1684.** **Committed to main**: D-1679 to D-1683, the last by `529c705e`; the 2027-01-01 pair rebuilt from it and D-1684 in the next. 635 pages; footer 20/959; nothing undefined; 4,959 HTML links, none broken. Pages seen: PDF 111, 167, 173, 412, 445, 460, 469, 596. Distillation current. Legal statements re-read at D-1650. Whole-book model stands at `de1cf9d9`. Translated editions not built.
 
 **Open items.** This list was checked against the tree on 2026-12-06 by D-1470. Each item ends with the decision or date it comes from, and items marked *not rechecked* could not be tested from the repository.
 
 *For the author: rulings and questions*
+- Left by D-1679: §14.1 and §14.3 let a quorum's panel stay or end a halt only a court can order; Table G.2's last row doesn't say how an emergency cut-off ends. (D-1684)
 - From the whole-book model (its twelve questions closed at D-1675). Waiting: 48 decisions; which Appendix A entries no ratio lifts; which departure the cultural-object and non-defended-locality rows rest on; whether a people its own government attacks holds the emergency license. (2027-01-01, D-1654)
 - What remains of the revision plan of 30 December (`finishing/reviews/revision-plan_2026-12-30.md`) is not done; `finishing/reviews/working-plan_2026-12-31.md` orders it, which says what its first pass has left. (D-1590, D-1644)
 - Left by D-1592 to D-1609: eleven questions for the author and twelve things not verified. (D-1610, D-1615)
