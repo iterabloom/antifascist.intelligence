@@ -8,6 +8,8 @@ There are two kinds. Those that begin `**Superseded lead, kept for the record.**
 
 <!-- leads begin -->
 
+**Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1687.** **Committed to main**: D-1685 and D-1686, the last by `b4b9b78d`; the 2027-01-01 pair rebuilt from it and D-1687 in the next. 635 pages; footer 20/959; nothing undefined; 4,960 HTML links, none broken. Pages seen: the twelve D-1687 lists. Distillation current. Legal statements re-read at D-1650. Whole-book model stands at `de1cf9d9`. Translated editions not built.
+
 **Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1684.** **Committed to main**: D-1679 to D-1683, the last by `529c705e`; the 2027-01-01 pair rebuilt from it and D-1684 in the next. 635 pages; footer 20/959; nothing undefined; 4,959 HTML links, none broken. Pages seen: PDF 111, 167, 173, 412, 445, 460, 469, 596. Distillation current. Legal statements re-read at D-1650. Whole-book model stands at `de1cf9d9`. Translated editions not built.
 
 **Superseded lead, kept for the record.** **Updated 2027-01-01, after the proofs of D-1678.** **Committed to main**: D-1675 to D-1677, the last by `c8ef2e94`; the 2027-01-01 pair rebuilt from it and D-1678 in the next. 634 pages; footer 20/959; nothing undefined; 4,959 HTML links, none broken. Pages seen: PDF 90, 166, 413, 429, 456, 595. Distillation current. Legal statements re-read at D-1650. Whole-book model stands at `de1cf9d9`. Translated editions not built.
