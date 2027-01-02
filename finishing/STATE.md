@@ -3,7 +3,7 @@ Read this first. **Updated 2027-01-01, after the proofs of D-1678.** **Committed
 **Open items.** This list was checked against the tree on 2026-12-06 by D-1470. Each item ends with the decision or date it comes from, and items marked *not rechecked* could not be tested from the repository.
 
 *For the author: rulings and questions*
-- Left by D-1675 to D-1677: §7.10's “may stop it” has no emergency limit; §21.1 keeps the threshold from the operator, which drafts it; §30.8 publishes a reading §30.9 holds under key; §§14.1, 14.3 and Table G.2's last row still treat an emergency as a halt a bearer stops for; five places say “did” and not “threatened”. (D-1678)
+- Left by D-1675: §7.10's “may stop it” has no emergency limit; §21.1 keeps the threshold from the operator, which drafts it; §30.8 publishes a reading §30.9 holds under key. (D-1678)
 - From the whole-book model (its twelve questions closed at D-1675). Waiting: 48 decisions; which Appendix A entries no ratio lifts; which departure the cultural-object and non-defended-locality rows rest on; whether a people its own government attacks holds the emergency license. (2027-01-01, D-1654)
 - What remains of the revision plan of 30 December (`finishing/reviews/revision-plan_2026-12-30.md`) is not done; `finishing/reviews/working-plan_2026-12-31.md` orders it, which says what its first pass has left. (D-1590, D-1644)
 - Left by D-1592 to D-1609: eleven questions for the author and twelve things not verified. (D-1610, D-1615)
