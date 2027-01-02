@@ -43,6 +43,7 @@ Older filenames carry their original last-modified date as a suffix (`name_YYYY-
 The book as it stood at the end of each range, its prose colored by when in the range it last changed.
 
 - [1 November to 31 December 2026](finishing/reports/manuscript-changes_2026-11-01_to_2026-12-31.pdf)
+- [1 November 2026 to 2 January 2027](finishing/reports/manuscript-changes_2026-11-01_to_2027-01-02.pdf)
 
 ---
 
