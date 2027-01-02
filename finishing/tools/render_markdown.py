@@ -478,6 +478,8 @@ def inline(text, labels):
         text = re.sub(pattern, "", text)
     text = re.sub(r"\\(%s)(?![A-Za-z])(?:\{\})?" % "|".join(TEXT_SYMBOLS),
                   lambda m: TEXT_SYMBOLS[m.group(1)], text)
+    # A control space (\ ) is an ordinary space; (?<!\\) leaves a row break alone.
+    text = re.sub(r"(?<!\\)\\ ", " ", text)
     text = text.replace(r"\S", "§").replace("~", " ")
     for old, new in UNESCAPE.items():
         text = text.replace(old, new)
