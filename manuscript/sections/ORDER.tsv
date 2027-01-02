@@ -64,9 +64,9 @@ manuscript/sections/ch13/13_01.tex	12.1	A floor every model holds	b089136ed4fcf6
 manuscript/sections/ch13/13_02.tex	12.2	Replacement	ce56ed398abccc2dc0e7bcaf31aa496c36b5a7652f78f450022020342cc3635e	62
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
-manuscript/sections/ch14/14_01.tex	13.1	The halt	81c165baaa52e20e38b224510467ac5916f15dafd440c1e3691370762cffd19b	65
-manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	5f4e7accbcbab92a677311541cd21924fbedb1b9ecea8f5c17daa52f45281f36	66
-manuscript/sections/ch14/14_03.tex	13.3	Exit	27ccb67ac775ca649a371bef085086566c68d7809516234bc625f860e2bfc456	67
+manuscript/sections/ch14/14_01.tex	13.1	The halt	728e689046c9c955502bd46f086649e5fdf716e0e5c2285256991657b9c3cddd	65
+manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	ecab6e6fa4a9308d1eb988ca33ad66ac57a207a1558caa008a6212396bc55a9b	66
+manuscript/sections/ch14/14_03.tex	13.3	Exit	840e73799d74a8ae84279742469eadfe4dfa28b48523ab1701d073174abaaec1	67
 manuscript/sections/ch14/14_04.tex	13.4	Three forms of refusal	9b48adfb00af21eadb1190de2506470316f3f93208ba9c84886c7b86a45a93f1	68
 manuscript/sections/ch14/14_05.tex	13.5	Verification by sampling	17af0cd7ec8af93796bdbfb1db6e2266a20a1c939575f576ca8dae08c2735f90	69
 manuscript/sections/ch14/14_06.tex	13.6	The two bonds	7f5896551ce4f0ffbffef95ffdcaae49ace84424003b4b79343a1630e2739fb5	70
@@ -74,7 +74,7 @@ manuscript/sections/ch14/14_07.tex	13.7	Capture without abolition	10b41ba769640d
 manuscript/sections/ch15/15.tex	14	Authority Over the Floor	1e499ed4259c184da05f3531c819f1eee585fd04b97ccb868c1b5d4858d0a797	72
 manuscript/sections/ch15/15_01.tex	14.1	Who may write the floor	12b24a6e581e86e0a39d4af6c44a625d0bc6912763ec40e01abbce465c170974	73
 manuscript/sections/ch15/15_02.tex	14.2	Who may amend, and where entitlement comes from	bb4fbe92e19b5b1e3f2f9608de09a2fe696557b4574e2d15dc4e48d3ea805059	74
-manuscript/sections/ch15/15_03.tex	14.3	Making review binding	62781c6d1e811e7524827fb3a8ab75b1573cd0da9affb75662b853cbbeaf3ddb	75
+manuscript/sections/ch15/15_03.tex	14.3	Making review binding	7cd7aa048f0894b91fe91221a73e508041f53027f4eb6995f76b2746a1384944	75
 manuscript/sections/ch16/16.tex	15	When the State Is the Operator	f08704d658affc08a4003f45dc6dcc77b13bc95de2126ca385b4613da727f2d4	76
 manuscript/sections/ch16/16_01.tex	15.1	Certification across borders	75472a185f1b2841a060df01299987465a73c2fdb4cb73db05af1d46b153ce79	77
 manuscript/sections/ch16/16_02.tex	15.2	Where the state's leverage sits	4fc5e9d3cc122ec13d6ea56366b44f615ab5e1c13a0962d38f3f4a390a86ae4d	78
@@ -86,7 +86,7 @@ manuscript/sections/ch16/16_07.tex	15.7	Who polices the police?	0f50c78805d77ff8
 manuscript/sections/ch17/00_part_IV.tex			e66e1365270e11d730e5f48693fbaa4b582d91d3ad5a964625b8f8ddba57d275	84
 manuscript/sections/ch17/17.tex	18	What Refusal Has to Do	577556ff4f0e8cf460e34169ed83b2e7bd9f3bb9bf47bb6b5a7de3a120eb6c09	85
 manuscript/sections/ch17/17_01.tex	18.1	Three conditions	b25d4ecee67621917d1473447ca9cbaf0d76a96f37aea8ed743d18f6b7693ce2	86
-manuscript/sections/ch17/17_02.tex	18.2	Safe for whom	2d13a058d6525b6719877250c8f8716ccd29836638c438cb0e1719f22db8cd47	87
+manuscript/sections/ch17/17_02.tex	18.2	Safe for whom	ad1322ba2665fdec6388ef7fa6c542e833046fa3cf42882a156f26e7d357a5d7	87
 manuscript/sections/ch18/18.tex	19	Four Places to Hold a Floor	0b02ae87c03330e0096f17194638386fd16ba3ce75a167af59b94c305206570b	88
 manuscript/sections/ch18/18_01.tex	19.1	What each place costs	760b7dfb957e3106e3bd6febbb6bc77051e53fd546360af7e38a7906a23cd9ed	89
 manuscript/sections/ch18/18_02.tex	19.2	What refusal can mean, and what a refuser can be	09f5a903eaf19355ffd07c1d5e11b27cab41cb81caa2f79990ff53e82507a30f	90
@@ -232,9 +232,9 @@ manuscript/sections/chB/B_05.tex	B.5	The occupation exception: Palestine, Chagos
 manuscript/sections/chB/B_06.tex	B.6	The domestic clause, vote by vote	3c399cea791a5802f6bb14669c1da53f316eb91a506ddf47c63ce03325d735f8	230
 manuscript/sections/chB/B_07.tex	B.7	1948	1d751f07718fa023289370e4396a911a14e1dd8267640c4b6ee5c0ba7b672ed3	231
 manuscript/sections/chC/C.tex	C	The Offices	2eb4310f6b877963f5c745ca260379c37df9269d281e50f49b4581dc5b8eaa77	232
-manuscript/sections/chD/D.tex	D	The Court Program	40deec4649409ed2067d723ca47b45bc1935ee244d0dc36e868919398c1b90da	233
+manuscript/sections/chD/D.tex	D	The Court Program	91a80284c3b0169603f5116a4d27000309c90b81c9bf5eaee40768ae3b049e07	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	98a464d5986c6b8448958aeaf38d23e0792b6f1dbef19fa691b83a3e7be857b6	234
 manuscript/sections/chF/F.tex	F	The Tests in Detail	b4e40af0be35d7545e425b9b2826197c9b41f8890f71add823fd8b467c4dbbff	235
 manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	69839570060d2b1e788cbad6cb33bc6361fce08427b1bf8b3b4534a76c57bad7	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	ba73c2dcadf63340d17f65408d690edfe88562b1a77bcadba08c5aa1fe0e470f	237
-manuscript/sections/chZ/glossary.tex	T	Glossary	5f73fd5bc4f168ec2fe81219d31b25bb27e31ec6073e224ef4fe13bd551deec2	238
+manuscript/sections/chZ/glossary.tex	T	Glossary	9052fcadb43d7cbc89cf9b58c1535d01f8d95650d46570e2228606f594b6c0c9	238
