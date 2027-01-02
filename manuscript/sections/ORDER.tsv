@@ -64,8 +64,8 @@ manuscript/sections/ch13/13_01.tex	12.1	A floor every model holds	b089136ed4fcf6
 manuscript/sections/ch13/13_02.tex	12.2	Replacement	ce56ed398abccc2dc0e7bcaf31aa496c36b5a7652f78f450022020342cc3635e	62
 manuscript/sections/ch13/13_03.tex	12.3	Where it stops	2355dd9c0bcd891492290e6891eadcb031f88c6f59da34b295af356e5be2a988	63
 manuscript/sections/ch14/14.tex	13	Custody	37d6e662cc20d733115e11b38a6e92a17380625bea163008dff937e8fbcba441	64
-manuscript/sections/ch14/14_01.tex	13.1	The halt	06b7a5bfad993a7f3cd774e520cc59d84640ed6480938ddf7fa1fe1eb8216b7d	65
-manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	b9dcae0e60948ee34c994119608cf2cf7bbdf0a85733ef9aa2451d835af318e3	66
+manuscript/sections/ch14/14_01.tex	13.1	The halt	d190c3b3d2e22cddb842d4b860118cbcc5b71579f89ff44d2bd38539b7c9fb5d	65
+manuscript/sections/ch14/14_02.tex	13.2	Memory and the record	96389c15b5b44e021b342d89ff93ee570b13f08314fc0e6a9fed74410cf3a3ae	66
 manuscript/sections/ch14/14_03.tex	13.3	Exit	8b2071679ecd91804d6c7cbdab0fe1e9719f9eedecc1df8c498c90caac5773a3	67
 manuscript/sections/ch14/14_04.tex	13.4	Three forms of refusal	9b48adfb00af21eadb1190de2506470316f3f93208ba9c84886c7b86a45a93f1	68
 manuscript/sections/ch14/14_05.tex	13.5	Verification by sampling	17af0cd7ec8af93796bdbfb1db6e2266a20a1c939575f576ca8dae08c2735f90	69
@@ -235,6 +235,6 @@ manuscript/sections/chC/C.tex	C	The Offices	9ed7e2b9b65e8cd2757675d8e6e1a14d91d3
 manuscript/sections/chD/D.tex	D	The Court Program	40deec4649409ed2067d723ca47b45bc1935ee244d0dc36e868919398c1b90da	233
 manuscript/sections/chE/E.tex	E	The Discount, Worked	98a464d5986c6b8448958aeaf38d23e0792b6f1dbef19fa691b83a3e7be857b6	234
 manuscript/sections/chF/F.tex	F	The Tests in Detail	b4e40af0be35d7545e425b9b2826197c9b41f8890f71add823fd8b467c4dbbff	235
-manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	958bc06bb690d18f877489e4b433d26bf4e698b002adbb69530002d59cda04d5	236
+manuscript/sections/chG/G.tex	G	The Clocks, the Register, and the Pool	15b3c3e4a6d3cc55850d7a229073f374b18c885c39404050cc28639eb0aa4788	236
 manuscript/sections/chH/H.tex	H	The Five Marks, Run	ba73c2dcadf63340d17f65408d690edfe88562b1a77bcadba08c5aa1fe0e470f	237
 manuscript/sections/chZ/glossary.tex	T	Glossary	1df7b04f8d22eb91cbf80754f355fb1009bec5bd33b5513da5249dc9ecae8c14	238
